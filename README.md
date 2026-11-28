@@ -2,25 +2,30 @@
 
 每日从 [X](https://x.com) 公开帖子收集的热门声音/音乐（sound）提示词合集，由 [KeelRouter](https://keelrouter.com) 维护。
 
-A daily collection of trending sound / music prompts gathered from public posts on X, maintained by KeelRouter.
+A daily collection of trending sound prompts gathered from public posts on X, maintained by KeelRouter.
 
 > **来源声明 / Attribution.** 提示词版权与著作权归原作者所有。KeelRouter 只做整理、分类与模型标注，不主张对这些提示词正文的所有权。请通过原帖链接访问并尊重作者。Prompts remain the property of their original authors.
 
 ## 今日热门模型 / Today's trending models
 
-统计仅来自 2026-11-27 实际收录条目中的模型标签（同一条目提及多个模型会分别计数），不虚构数字。
+统计仅来自 2026-11-28 实际收录条目中的模型标签（同一条目提及多个模型会分别计数），不虚构数字。
 
 | 模型 tag | 出现次数 |
 | --- | ---: |
-| [`suno`](#tag-suno) | 1 |
-| [`gemini`](#tag-gemini) | 1 |
-| [`elevenlabs`](#tag-elevenlabs) | 1 |
+| [`suno`](#tag-suno) | 2 |
+| [`claude`](#tag-claude) | 1 |
 
 ## 按模型浏览 / Browse by tag
 
 ### <a id="tag-suno"></a>`suno`
 
+- [Suno：用和弦进行标签控制编曲](https://x.com/jasondainter/status/2126228588940726608) — @jasondainter · 52 likes · 5 reposts · 65 bookmarks
+- [Suno 歌词：Eternal Circle](https://x.com/anonymouss4532/status/2126230913227031007) — @anonymouss4532 · 2 likes · 0 reposts · 0 bookmarks
 - [用本地 Agent 驱动 Suno：苏轼《水调歌头》三种风格](https://x.com/vista8/status/2125889795771752875) — @vista8 · 2 likes · 0 reposts · 10 bookmarks
+
+### <a id="tag-claude"></a>`claude`
+
+- [Suno：用和弦进行标签控制编曲](https://x.com/jasondainter/status/2126228588940726608) — @jasondainter · 52 likes · 5 reposts · 65 bookmarks
 
 ### <a id="tag-gemini"></a>`gemini`
 
@@ -32,61 +37,63 @@ A daily collection of trending sound / music prompts gathered from public posts 
 
 ## 最新收集 / Latest collection
 
+- **[2026-11-28](archive/2026-11-28.md)** — 2 条
 - **[2026-11-27](archive/2026-11-27.md)** — 3 条
 
-### 2026-11-27 精选
+### 2026-11-28 精选
 
-完整正文、热度数字与原帖链接见 [archive/2026-11-27.md](archive/2026-11-27.md)。下方长提示词只展示节选。
+完整正文、热度数字与原帖链接见 [archive/2026-11-28.md](archive/2026-11-28.md)。下方长提示词只展示节选。
 
-### 用本地 Agent 驱动 Suno：苏轼《水调歌头》三种风格
+### Suno：用和弦进行标签控制编曲
+
+- **模型 tags：** `suno` `claude`
+- **来源：** [https://x.com/jasondainter/status/2126228588940726608](https://x.com/jasondainter/status/2126228588940726608)
+- **作者：** [@jasondainter](https://x.com/jasondainter)
+- **热度：** 52 likes · 5 reposts · 65 bookmarks
+- **发布时间：** 2026-11-27 16:16 CST (UTC+8)
+- **收集时间：** 2026-11-28 09:30 CST (UTC+8)
+
+**提示词正文：**
+
+> 🎹 Wondering how to get @suno  to play your own chords?
+>
+> For my next @nova_popstar song release I finally figured this out so here's how to do it...
+>
+> First create the chords you want. The 'Camelot wheel' is your best friend here.
+>
+> Then ask Claude to create a Midi file of the chords.
+>
+> Then ask Claude to turn that into an MP3 with strumming or whatever instrument playing the chords (I used a guitar strum) which becomes your "chord bed". Add it as a "Cover"
+>
+> …（全文见 [archive/2026-11-28.md](archive/2026-11-28.md)）
+
+### Suno 歌词：Eternal Circle
 
 - **模型 tags：** `suno`
-- **来源：** [https://x.com/vista8/status/2125889795771752875](https://x.com/vista8/status/2125889795771752875)
-- **作者：** [@vista8](https://x.com/vista8)
-- **热度：** 2 likes · 0 reposts · 10 bookmarks
-- **发布时间：** 2026-11-26 17:49 CST (UTC+8)
-- **收集时间：** 2026-11-27 17:30 CST (UTC+8)
+- **来源：** [https://x.com/anonymouss4532/status/2126230913227031007](https://x.com/anonymouss4532/status/2126230913227031007)
+- **作者：** [@anonymouss4532](https://x.com/anonymouss4532)
+- **热度：** 2 likes · 0 reposts · 0 bookmarks
+- **发布时间：** 2026-11-27 16:25 CST (UTC+8)
+- **收集时间：** 2026-11-28 09:30 CST (UTC+8)
 
 **提示词正文：**
 
-> 我经常用 Suno 生成歌曲，还写了一个 CLI 做自动化生成，但常被机器人检测拦截。
+> Music : Suno v4.5
 >
-> 打开 Tabbbit ，新开一个 Tab，选本地任务。
+> Lyrics :
+> [Verse 1]
+> Life is a shard within a cursed cycle,
+> bound to a wheel that has turned for ages untold.
+> The mind of man ascends through towers of knowledge,
+> yet the heart remains as rotten as it was a thousand years ago.
 >
-> 输入提示词：“打开 suno 创作 3 首不同风格的歌曲，歌词用苏轼的《水调歌头·明月几时有》，创作并下载歌曲到本地， 带歌词文件” https://t.co/C9oycN6uPU
-
-### Gemini 纯器乐：阳光高地骑马的动漫冒险配乐
-
-- **模型 tags：** `gemini`
-- **来源：** [https://x.com/lran2034/status/2126214452429353076](https://x.com/lran2034/status/2126214452429353076)
-- **作者：** [@lran2034](https://x.com/lran2034)
-- **热度：** 0 likes · 0 reposts · 0 bookmarks
-- **发布时间：** 2026-11-27 15:20 CST (UTC+8)
-- **收集时间：** 2026-11-27 17:30 CST (UTC+8)
-
-**提示词正文：**
-
-> 3/3 Music Prompt (Gemini, attached the selected image, 1st try ~3-min instrumental):
+> [Pre-Chorus]
+> What cannot be counted is abandoned by memory,
+> yet feeling still teaches us to bury the past.
+> We march toward the distant mouth of tomorrow,
+> only to arrive at the dying end of our own forsaken tracks.
 >
-> Create a strictly instrumental background music track inspired by this sunlit fantasy anime highland horse-riding image, with no vocals, no singing, and no lyrics. Style: exhilarating uplifting anime adventure electronic blended with lush sweeping cinematic strings and crisp driving rhythmic percussion matching the brisk momentum of a galloping horse. Features sparkling bright synth arpeggios, soaring emotional warm string melodies, airy sunlit pads, light energetic driving drums, and a rich uplifting bassline. Mood: breathtaking freedom, anticipation, riding swiftly toward a magical horizon across wide-open sky and mountains. Enter quickly into a soaring, catchy, high-momentum melodic theme perfect for an 8-second highlight loop.
-
-### ElevenLabs Sound Effects v2：水晶拾取音效
-
-- **模型 tags：** `elevenlabs`
-- **来源：** [https://x.com/SandbaseAI/status/2126133006763237495](https://x.com/SandbaseAI/status/2126133006763237495)
-- **作者：** [@SandbaseAI](https://x.com/SandbaseAI)
-- **热度：** 0 likes · 0 reposts · 0 bookmarks
-- **发布时间：** 2026-11-27 09:56 CST (UTC+8)
-- **收集时间：** 2026-11-27 17:30 CST (UTC+8)
-
-**提示词正文：**
-
-> Step 4 — Give pickups a sound with ElevenLabs Sound Effects v2.
->
-> Try this prompt:
-> “One bright crystal ping. Let the pitch rise slightly, then fade fast. No music.”
-> Play it over gunfire. You should hear the pickup while your eyes stay on the ship. https://t.co/2gS9Uiaq7p
-
+> …（全文见 [archive/2026-11-28.md](archive/2026-11-28.md)）
 ## 收录标准 / Criteria
 
 - 过去 24 小时内发布的公开 X 帖（含中英文）。
