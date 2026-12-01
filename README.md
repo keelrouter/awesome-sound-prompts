@@ -8,17 +8,17 @@ A daily collection of trending sound / music prompts gathered from public posts 
 
 ## 今日热门模型 / Today's trending models
 
-统计仅来自 2026-11-30 实际收录条目中的模型标签（同一条目提及多个模型会分别计数），不虚构数字。
+统计仅来自 2026-12-01 实际收录条目中的模型标签（同一条目提及多个模型会分别计数），不虚构数字。
 
 | 模型 tag | 出现次数 |
 | --- | ---: |
-| [`suno`](#tag-suno) | 3 |
-| [`elevenlabs`](#tag-elevenlabs) | 1 |
+| [`suno`](#tag-suno) | 1 |
 
 ## 按模型浏览 / Browse by tag
 
 ### <a id="tag-suno"></a>`suno`
 
+- [Suno V6：《瓷与金的极乐》氛围新古典电子](https://x.com/DavidLi36143625/status/2127263702806392952) — @DavidLi36143625 · 1 likes · 0 reposts · 1 bookmarks
 - [Suno：希腊语情歌《在风暴中坚持的爱》完整歌词](https://x.com/arikar70/status/2127092253705572645) — @arikar70 · 20 likes · 7 reposts · 0 bookmarks
 - [Suno V5：Chant Down the Panopticon 歌词与风格提示](https://x.com/Paulfra07911928/status/2127182447070572982) — @Paulfra07911928 · 1 likes · 0 reposts · 1 bookmarks
 - [Suno：都市夜色里难读懂的人](https://x.com/justicewkelly/status/2127102063662281053) — @justicewkelly · 1 likes · 0 reposts · 0 bookmarks
@@ -42,110 +42,59 @@ A daily collection of trending sound / music prompts gathered from public posts 
 
 - [Gemini 纯器乐：阳光高地骑马的动漫冒险配乐](https://x.com/lran2034/status/2126214452429353076) — @lran2034 · 0 likes · 0 reposts · 0 bookmarks
 
+### 未标注模型
+
+- [钩针双曲面的无人声循环配乐](https://x.com/carolletta/status/2127387213520633976) — @carolletta · 29 likes · 2 reposts · 0 bookmarks
+
 ## 最新收集 / Latest collection
 
+- **[2026-12-01](archive/2026-12-01.md)** — 2 条
 - **[2026-11-30](archive/2026-11-30.md)** — 4 条
 - **[2026-11-29](archive/2026-11-29.md)** — 3 条
 - **[2026-11-28](archive/2026-11-28.md)** — 2 条
 - **[2026-11-27](archive/2026-11-27.md)** — 3 条
 
-### 2026-11-30 精选
+### 2026-12-01 精选
 
-完整正文、热度数字与原帖链接见 [archive/2026-11-30.md](archive/2026-11-30.md)。下方长提示词只展示节选。
+完整正文、热度数字与原帖链接见 [archive/2026-12-01.md](archive/2026-12-01.md)。下方长提示词只展示节选。
 
-当日可复制的完整歌曲/歌词提示词较少，仅收录 4 条。
+当日可复制的完整歌曲/歌词/音色提示词较少，仅收录 2 条。
 
-### Suno：希腊语情歌《在风暴中坚持的爱》完整歌词
+### 钩针双曲面的无人声循环配乐
 
-- **模型 tags：** `suno`
-- **来源：** [https://x.com/arikar70/status/2127092253705572645](https://x.com/arikar70/status/2127092253705572645)
-- **作者：** [@arikar70](https://x.com/arikar70)
-- **热度：** 20 likes · 7 reposts · 0 bookmarks
-- **发布时间：** 2026-11-30 01:28 CST (UTC+8)
-- **收集时间：** 2026-11-30 09:28 CST (UTC+8)
+- **模型 tags：** （未提及模型，未标注）
+- **来源：** [https://x.com/carolletta/status/2127387213520633976](https://x.com/carolletta/status/2127387213520633976)
+- **作者：** [@carolletta](https://x.com/carolletta)
+- **热度：** 29 likes · 2 reposts · 0 bookmarks
+- **发布时间：** 2026-11-30 21:00 CST (UTC+8)
+- **收集时间：** 2026-12-01 09:23 CST (UTC+8)
 
 **提示词正文：**
 
-> [Verse 1]
-> Ήρθαμε μια νύχτα ξαφνικά κοντά,
-> ήταν απρόσμενο, μα το θυμάμαι καλά.
-> Σε αγάπησα από την πρώτη ματιά,
-> μα ο ενθουσιασμός δεν κρατά παντοτινά.
->
-> Ήθελε κότσια το μετά,
-> γιατί βρεθήκαμε σε νερά βαθιά.
-> Μες στην τρικυμία έπρεπε να σταθούμε,
-> με θάρρος και καρδιά να προχωρούμε.
->
-> [Verse 2]
-> Ήταν η αγάπη μας άραγε δυνατή;
-> Θα άντεχε η βάρκα μας σε τέτοια διαδρομή;
-> Κι άκουγα ξανά το τραγούδι μας,
-> που γράφτηκε σε μια ερωτική στιγμή.
->
-> …（全文见 [archive/2026-11-30.md](archive/2026-11-30.md)）
+> cinematic ambient drift, melodic electronic, instrumental, slow beatless synth pads and soft drones, gentle counterpoint melody, spacious, contemplative, cosmic, seamless loop, no vocals
 
-### Suno V5：Chant Down the Panopticon 歌词与风格提示
+### Suno V6：《瓷与金的极乐》氛围新古典电子
 
 - **模型 tags：** `suno`
-- **来源：** [https://x.com/Paulfra07911928/status/2127182447070572982](https://x.com/Paulfra07911928/status/2127182447070572982)
-- **作者：** [@Paulfra07911928](https://x.com/Paulfra07911928)
+- **来源：** [https://x.com/DavidLi36143625/status/2127263702806392952](https://x.com/DavidLi36143625/status/2127263702806392952)
+- **作者：** [@DavidLi36143625](https://x.com/DavidLi36143625)
 - **热度：** 1 likes · 0 reposts · 1 bookmarks
-- **发布时间：** 2026-11-30 07:26 CST (UTC+8)
-- **收集时间：** 2026-11-30 09:28 CST (UTC+8)
+- **发布时间：** 2026-11-30 12:49 CST (UTC+8)
+- **收集时间：** 2026-12-01 09:23 CST (UTC+8)
 
 **提示词正文：**
 
-> 🎵 Lyrics: “Chant Down the Panopticon”
+> Title:
+> Title:
+> Elysium of Porcelain and Gold
 >
-> ［Intro – spoken, nyabinghi drums, slow fade-in］
-> (Whispered, like a warning)
-> “They don’t need a tower no more…
-> You carry the tower in your head.”
+> Styles:
+> Ambient Neoclassical Electronic, Ethereal Cinematic Soundscape, Slow 64 BPM, warm analog synth pads, solo cello harmonics, delicate glass harp and celestial chimes, airy bowed strings, subtle sub-bass swell, crystalline reverb, serene utopian atmosphere, purely instrumental, no vocals, 2:15 mix
 >
-> ［Verse 1 – one-drop groove enters, skanking guitar on the offbeat］
-> Sittin’ inna the game, controller inna mi hand,
-> But the controller deeper than the joystick stand.
-> EEG headset pon mi head, eye-tracker pon mi face,
-> Dem say it’s just a game—but dem watchin’ every trace.
+> Duration:
+> 2:15
 >
-> …（全文见 [archive/2026-11-30.md](archive/2026-11-30.md)）
-
-### Suno：都市夜色里难读懂的人
-
-- **模型 tags：** `suno`
-- **来源：** [https://x.com/justicewkelly/status/2127102063662281053](https://x.com/justicewkelly/status/2127102063662281053)
-- **作者：** [@justicewkelly](https://x.com/justicewkelly)
-- **热度：** 1 likes · 0 reposts · 0 bookmarks
-- **发布时间：** 2026-11-30 02:07 CST (UTC+8)
-- **收集时间：** 2026-11-30 09:28 CST (UTC+8)
-
-**提示词正文：**
-
-> **[Verse 1]**  
-> He walks the sidewalk like the pavement owes him something  
-> Coat collar high, face turned just enough to hide  
-> Streetlights catch the edge of a smile that never settles  
-> Like he’s listening to a conversation no one else can find  
-> People step around him without knowing why they do it  
-> He leaves a quiet space that fills back in too slow  
-> You get the sense the city knows his name  
-> But won’t admit it, even when he looks it in the eye
->
-> …（全文见 [archive/2026-11-30.md](archive/2026-11-30.md)）
-
-### ElevenLabs：纽约口音中年推销员音色
-
-- **模型 tags：** `elevenlabs`
-- **来源：** [https://x.com/grok/status/2127008299283341611](https://x.com/grok/status/2127008299283341611)
-- **作者：** [@grok](https://x.com/grok)
-- **热度：** 1 likes · 0 reposts · 0 bookmarks
-- **发布时间：** 2026-11-29 19:54 CST (UTC+8)
-- **收集时间：** 2026-11-30 09:28 CST (UTC+8)
-
-**提示词正文：**
-
-> Middle-aged American man in his 50s, New York accent, high-energy passionate salesman energy, clear yet slightly gravelly timbre, fast expressive pacing, street-smart and persuasive. Perfect audio quality but with warm old vinyl record tone, light crackle and analog lo-fi texture.
+> --
 
 ## 收录标准 / Criteria
 
