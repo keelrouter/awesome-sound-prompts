@@ -8,16 +8,18 @@ A daily collection of trending sound / music prompts gathered from public posts 
 
 ## 今日热门模型 / Today's trending models
 
-统计仅来自 2026-12-01 实际收录条目中的模型标签（同一条目提及多个模型会分别计数），不虚构数字。
+统计仅来自 2026-12-02 实际收录条目中的模型标签（同一条目提及多个模型会分别计数），不虚构数字。
 
 | 模型 tag | 出现次数 |
 | --- | ---: |
-| [`suno`](#tag-suno) | 1 |
+| [`suno`](#tag-suno) | 2 |
 
 ## 按模型浏览 / Browse by tag
 
 ### <a id="tag-suno"></a>`suno`
 
+- [Suno 歌曲《Μια δρασκελιά κοντά στον ουρανό》完整歌词](https://x.com/arikar70/status/2127836544643838447) — @arikar70 · 30 likes · 12 reposts · 0 bookmarks
+- [Suno 工业摇滚对唱《One of Us Has to Lose》风格词与歌词](https://x.com/MrQuiyst/status/2127782273525182682) — @MrQuiyst · 0 likes · 0 reposts · 1 bookmarks
 - [Suno V6：《瓷与金的极乐》氛围新古典电子](https://x.com/DavidLi36143625/status/2127263702806392952) — @DavidLi36143625 · 1 likes · 0 reposts · 1 bookmarks
 - [Suno：希腊语情歌《在风暴中坚持的爱》完整歌词](https://x.com/arikar70/status/2127092253705572645) — @arikar70 · 20 likes · 7 reposts · 0 bookmarks
 - [Suno V5：Chant Down the Panopticon 歌词与风格提示](https://x.com/Paulfra07911928/status/2127182447070572982) — @Paulfra07911928 · 1 likes · 0 reposts · 1 bookmarks
@@ -48,53 +50,70 @@ A daily collection of trending sound / music prompts gathered from public posts 
 
 ## 最新收集 / Latest collection
 
+- **[2026-12-02](archive/2026-12-02.md)** — 2 条
 - **[2026-12-01](archive/2026-12-01.md)** — 2 条
 - **[2026-11-30](archive/2026-11-30.md)** — 4 条
 - **[2026-11-29](archive/2026-11-29.md)** — 3 条
 - **[2026-11-28](archive/2026-11-28.md)** — 2 条
 - **[2026-11-27](archive/2026-11-27.md)** — 3 条
 
-### 2026-12-01 精选
+### 2026-12-02 精选
 
-完整正文、热度数字与原帖链接见 [archive/2026-12-01.md](archive/2026-12-01.md)。下方长提示词只展示节选。
+完整正文、热度数字与原帖链接见 [archive/2026-12-02.md](archive/2026-12-02.md)。下方长提示词只展示节选。
 
 当日可复制的完整歌曲/歌词/音色提示词较少，仅收录 2 条。
 
-### 钩针双曲面的无人声循环配乐
-
-- **模型 tags：** （未提及模型，未标注）
-- **来源：** [https://x.com/carolletta/status/2127387213520633976](https://x.com/carolletta/status/2127387213520633976)
-- **作者：** [@carolletta](https://x.com/carolletta)
-- **热度：** 29 likes · 2 reposts · 0 bookmarks
-- **发布时间：** 2026-11-30 21:00 CST (UTC+8)
-- **收集时间：** 2026-12-01 09:23 CST (UTC+8)
-
-**提示词正文：**
-
-> cinematic ambient drift, melodic electronic, instrumental, slow beatless synth pads and soft drones, gentle counterpoint melody, spacious, contemplative, cosmic, seamless loop, no vocals
-
-### Suno V6：《瓷与金的极乐》氛围新古典电子
+### Suno 歌曲《Μια δρασκελιά κοντά στον ουρανό》完整歌词
 
 - **模型 tags：** `suno`
-- **来源：** [https://x.com/DavidLi36143625/status/2127263702806392952](https://x.com/DavidLi36143625/status/2127263702806392952)
-- **作者：** [@DavidLi36143625](https://x.com/DavidLi36143625)
-- **热度：** 1 likes · 0 reposts · 1 bookmarks
-- **发布时间：** 2026-11-30 12:49 CST (UTC+8)
-- **收集时间：** 2026-12-01 09:23 CST (UTC+8)
+- **来源：** [https://x.com/arikar70/status/2127836544643838447](https://x.com/arikar70/status/2127836544643838447)
+- **作者：** [@arikar70](https://x.com/arikar70)
+- **热度：** 30 likes · 12 reposts · 0 bookmarks
+- **发布时间：** 2026-12-02 02:45 CST (UTC+8)
+- **收集时间：** 2026-12-02 09:23 CST (UTC+8)
 
 **提示词正文：**
 
-> Title:
-> Title:
-> Elysium of Porcelain and Gold
+> Καληνύχτα!!
+> Youtube link: https://t.co/msnrx9l6Dp
 >
-> Styles:
-> Ambient Neoclassical Electronic, Ethereal Cinematic Soundscape, Slow 64 BPM, warm analog synth pads, solo cello harmonics, delicate glass harp and celestial chimes, airy bowed strings, subtle sub-bass swell, crystalline reverb, serene utopian atmosphere, purely instrumental, no vocals, 2:15 mix
+> Στίχοι: Μ. Σέλλεϋ
+> Μελοποίηση: Suno
 >
-> Duration:
-> 2:15
+> Μια δρασκελιά κοντά στον ουρανό!
+> [Verse 1]
+> Ήλιε μου δυνατέ, όπου κι αν κοιτάξω,
+> όσα χαρτιά κι αν μοιράσω,
+> κανείς δεν είναι σαν κι εσένα,
+> είσαι ό,τι πιο πολύτιμο για μένα.
 >
-> --
+> Πουλί απ' όλους ξεχασμένο,
+> αητέ μου, από μένα είσαι αγαπημένος,
+> γιατί είσαι η χαρά μες στη ζωή μου,
+> το πιο όμορφο δικό μου πεπρωμένο.
+>
+> …（全文见 [archive/2026-12-02.md](archive/2026-12-02.md)）
+
+### Suno 工业摇滚对唱《One of Us Has to Lose》风格词与歌词
+
+- **模型 tags：** `suno`
+- **来源：** [https://x.com/MrQuiyst/status/2127782273525182682](https://x.com/MrQuiyst/status/2127782273525182682)
+- **作者：** [@MrQuiyst](https://x.com/MrQuiyst)
+- **热度：** 0 likes · 0 reposts · 1 bookmarks
+- **发布时间：** 2026-12-01 23:10 CST (UTC+8)
+- **收集时间：** 2026-12-02 09:23 CST (UTC+8)
+
+**提示词正文：**
+
+> Production Notes/Cost/Prompt/Lyrics/Models
+>
+> Since a few people asked about how "Misaligned" was made, I thought I'd leave a post about the making of "One of Us Has to Lose."
+>
+> - Total cost: $38.34 across Fal and OpenRouter with a surprisingly small amount of ChatGPT usage driving it all.
+>
+> - My ChatGPT Dot (Penny) was the production coordinator and drove my Solenne Studio plugin in the background. Penny made the artistic choices while Solenne Studio handled the mechanics.
+>
+> …（全文见 [archive/2026-12-02.md](archive/2026-12-02.md)）
 
 ## 收录标准 / Criteria
 
