@@ -8,16 +8,19 @@ A daily collection of trending sound / music prompts gathered from public posts 
 
 ## 今日热门模型 / Today's trending models
 
-统计仅来自 2026-12-02 实际收录条目中的模型标签（同一条目提及多个模型会分别计数），不虚构数字。
+统计仅来自 2026-12-03 实际收录条目中的模型标签（同一条目提及多个模型会分别计数），不虚构数字。
 
 | 模型 tag | 出现次数 |
 | --- | ---: |
-| [`suno`](#tag-suno) | 2 |
+| [`suno`](#tag-suno) | 3 |
 
 ## 按模型浏览 / Browse by tag
 
 ### <a id="tag-suno"></a>`suno`
 
+- [Suno：希腊语情歌《Το γιατρικό μου είσαι μόνο εσύ》完整歌词](https://x.com/arikar70/status/2128198515255922817) — @arikar70 · 30 likes · 9 reposts · 0 bookmarks
+- [Suno：1996 地下工业 trip-hop 风格、Anti-Style 与完整歌词](https://x.com/engineerforai/status/2128238075134243245) — @engineerforai · 2 likes · 1 reposts · 0 bookmarks
+- [Suno v6：周四通勤重置曲的三种风格与歌词模板](https://x.com/Pomehey/status/2128249852094243082) — @Pomehey · 3 likes · 0 reposts · 0 bookmarks
 - [Suno 歌曲《Μια δρασκελιά κοντά στον ουρανό》完整歌词](https://x.com/arikar70/status/2127836544643838447) — @arikar70 · 30 likes · 12 reposts · 0 bookmarks
 - [Suno 工业摇滚对唱《One of Us Has to Lose》风格词与歌词](https://x.com/MrQuiyst/status/2127782273525182682) — @MrQuiyst · 0 likes · 0 reposts · 1 bookmarks
 - [Suno V6：《瓷与金的极乐》氛围新古典电子](https://x.com/DavidLi36143625/status/2127263702806392952) — @DavidLi36143625 · 1 likes · 0 reposts · 1 bookmarks
@@ -50,6 +53,7 @@ A daily collection of trending sound / music prompts gathered from public posts 
 
 ## 最新收集 / Latest collection
 
+- **[2026-12-03](archive/2026-12-03.md)** — 3 条
 - **[2026-12-02](archive/2026-12-02.md)** — 2 条
 - **[2026-12-01](archive/2026-12-01.md)** — 2 条
 - **[2026-11-30](archive/2026-11-30.md)** — 4 条
@@ -57,63 +61,89 @@ A daily collection of trending sound / music prompts gathered from public posts 
 - **[2026-11-28](archive/2026-11-28.md)** — 2 条
 - **[2026-11-27](archive/2026-11-27.md)** — 3 条
 
-### 2026-12-02 精选
+### 2026-12-03 精选
 
-完整正文、热度数字与原帖链接见 [archive/2026-12-02.md](archive/2026-12-02.md)。下方长提示词只展示节选。
+完整正文、热度数字与原帖链接见 [archive/2026-12-03.md](archive/2026-12-03.md)。下方长提示词只展示节选。
 
-当日可复制的完整歌曲/歌词/音色提示词较少，仅收录 2 条。
+当日可复制的完整歌曲/歌词/音色提示词较少，仅收录 3 条。
 
-### Suno 歌曲《Μια δρασκελιά κοντά στον ουρανό》完整歌词
+### Suno：希腊语情歌《Το γιατρικό μου είσαι μόνο εσύ》完整歌词
 
 - **模型 tags：** `suno`
-- **来源：** [https://x.com/arikar70/status/2127836544643838447](https://x.com/arikar70/status/2127836544643838447)
+- **来源：** [https://x.com/arikar70/status/2128198515255922817](https://x.com/arikar70/status/2128198515255922817)
 - **作者：** [@arikar70](https://x.com/arikar70)
-- **热度：** 30 likes · 12 reposts · 0 bookmarks
-- **发布时间：** 2026-12-02 02:45 CST (UTC+8)
-- **收集时间：** 2026-12-02 09:23 CST (UTC+8)
+- **热度：** 30 likes · 9 reposts · 0 bookmarks
+- **发布时间：** 2026-12-03 02:44 CST (UTC+8)
+- **收集时间：** 2026-12-03 09:23 CST (UTC+8)
 
 **提示词正文：**
 
 > Καληνύχτα!!
-> Youtube link: https://t.co/msnrx9l6Dp
+> Youtube link: https://t.co/yZEUJgLbf3
 >
 > Στίχοι: Μ. Σέλλεϋ
 > Μελοποίηση: Suno
 >
-> Μια δρασκελιά κοντά στον ουρανό!
+> Το γιατρικό μου είσαι μόνο εσύ!! 
 > [Verse 1]
-> Ήλιε μου δυνατέ, όπου κι αν κοιτάξω,
-> όσα χαρτιά κι αν μοιράσω,
-> κανείς δεν είναι σαν κι εσένα,
-> είσαι ό,τι πιο πολύτιμο για μένα.
+> Προτιμώ να μιλάω για την αγάπη,
+> που παίρνω ακόμα και μες στη σιωπή.
+> Αυτή μου είναι αρκετή,
+> γιατί σβήνει κάθε μελανιά απ' την ψυχή.
 >
-> Πουλί απ' όλους ξεχασμένο,
-> αητέ μου, από μένα είσαι αγαπημένος,
-> γιατί είσαι η χαρά μες στη ζωή μου,
-> το πιο όμορφο δικό μου πεπρωμένο.
+> Με βάλσαμο γιατρεύεις τις πληγές μου,
+> μοιάζει σαν σιρόπι γεμάτο γλύκα.
+> Κι οι προσευχές μου εισακούστηκαν,
+> γιατί την αγάπη σου αμέσως βρήκα.
 >
-> …（全文见 [archive/2026-12-02.md](archive/2026-12-02.md)）
+> …（全文见 [archive/2026-12-03.md](archive/2026-12-03.md)）
 
-### Suno 工业摇滚对唱《One of Us Has to Lose》风格词与歌词
+### Suno：1996 地下工业 trip-hop 风格、Anti-Style 与完整歌词
 
 - **模型 tags：** `suno`
-- **来源：** [https://x.com/MrQuiyst/status/2127782273525182682](https://x.com/MrQuiyst/status/2127782273525182682)
-- **作者：** [@MrQuiyst](https://x.com/MrQuiyst)
-- **热度：** 0 likes · 0 reposts · 1 bookmarks
-- **发布时间：** 2026-12-01 23:10 CST (UTC+8)
-- **收集时间：** 2026-12-02 09:23 CST (UTC+8)
+- **来源：** [https://x.com/engineerforai/status/2128238075134243245](https://x.com/engineerforai/status/2128238075134243245)
+- **作者：** [@engineerforai](https://x.com/engineerforai)
+- **热度：** 2 likes · 1 reposts · 0 bookmarks
+- **发布时间：** 2026-12-03 05:21 CST (UTC+8)
+- **收集时间：** 2026-12-03 09:23 CST (UTC+8)
 
 **提示词正文：**
 
-> Production Notes/Cost/Prompt/Lyrics/Models
+> Here's the prompts:
 >
-> Since a few people asked about how "Misaligned" was made, I thought I'd leave a post about the making of "One of Us Has to Lose."
+> Style:
 >
-> - Total cost: $38.34 across Fal and OpenRouter with a surprisingly small amount of ChatGPT usage driving it all.
+> Lost 1996 underground industrial trip-hop recording. Late-90s Bristol trip-hop meets early German industrial metal.116 BPM, minor key. Dusty 12-bit sampler breakbeats, slightly swung drum loops, deep analog bass, detuned Rhodes piano, eerie Mellotron textures, haunting tremolo guitar and descending chromatic melodies. Crushing, repetitive, mechanically precise palm-muted guitar riffs, cold sequenced synthesizers, metallic percussion
 >
-> - My ChatGPT Dot (Penny) was the production coordinator and drove my Solenne Studio plugin in the background. Penny made the artistic choices while Solenne Studio handled the mechanics.
+> …（全文见 [archive/2026-12-03.md](archive/2026-12-03.md)）
+
+### Suno v6：周四通勤重置曲的三种风格与歌词模板
+
+- **模型 tags：** `suno`
+- **来源：** [https://x.com/Pomehey/status/2128249852094243082](https://x.com/Pomehey/status/2128249852094243082)
+- **作者：** [@Pomehey](https://x.com/Pomehey)
+- **热度：** 3 likes · 0 reposts · 0 bookmarks
+- **发布时间：** 2026-12-03 06:08 CST (UTC+8)
+- **收集时间：** 2026-12-03 09:23 CST (UTC+8)
+
+**提示词正文：**
+
+> 【Suno v6】木曜の朝から疲れが限界な人へ！最新音楽AIで「通勤中に心をリセットする1曲」を作る方法。
 >
-> …（全文见 [archive/2026-12-02.md](archive/2026-12-02.md)）
+> 木曜日の朝。
+> 週の疲れがどっと溜まって、起きた瞬間から体力ゲージがほとんど残っていない。
+>
+> 満員電車や支度の合間にスマホを開いても、SNSの強い言葉やニュースが目に入って、職場に着く前から心がすり減ってしまうことはありませんか？
+>
+> そんな木曜の朝に試してほしいのが、自分の今の気分にぴったり合わせた「通勤中に心をリセットする1曲」を音楽AIに作ってもらうことです。
+>
+> 使うのは、音楽生成AI「Suno（スノ）」（最新世代v6シリーズ）。
+>
+> 日本語でイメージを打つだけで、数十秒〜1分前後で心地よいBGMや、今の自分をそっと支えてくれるオリジナル曲を作りやすいです。
+>
+> ・PCブラウザ／スマホアプリ（iOS・Android）の両方に対応
+>
+> …（全文见 [archive/2026-12-03.md](archive/2026-12-03.md)）
 
 ## 收录标准 / Criteria
 
