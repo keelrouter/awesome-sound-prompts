@@ -8,7 +8,7 @@ A daily collection of trending sound / music prompts gathered from public posts 
 
 ## 今日热门模型 / Today's trending models
 
-统计仅来自 2026-12-03 实际收录条目中的模型标签（同一条目提及多个模型会分别计数），不虚构数字。
+统计仅来自 2026-12-04 实际收录条目中的模型标签（同一条目提及多个模型会分别计数），不虚构数字。
 
 | 模型 tag | 出现次数 |
 | --- | ---: |
@@ -18,6 +18,9 @@ A daily collection of trending sound / music prompts gathered from public posts 
 
 ### <a id="tag-suno"></a>`suno`
 
+- [Suno V6：带巴洛克色彩的电音流行技术摇滚风格词](https://x.com/Gdgtify/status/2128528689101156377) — @Gdgtify · 4 likes · 0 reposts · 1 bookmarks
+- [Suno：清道夫之歌的分段歌词与人声音色标注](https://x.com/DreamWvrOH/status/2128611879492657319) — @DreamWvrOH · 0 likes · 0 reposts · 0 bookmarks
+- [Suno：黑暗空灵大气 R&B 风格短提示](https://x.com/ReactivVibeAi/status/2128557530359959858) — @ReactivVibeAi · 2 likes · 0 reposts · 0 bookmarks
 - [Suno：希腊语情歌《Το γιατρικό μου είσαι μόνο εσύ》完整歌词](https://x.com/arikar70/status/2128198515255922817) — @arikar70 · 30 likes · 9 reposts · 0 bookmarks
 - [Suno：1996 地下工业 trip-hop 风格、Anti-Style 与完整歌词](https://x.com/engineerforai/status/2128238075134243245) — @engineerforai · 2 likes · 1 reposts · 0 bookmarks
 - [Suno v6：周四通勤重置曲的三种风格与歌词模板](https://x.com/Pomehey/status/2128249852094243082) — @Pomehey · 3 likes · 0 reposts · 0 bookmarks
@@ -49,10 +52,12 @@ A daily collection of trending sound / music prompts gathered from public posts 
 
 ### 未标注模型
 
+- [氛围配乐：无歌词的宇宙感电子循环](https://x.com/carolletta/status/2128474368787496961) — @carolletta · 18 likes · 1 reposts · 1 bookmarks
 - [钩针双曲面的无人声循环配乐](https://x.com/carolletta/status/2127387213520633976) — @carolletta · 29 likes · 2 reposts · 0 bookmarks
 
 ## 最新收集 / Latest collection
 
+- **[2026-12-04](archive/2026-12-04.md)** — 4 条
 - **[2026-12-03](archive/2026-12-03.md)** — 3 条
 - **[2026-12-02](archive/2026-12-02.md)** — 2 条
 - **[2026-12-01](archive/2026-12-01.md)** — 2 条
@@ -61,89 +66,78 @@ A daily collection of trending sound / music prompts gathered from public posts 
 - **[2026-11-28](archive/2026-11-28.md)** — 2 条
 - **[2026-11-27](archive/2026-11-27.md)** — 3 条
 
-### 2026-12-03 精选
+### 2026-12-04 精选
 
-完整正文、热度数字与原帖链接见 [archive/2026-12-03.md](archive/2026-12-03.md)。下方长提示词只展示节选。
+完整正文、热度数字与原帖链接见 [archive/2026-12-04.md](archive/2026-12-04.md)。下方长提示词只展示节选。
 
-当日可复制的完整歌曲/歌词/音色提示词较少，仅收录 3 条。
+当日可复制的完整歌曲/歌词/音色提示词较少，仅收录 4 条。
 
-### Suno：希腊语情歌《Το γιατρικό μου είσαι μόνο εσύ》完整歌词
+### 氛围配乐：无歌词的宇宙感电子循环
 
-- **模型 tags：** `suno`
-- **来源：** [https://x.com/arikar70/status/2128198515255922817](https://x.com/arikar70/status/2128198515255922817)
-- **作者：** [@arikar70](https://x.com/arikar70)
-- **热度：** 30 likes · 9 reposts · 0 bookmarks
-- **发布时间：** 2026-12-03 02:44 CST (UTC+8)
-- **收集时间：** 2026-12-03 09:23 CST (UTC+8)
-
-**提示词正文：**
-
-> Καληνύχτα!!
-> Youtube link: https://t.co/yZEUJgLbf3
->
-> Στίχοι: Μ. Σέλλεϋ
-> Μελοποίηση: Suno
->
-> Το γιατρικό μου είσαι μόνο εσύ!! 
-> [Verse 1]
-> Προτιμώ να μιλάω για την αγάπη,
-> που παίρνω ακόμα και μες στη σιωπή.
-> Αυτή μου είναι αρκετή,
-> γιατί σβήνει κάθε μελανιά απ' την ψυχή.
->
-> Με βάλσαμο γιατρεύεις τις πληγές μου,
-> μοιάζει σαν σιρόπι γεμάτο γλύκα.
-> Κι οι προσευχές μου εισακούστηκαν,
-> γιατί την αγάπη σου αμέσως βρήκα.
->
-> …（全文见 [archive/2026-12-03.md](archive/2026-12-03.md)）
-
-### Suno：1996 地下工业 trip-hop 风格、Anti-Style 与完整歌词
-
-- **模型 tags：** `suno`
-- **来源：** [https://x.com/engineerforai/status/2128238075134243245](https://x.com/engineerforai/status/2128238075134243245)
-- **作者：** [@engineerforai](https://x.com/engineerforai)
-- **热度：** 2 likes · 1 reposts · 0 bookmarks
-- **发布时间：** 2026-12-03 05:21 CST (UTC+8)
-- **收集时间：** 2026-12-03 09:23 CST (UTC+8)
+- **模型 tags：** （未提及模型，未标注）
+- **来源：** [https://x.com/carolletta/status/2128474368787496961](https://x.com/carolletta/status/2128474368787496961)
+- **作者：** [@carolletta](https://x.com/carolletta)
+- **热度：** 18 likes · 1 reposts · 1 bookmarks
+- **发布时间：** 2026-12-03 21:00 CST (UTC+8)
+- **收集时间：** 2026-12-04 09:22 CST (UTC+8)
 
 **提示词正文：**
 
-> Here's the prompts:
->
-> Style:
->
-> Lost 1996 underground industrial trip-hop recording. Late-90s Bristol trip-hop meets early German industrial metal.116 BPM, minor key. Dusty 12-bit sampler breakbeats, slightly swung drum loops, deep analog bass, detuned Rhodes piano, eerie Mellotron textures, haunting tremolo guitar and descending chromatic melodies. Crushing, repetitive, mechanically precise palm-muted guitar riffs, cold sequenced synthesizers, metallic percussion
->
-> …（全文见 [archive/2026-12-03.md](archive/2026-12-03.md)）
+> cinematic ambient drift, melodic electronic, instrumental, slow beatless synth pads and soft drones, gentle counterpoint melody, spacious, contemplative, cosmic, seamless loop, no vocals
 
-### Suno v6：周四通勤重置曲的三种风格与歌词模板
+### Suno V6：带巴洛克色彩的电音流行技术摇滚风格词
 
 - **模型 tags：** `suno`
-- **来源：** [https://x.com/Pomehey/status/2128249852094243082](https://x.com/Pomehey/status/2128249852094243082)
-- **作者：** [@Pomehey](https://x.com/Pomehey)
-- **热度：** 3 likes · 0 reposts · 0 bookmarks
-- **发布时间：** 2026-12-03 06:08 CST (UTC+8)
-- **收集时间：** 2026-12-03 09:23 CST (UTC+8)
+- **来源：** [https://x.com/Gdgtify/status/2128528689101156377](https://x.com/Gdgtify/status/2128528689101156377)
+- **作者：** [@Gdgtify](https://x.com/Gdgtify)
+- **热度：** 4 likes · 0 reposts · 1 bookmarks
+- **发布时间：** 2026-12-04 00:36 CST (UTC+8)
+- **收集时间：** 2026-12-04 09:22 CST (UTC+8)
 
 **提示词正文：**
 
-> 【Suno v6】木曜の朝から疲れが限界な人へ！最新音楽AIで「通勤中に心をリセットする1曲」を作る方法。
+> Suno V6 Style: Baroque-tinged electro-pop technorock, 100 BPM in C minor with harmonic-minor tension and a spiraling descending chorus progression. Heavy dragging kick and tom groove, snappy dry snare, thick melodic bass with warm analog overdrive, sharp clean glassy guitar arpeggios. Hushed close-mic male high-tenor verses with fragile breathy chest voice, audible gasps, theatrical melisma and wide vibrato rising into haunted whispered operatic falsetto; sudden gang-vocal shout hook
 >
-> 木曜日の朝。
-> 週の疲れがどっと溜まって、起きた瞬間から体力ゲージがほとんど残っていない。
+> …（全文见 [archive/2026-12-04.md](archive/2026-12-04.md)）
+
+### Suno：清道夫之歌的分段歌词与人声音色标注
+
+- **模型 tags：** `suno`
+- **来源：** [https://x.com/DreamWvrOH/status/2128611879492657319](https://x.com/DreamWvrOH/status/2128611879492657319)
+- **作者：** [@DreamWvrOH](https://x.com/DreamWvrOH)
+- **热度：** 0 likes · 0 reposts · 0 bookmarks
+- **发布时间：** 2026-12-04 06:06 CST (UTC+8)
+- **收集时间：** 2026-12-04 09:22 CST (UTC+8)
+
+**提示词正文：**
+
+> [Intro — Instrumental]
+> (slow synth pulse building, mechanical clock ticks, deep sub-bass entering)
 >
-> 満員電車や支度の合間にスマホを開いても、SNSの強い言葉やニュースが目に入って、職場に着く前から心がすり減ってしまうことはありませんか？
+> [Verse 1 — Narrator, female alto]
+> We soar through the air
+> But find our meals on the ground,
+> We’ve a keener sense for death
+> Than any vulture or blood‑hound,
+> Some say that we carry souls,
+> Which may or may not be true,
+> And even if it be so
+> The soul we carry today may not be you.
 >
-> そんな木曜の朝に試してほしいのが、自分の今の気分にぴったり合わせた「通勤中に心をリセットする1曲」を音楽AIに作ってもらうことです。
->
-> 使うのは、音楽生成AI「Suno（スノ）」（最新世代v6シリーズ）。
->
-> 日本語でイメージを打つだけで、数十秒〜1分前後で心地よいBGMや、今の自分をそっと支えてくれるオリジナル曲を作りやすいです。
->
-> ・PCブラウザ／スマホアプリ（iOS・Android）の両方に対応
->
-> …（全文见 [archive/2026-12-03.md](archive/2026-12-03.md)）
+> …（全文见 [archive/2026-12-04.md](archive/2026-12-04.md)）
+
+### Suno：黑暗空灵大气 R&B 风格短提示
+
+- **模型 tags：** `suno`
+- **来源：** [https://x.com/ReactivVibeAi/status/2128557530359959858](https://x.com/ReactivVibeAi/status/2128557530359959858)
+- **作者：** [@ReactivVibeAi](https://x.com/ReactivVibeAi)
+- **热度：** 2 likes · 0 reposts · 0 bookmarks
+- **发布时间：** 2026-12-04 02:30 CST (UTC+8)
+- **收集时间：** 2026-12-04 09:22 CST (UTC+8)
+
+**提示词正文：**
+
+> dark, haunting, atmospheric R&B with 808s and heavy bass
 
 ## 收录标准 / Criteria
 
