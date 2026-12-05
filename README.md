@@ -8,16 +8,20 @@ A daily collection of trending sound / music prompts gathered from public posts 
 
 ## 今日热门模型 / Today's trending models
 
-统计仅来自 2026-12-04 实际收录条目中的模型标签（同一条目提及多个模型会分别计数），不虚构数字。
+统计仅来自 2026-12-05 实际收录条目中的模型标签（同一条目提及多个模型会分别计数），不虚构数字。
 
 | 模型 tag | 出现次数 |
 | --- | ---: |
 | [`suno`](#tag-suno) | 3 |
+| [`muse`](#tag-muse) | 1 |
 
 ## 按模型浏览 / Browse by tag
 
 ### <a id="tag-suno"></a>`suno`
 
+- [发给 Muse：结合 Spotify 与 Suno 的每日音乐创作指令](https://x.com/hodu382759/status/2128764966597779470) — @hodu382759 · 175 likes · 14 reposts · 184 bookmarks
+- [Suno：周五夜自我劳慰的三套风格与歌词提示词](https://x.com/Pomehey/status/2128821626728849596) — @Pomehey · 3 likes · 0 reposts · 0 bookmarks
+- [Suno V6-MINI：一振りの思い（Reggae Dub Hip Hop Fusion）](https://x.com/rorotanp/status/2128756141085929587) — @rorotanp · 1 likes · 0 reposts · 0 bookmarks
 - [Suno V6：带巴洛克色彩的电音流行技术摇滚风格词](https://x.com/Gdgtify/status/2128528689101156377) — @Gdgtify · 4 likes · 0 reposts · 1 bookmarks
 - [Suno：清道夫之歌的分段歌词与人声音色标注](https://x.com/DreamWvrOH/status/2128611879492657319) — @DreamWvrOH · 0 likes · 0 reposts · 0 bookmarks
 - [Suno：黑暗空灵大气 R&B 风格短提示](https://x.com/ReactivVibeAi/status/2128557530359959858) — @ReactivVibeAi · 2 likes · 0 reposts · 0 bookmarks
@@ -36,6 +40,10 @@ A daily collection of trending sound / music prompts gathered from public posts 
 - [Suno：用和弦进行标签控制编曲](https://x.com/jasondainter/status/2126228588940726608) — @jasondainter · 52 likes · 5 reposts · 65 bookmarks
 - [Suno 歌词：Eternal Circle](https://x.com/anonymouss4532/status/2126230913227031007) — @anonymouss4532 · 2 likes · 0 reposts · 0 bookmarks
 - [用本地 Agent 驱动 Suno：苏轼《水调歌头》三种风格](https://x.com/vista8/status/2125889795771752875) — @vista8 · 2 likes · 0 reposts · 10 bookmarks
+
+### <a id="tag-muse"></a>`muse`
+
+- [发给 Muse：结合 Spotify 与 Suno 的每日音乐创作指令](https://x.com/hodu382759/status/2128764966597779470) — @hodu382759 · 175 likes · 14 reposts · 184 bookmarks
 
 ### <a id="tag-elevenlabs"></a>`elevenlabs`
 
@@ -57,6 +65,7 @@ A daily collection of trending sound / music prompts gathered from public posts 
 
 ## 最新收集 / Latest collection
 
+- **[2026-12-05](archive/2026-12-05.md)** — 3 条
 - **[2026-12-04](archive/2026-12-04.md)** — 4 条
 - **[2026-12-03](archive/2026-12-03.md)** — 3 条
 - **[2026-12-02](archive/2026-12-02.md)** — 2 条
@@ -66,78 +75,73 @@ A daily collection of trending sound / music prompts gathered from public posts 
 - **[2026-11-28](archive/2026-11-28.md)** — 2 条
 - **[2026-11-27](archive/2026-11-27.md)** — 3 条
 
-### 2026-12-04 精选
+### 2026-12-05 精选
 
-完整正文、热度数字与原帖链接见 [archive/2026-12-04.md](archive/2026-12-04.md)。下方长提示词只展示节选。
+完整正文、热度数字与原帖链接见 [archive/2026-12-05.md](archive/2026-12-05.md)。下方长提示词只展示节选。
 
-当日可复制的完整歌曲/歌词/音色提示词较少，仅收录 4 条。
+当日大量帖是工具盘点、广告或外链，可复制的完整歌曲/歌词提示词较少；另收录 1 条高互动的 Muse 音乐工作流指令，共 3 条。
 
-### 氛围配乐：无歌词的宇宙感电子循环
+### 发给 Muse：结合 Spotify 与 Suno 的每日音乐创作指令
 
-- **模型 tags：** （未提及模型，未标注）
-- **来源：** [https://x.com/carolletta/status/2128474368787496961](https://x.com/carolletta/status/2128474368787496961)
-- **作者：** [@carolletta](https://x.com/carolletta)
-- **热度：** 18 likes · 1 reposts · 1 bookmarks
-- **发布时间：** 2026-12-03 21:00 CST (UTC+8)
-- **收集时间：** 2026-12-04 09:22 CST (UTC+8)
+- **模型 tags：** `suno` `muse`
+- **来源：** [https://x.com/hodu382759/status/2128764966597779470](https://x.com/hodu382759/status/2128764966597779470)
+- **作者：** [@hodu382759](https://x.com/hodu382759)
+- **热度：** 175 likes · 14 reposts · 184 bookmarks
+- **发布时间：** 2026-12-04 16:14 CST (UTC+8)
+- **收集时间：** 2026-12-05 09:25 CST (UTC+8)
 
 **提示词正文：**
 
-> cinematic ambient drift, melodic electronic, instrumental, slow beatless synth pads and soft drones, gentle counterpoint melody, spacious, contemplative, cosmic, seamless loop, no vocals
+> 连接 Spotify，每天研究热门音乐趋势，生成5套原创音乐创作方案，包括歌词、Suno 提示词、封面设计和 MV 分镜。
 
-### Suno V6：带巴洛克色彩的电音流行技术摇滚风格词
+### Suno：周五夜自我劳慰的三套风格与歌词提示词
 
 - **模型 tags：** `suno`
-- **来源：** [https://x.com/Gdgtify/status/2128528689101156377](https://x.com/Gdgtify/status/2128528689101156377)
-- **作者：** [@Gdgtify](https://x.com/Gdgtify)
-- **热度：** 4 likes · 0 reposts · 1 bookmarks
-- **发布时间：** 2026-12-04 00:36 CST (UTC+8)
-- **收集时间：** 2026-12-04 09:22 CST (UTC+8)
+- **来源：** [https://x.com/Pomehey/status/2128821626728849596](https://x.com/Pomehey/status/2128821626728849596)
+- **作者：** [@Pomehey](https://x.com/Pomehey)
+- **热度：** 3 likes · 0 reposts · 0 bookmarks
+- **发布时间：** 2026-12-04 20:00 CST (UTC+8)
+- **收集时间：** 2026-12-05 09:25 CST (UTC+8)
 
 **提示词正文：**
 
-> Suno V6 Style: Baroque-tinged electro-pop technorock, 100 BPM in C minor with harmonic-minor tension and a spiraling descending chorus progression. Heavy dragging kick and tom groove, snappy dry snare, thick melodic bass with warm analog overdrive, sharp clean glassy guitar arpeggios. Hushed close-mic male high-tenor verses with fragile breathy chest voice, audible gasps, theatrical melisma and wide vibrato rising into haunted whispered operatic falsetto; sudden gang-vocal shout hook
+> 【曲①】人の声すら聞きたくない夜に「金曜夜の雨音Lo-fi（歌詞なし）」
 >
-> …（全文见 [archive/2026-12-04.md](archive/2026-12-04.md)）
+> 「もう誰の声も聞きたくない、ただ頭を空っぽにしたい」という夜向け。Customモードで「Instrumental」をONにし、Style欄にそのまま貼るだけです。
+>
+> ーーー【Style欄にコピペ】ーーー
+> Cozy lo-fi hip hop, warm electric piano, gentle vinyl crackle, soft rain ambiance, relaxing Friday night vibe, slow tempo, instrumental
+> ーーーここまでーーー
+>
+> ▼ ポイント：
+> 部屋を暗くしてこれを流しながら温かい飲み物を飲むだけで、オン・オフの切り替えがしやすくなります。
+>
+> ---
+>
+> 【曲②】「今週よく耐えたね」と歌ってもらう「優しい労いバラード」
+>
+> 誰かに優しく肯定してほしい夜向け。Customモードで下の2つをそれぞれの欄にコピペしてみてください。
+>
+> …（全文见 [archive/2026-12-05.md](archive/2026-12-05.md)）
 
-### Suno：清道夫之歌的分段歌词与人声音色标注
+### Suno V6-MINI：一振りの思い（Reggae Dub Hip Hop Fusion）
 
 - **模型 tags：** `suno`
-- **来源：** [https://x.com/DreamWvrOH/status/2128611879492657319](https://x.com/DreamWvrOH/status/2128611879492657319)
-- **作者：** [@DreamWvrOH](https://x.com/DreamWvrOH)
-- **热度：** 0 likes · 0 reposts · 0 bookmarks
-- **发布时间：** 2026-12-04 06:06 CST (UTC+8)
-- **收集时间：** 2026-12-04 09:22 CST (UTC+8)
+- **来源：** [https://x.com/rorotanp/status/2128756141085929587](https://x.com/rorotanp/status/2128756141085929587)
+- **作者：** [@rorotanp](https://x.com/rorotanp)
+- **热度：** 1 likes · 0 reposts · 0 bookmarks
+- **发布时间：** 2026-12-04 15:39 CST (UTC+8)
+- **收集时间：** 2026-12-05 09:25 CST (UTC+8)
 
 **提示词正文：**
 
-> [Intro — Instrumental]
-> (slow synth pulse building, mechanical clock ticks, deep sub-bass entering)
+> SUNO V6-MINI
+> 一振りの思い (Remix)
 >
-> [Verse 1 — Narrator, female alto]
-> We soar through the air
-> But find our meals on the ground,
-> We’ve a keener sense for death
-> Than any vulture or blood‑hound,
-> Some say that we carry souls,
-> Which may or may not be true,
-> And even if it be so
-> The soul we carry today may not be you.
+> style
+> Reggae, Dub Hip Hop Fusion, quirky and minimalist, around 88 BPM, Off-kilter boom-bap groove with dry punchy drums, dusty kick and snare, deep elastic bass, sparse distorted synths, detuned keys, strange samples and subtle analog noise, off beat rhythm guitar skanking, psychedelic atmosphere, male vocal with a detached, half-spoken delivery: conversational, nasal, understated and rhythmically unpredictable, Occasional doubled vocals, whispered ad-libs and sudde
 >
-> …（全文见 [archive/2026-12-04.md](archive/2026-12-04.md)）
-
-### Suno：黑暗空灵大气 R&B 风格短提示
-
-- **模型 tags：** `suno`
-- **来源：** [https://x.com/ReactivVibeAi/status/2128557530359959858](https://x.com/ReactivVibeAi/status/2128557530359959858)
-- **作者：** [@ReactivVibeAi](https://x.com/ReactivVibeAi)
-- **热度：** 2 likes · 0 reposts · 0 bookmarks
-- **发布时间：** 2026-12-04 02:30 CST (UTC+8)
-- **收集时间：** 2026-12-04 09:22 CST (UTC+8)
-
-**提示词正文：**
-
-> dark, haunting, atmospheric R&B with 808s and heavy bass
+> …（全文见 [archive/2026-12-05.md](archive/2026-12-05.md)）
 
 ## 收录标准 / Criteria
 
