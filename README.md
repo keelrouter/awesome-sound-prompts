@@ -8,17 +8,18 @@ A daily collection of trending sound / music prompts gathered from public posts 
 
 ## 今日热门模型 / Today's trending models
 
-统计仅来自 2026-12-05 实际收录条目中的模型标签（同一条目提及多个模型会分别计数），不虚构数字。
+统计仅来自 2026-12-06 实际收录条目中的模型标签（同一条目提及多个模型会分别计数），不虚构数字。
 
 | 模型 tag | 出现次数 |
 | --- | ---: |
-| [`suno`](#tag-suno) | 3 |
-| [`muse`](#tag-muse) | 1 |
+| [`suno`](#tag-suno) | 1 |
+
 
 ## 按模型浏览 / Browse by tag
 
 ### <a id="tag-suno"></a>`suno`
 
+- [Suno V6：《Guardian of the Turning Day》电影管弦风格](https://x.com/DavidLi36143625/status/2129359778103341372) — @DavidLi36143625 · 2 likes · 0 reposts · 1 bookmarks
 - [发给 Muse：结合 Spotify 与 Suno 的每日音乐创作指令](https://x.com/hodu382759/status/2128764966597779470) — @hodu382759 · 175 likes · 14 reposts · 184 bookmarks
 - [Suno：周五夜自我劳慰的三套风格与歌词提示词](https://x.com/Pomehey/status/2128821626728849596) — @Pomehey · 3 likes · 0 reposts · 0 bookmarks
 - [Suno V6-MINI：一振りの思い（Reggae Dub Hip Hop Fusion）](https://x.com/rorotanp/status/2128756141085929587) — @rorotanp · 1 likes · 0 reposts · 0 bookmarks
@@ -60,11 +61,13 @@ A daily collection of trending sound / music prompts gathered from public posts 
 
 ### 未标注模型
 
+- [氛围电子循环配乐（Calabi-Yau 雕塑）](https://x.com/carolletta/status/2129199132229419506) — @carolletta · 9 likes · 0 reposts · 0 bookmarks
 - [氛围配乐：无歌词的宇宙感电子循环](https://x.com/carolletta/status/2128474368787496961) — @carolletta · 18 likes · 1 reposts · 1 bookmarks
 - [钩针双曲面的无人声循环配乐](https://x.com/carolletta/status/2127387213520633976) — @carolletta · 29 likes · 2 reposts · 0 bookmarks
 
 ## 最新收集 / Latest collection
 
+- **[2026-12-06](archive/2026-12-06.md)** — 2 条
 - **[2026-12-05](archive/2026-12-05.md)** — 3 条
 - **[2026-12-04](archive/2026-12-04.md)** — 4 条
 - **[2026-12-03](archive/2026-12-03.md)** — 3 条
@@ -75,73 +78,48 @@ A daily collection of trending sound / music prompts gathered from public posts 
 - **[2026-11-28](archive/2026-11-28.md)** — 2 条
 - **[2026-11-27](archive/2026-11-27.md)** — 3 条
 
-### 2026-12-05 精选
+### 2026-12-06 精选
 
-完整正文、热度数字与原帖链接见 [archive/2026-12-05.md](archive/2026-12-05.md)。下方长提示词只展示节选。
+完整正文、热度数字与原帖链接见 [archive/2026-12-06.md](archive/2026-12-06.md)。下方长提示词只展示节选。
 
-当日大量帖是工具盘点、广告或外链，可复制的完整歌曲/歌词提示词较少；另收录 1 条高互动的 Muse 音乐工作流指令，共 3 条。
+当日大量声音帖是评论、产品介绍，或歌词正文被截断且讨论串中没有全文，最终只收录 2 条可独立复制的音乐提示词。
 
-### 发给 Muse：结合 Spotify 与 Suno 的每日音乐创作指令
-
-- **模型 tags：** `suno` `muse`
-- **来源：** [https://x.com/hodu382759/status/2128764966597779470](https://x.com/hodu382759/status/2128764966597779470)
-- **作者：** [@hodu382759](https://x.com/hodu382759)
-- **热度：** 175 likes · 14 reposts · 184 bookmarks
-- **发布时间：** 2026-12-04 16:14 CST (UTC+8)
-- **收集时间：** 2026-12-05 09:25 CST (UTC+8)
-
-**提示词正文：**
-
-> 连接 Spotify，每天研究热门音乐趋势，生成5套原创音乐创作方案，包括歌词、Suno 提示词、封面设计和 MV 分镜。
-
-### Suno：周五夜自我劳慰的三套风格与歌词提示词
+### Suno V6：《Guardian of the Turning Day》电影管弦风格
 
 - **模型 tags：** `suno`
-- **来源：** [https://x.com/Pomehey/status/2128821626728849596](https://x.com/Pomehey/status/2128821626728849596)
-- **作者：** [@Pomehey](https://x.com/Pomehey)
-- **热度：** 3 likes · 0 reposts · 0 bookmarks
-- **发布时间：** 2026-12-04 20:00 CST (UTC+8)
-- **收集时间：** 2026-12-05 09:25 CST (UTC+8)
+- **来源：** [https://x.com/DavidLi36143625/status/2129359778103341372](https://x.com/DavidLi36143625/status/2129359778103341372)
+- **作者：** [@DavidLi36143625](https://x.com/DavidLi36143625)
+- 所属讨论串：完整提示词见作者自回 https://x.com/DavidLi36143625/status/2129360814608138606
+- 同组回复：https://x.com/DavidLi36143625/status/2129360814608138606
+- **说明：** 同一讨论串的图像/视频分镜见 awesome-video-prompts 当日归档；此处只收录可独立使用的 Suno 风格提示词。
+- **热度：** 2 likes · 0 reposts · 1 bookmarks
+- **发布时间：** 2026-12-06 07:38 CST (UTC+8)
+- **收集时间：** 2026-12-06 09:30 CST (UTC+8)
 
 **提示词正文：**
 
-> 【曲①】人の声すら聞きたくない夜に「金曜夜の雨音Lo-fi（歌詞なし）」
+> Title:
+> Guardian of the Turning Day
 >
-> 「もう誰の声も聞きたくない、ただ頭を空っぽにしたい」という夜向け。Customモードで「Instrumental」をONにし、Style欄にそのまま貼るだけです。
+> Styles:
+> Cinematic orchestral, slow-building pace, slow percussion crescendos shaping a gradual swell, instrumental, sweeping strings, warm brass, gentle woodwinds, emotional orchestral phrasing
 >
-> ーーー【Style欄にコピペ】ーーー
-> Cozy lo-fi hip hop, warm electric piano, gentle vinyl crackle, soft rain ambiance, relaxing Friday night vibe, slow tempo, instrumental
-> ーーーここまでーーー
->
-> ▼ ポイント：
-> 部屋を暗くしてこれを流しながら温かい飲み物を飲むだけで、オン・オフの切り替えがしやすくなります。
->
-> ---
->
-> 【曲②】「今週よく耐えたね」と歌ってもらう「優しい労いバラード」
->
-> 誰かに優しく肯定してほしい夜向け。Customモードで下の2つをそれぞれの欄にコピペしてみてください。
->
-> …（全文见 [archive/2026-12-05.md](archive/2026-12-05.md)）
+> Duration:
+> 2 min 15 sec (135 seconds)
 
-### Suno V6-MINI：一振りの思い（Reggae Dub Hip Hop Fusion）
+### 氛围电子循环配乐（Calabi-Yau 雕塑）
 
-- **模型 tags：** `suno`
-- **来源：** [https://x.com/rorotanp/status/2128756141085929587](https://x.com/rorotanp/status/2128756141085929587)
-- **作者：** [@rorotanp](https://x.com/rorotanp)
-- **热度：** 1 likes · 0 reposts · 0 bookmarks
-- **发布时间：** 2026-12-04 15:39 CST (UTC+8)
-- **收集时间：** 2026-12-05 09:25 CST (UTC+8)
+- **模型 tags：** （未提及模型，未标注）
+- **来源：** [https://x.com/carolletta/status/2129199132229419506](https://x.com/carolletta/status/2129199132229419506)
+- **作者：** [@carolletta](https://x.com/carolletta)
+- **说明：** 原帖写明配乐循环由 MireloAI 生成，未将其写作模型 tag。图像与视频提示词见 awesome-video-prompts 当日归档。
+- **热度：** 9 likes · 0 reposts · 0 bookmarks
+- **发布时间：** 2026-12-05 21:00 CST (UTC+8)
+- **收集时间：** 2026-12-06 09:30 CST (UTC+8)
 
 **提示词正文：**
 
-> SUNO V6-MINI
-> 一振りの思い (Remix)
->
-> style
-> Reggae, Dub Hip Hop Fusion, quirky and minimalist, around 88 BPM, Off-kilter boom-bap groove with dry punchy drums, dusty kick and snare, deep elastic bass, sparse distorted synths, detuned keys, strange samples and subtle analog noise, off beat rhythm guitar skanking, psychedelic atmosphere, male vocal with a detached, half-spoken delivery: conversational, nasal, understated and rhythmically unpredictable, Occasional doubled vocals, whispered ad-libs and sudde
->
-> …（全文见 [archive/2026-12-05.md](archive/2026-12-05.md)）
+> cinematic ambient drift, melodic electronic, instrumental, slow beatless synth pads and soft drones, gentle counterpoint melody, spacious, contemplative, cosmic, seamless loop, no vocals
 
 ## 收录标准 / Criteria
 
