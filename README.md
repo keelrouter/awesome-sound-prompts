@@ -8,17 +8,20 @@ A daily collection of trending sound / music prompts gathered from public posts 
 
 ## 今日热门模型 / Today's trending models
 
-统计仅来自 2026-12-06 实际收录条目中的模型标签（同一条目提及多个模型会分别计数），不虚构数字。
+统计仅来自 2026-12-07 实际收录条目中的模型标签（同一条目提及多个模型会分别计数），不虚构数字。
 
 | 模型 tag | 出现次数 |
 | --- | ---: |
-| [`suno`](#tag-suno) | 1 |
+| [`suno`](#tag-suno) | 2 |
+| [`elevenlabs`](#tag-elevenlabs) | 1 |
 
 
 ## 按模型浏览 / Browse by tag
 
 ### <a id="tag-suno"></a>`suno`
 
+- [Suno：希腊语歌词《Η αγάπη δεν χρειάζεται πολλά》](https://x.com/arikar70/status/2129632924626505816) — @arikar70 · 41 likes · 12 reposts · 0 bookmarks
+- [Suno：希腊语歌词《Η διαδρομή μου δεν διαγράφεται》](https://x.com/arikar70/status/2129510632193970495) — @arikar70 · 37 likes · 12 reposts · 0 bookmarks
 - [Suno V6：《Guardian of the Turning Day》电影管弦风格](https://x.com/DavidLi36143625/status/2129359778103341372) — @DavidLi36143625 · 2 likes · 0 reposts · 1 bookmarks
 - [发给 Muse：结合 Spotify 与 Suno 的每日音乐创作指令](https://x.com/hodu382759/status/2128764966597779470) — @hodu382759 · 175 likes · 14 reposts · 184 bookmarks
 - [Suno：周五夜自我劳慰的三套风格与歌词提示词](https://x.com/Pomehey/status/2128821626728849596) — @Pomehey · 3 likes · 0 reposts · 0 bookmarks
@@ -48,6 +51,7 @@ A daily collection of trending sound / music prompts gathered from public posts 
 
 ### <a id="tag-elevenlabs"></a>`elevenlabs`
 
+- [ElevenLabs：亚特兰大午后人行道氛围歌词/音乐提示词](https://x.com/PrometheanAIX/status/2129623738618417184) — @PrometheanAIX · 22 likes · 1 reposts · 1 bookmarks
 - [ElevenLabs：纽约口音中年推销员音色](https://x.com/grok/status/2127008299283341611) — @grok · 1 likes · 0 reposts · 0 bookmarks
 - [ElevenLabs Sound Effects v2：水晶拾取音效](https://x.com/SandbaseAI/status/2126133006763237495) — @SandbaseAI · 0 likes · 0 reposts · 0 bookmarks
 
@@ -67,6 +71,7 @@ A daily collection of trending sound / music prompts gathered from public posts 
 
 ## 最新收集 / Latest collection
 
+- **[2026-12-07](archive/2026-12-07.md)** — 3 条
 - **[2026-12-06](archive/2026-12-06.md)** — 2 条
 - **[2026-12-05](archive/2026-12-05.md)** — 3 条
 - **[2026-12-04](archive/2026-12-04.md)** — 4 条
@@ -78,48 +83,122 @@ A daily collection of trending sound / music prompts gathered from public posts 
 - **[2026-11-28](archive/2026-11-28.md)** — 2 条
 - **[2026-11-27](archive/2026-11-27.md)** — 3 条
 
-### 2026-12-06 精选
+### 2026-12-07 精选
 
-完整正文、热度数字与原帖链接见 [archive/2026-12-06.md](archive/2026-12-06.md)。下方长提示词只展示节选。
+完整正文、热度数字与原帖链接见 [archive/2026-12-07.md](archive/2026-12-07.md)。下方长提示词只展示节选。
 
-当日大量声音帖是评论、产品介绍，或歌词正文被截断且讨论串中没有全文，最终只收录 2 条可独立复制的音乐提示词。
+当日大量声音帖是工具盘点、付费礼包或只有风格讨论没有可复制歌词/提示词，已如实少收，最终收录 3 条。
 
-### Suno V6：《Guardian of the Turning Day》电影管弦风格
+### Suno：希腊语歌词《Η αγάπη δεν χρειάζεται πολλά》
 
 - **模型 tags：** `suno`
-- **来源：** [https://x.com/DavidLi36143625/status/2129359778103341372](https://x.com/DavidLi36143625/status/2129359778103341372)
-- **作者：** [@DavidLi36143625](https://x.com/DavidLi36143625)
-- 所属讨论串：完整提示词见作者自回 https://x.com/DavidLi36143625/status/2129360814608138606
-- 同组回复：https://x.com/DavidLi36143625/status/2129360814608138606
-- **说明：** 同一讨论串的图像/视频分镜见 awesome-video-prompts 当日归档；此处只收录可独立使用的 Suno 风格提示词。
-- **热度：** 2 likes · 0 reposts · 1 bookmarks
-- **发布时间：** 2026-12-06 07:38 CST (UTC+8)
-- **收集时间：** 2026-12-06 09:30 CST (UTC+8)
+- **来源：** [https://x.com/arikar70/status/2129632924626505816](https://x.com/arikar70/status/2129632924626505816)
+- **作者：** [@arikar70](https://x.com/arikar70)
+- **热度：** 41 likes · 12 reposts · 0 bookmarks
+- **发布时间：** 2026-12-07 01:43 CST (UTC+8)
+- **收集时间：** 2026-12-07 09:35 CST (UTC+8)
 
 **提示词正文：**
 
-> Title:
-> Guardian of the Turning Day
+> Η αγάπη δεν χρειάζεται πολλά!!
+> [Verse 1]
+> Εγώ, κορίτσι μου, νομίζω πως δεν με θες,
+> κι εσύ κολλάς πάνω μου, γεμάτη κέφια και ορμές.
+> Όσες φορές κι αν πω πως σε γνωρίζω,
+> σε λάθος δρόμο βαδίζω και πάλι γυρίζω πίσω.
 >
-> Styles:
-> Cinematic orchestral, slow-building pace, slow percussion crescendos shaping a gradual swell, instrumental, sweeping strings, warm brass, gentle woodwinds, emotional orchestral phrasing
+> Κι ενώ εσύ με ποθείς, εγώ δεν το παίρνω χαμπάρι,
+> κι αναρωτιέμαι γιατί άφησα μόνο του
+> το δικό μου το βλαστάρι.
+> Μετανοώ που έμεινα τόσο καιρό μακριά σου,
+> που έχασα τόσο χρόνο, έξω απ' την αγκαλιά σου.
 >
-> Duration:
-> 2 min 15 sec (135 seconds)
+> [Chorus]
+> Γιατί η αγάπη δεν χρειάζεται πολλά,
+> λέει μονάχα ένα «σε θέλω» αληθινά.
+> Αναρωτιέμαι,
+> γιατί δεν ήρθα πιο νωρίς κοντά σου;
+> Και δεν είχα καταλάβει πόσο ποθώ την αγκαλιά σου.
+>
+> Τώρα νιώθω την αγάπη σου καθαρά,
+> κι όσα δεν έβλεπα, πια είναι φανερά.
+> Πίστευα πως ήταν μια απλή συνήθεια,
+>
+>
+> …（全文见 [archive/2026-12-07.md](archive/2026-12-07.md)）
 
-### 氛围电子循环配乐（Calabi-Yau 雕塑）
+### Suno：希腊语歌词《Η διαδρομή μου δεν διαγράφεται》
 
-- **模型 tags：** （未提及模型，未标注）
-- **来源：** [https://x.com/carolletta/status/2129199132229419506](https://x.com/carolletta/status/2129199132229419506)
-- **作者：** [@carolletta](https://x.com/carolletta)
-- **说明：** 原帖写明配乐循环由 MireloAI 生成，未将其写作模型 tag。图像与视频提示词见 awesome-video-prompts 当日归档。
-- **热度：** 9 likes · 0 reposts · 0 bookmarks
-- **发布时间：** 2026-12-05 21:00 CST (UTC+8)
-- **收集时间：** 2026-12-06 09:30 CST (UTC+8)
+- **模型 tags：** `suno`
+- **来源：** [https://x.com/arikar70/status/2129510632193970495](https://x.com/arikar70/status/2129510632193970495)
+- **作者：** [@arikar70](https://x.com/arikar70)
+- **热度：** 37 likes · 12 reposts · 0 bookmarks
+- **发布时间：** 2026-12-06 17:37 CST (UTC+8)
+- **收集时间：** 2026-12-07 09:35 CST (UTC+8)
 
 **提示词正文：**
 
-> cinematic ambient drift, melodic electronic, instrumental, slow beatless synth pads and soft drones, gentle counterpoint melody, spacious, contemplative, cosmic, seamless loop, no vocals
+> Η διαδρομή μου δεν διαγράφεται!!
+> [Verse 1]
+> Όσα έχω ζήσει δεν χωρούν στη λέξη «πια»,
+> η ιστορία μου δεν αλλάζει κι αυτό μετρά.
+> Αγωνίστηκα, πόνεσα, με επιλογή δική μου,
+> έτσι έδωσα αξία στην ύπαρξή μου.
+>
+> Ποτέ η ύλη δεν ήταν η ουσία της ζωής μου,
+> ούτε καθόριζε τις επιλογές και την οπτική μου.
+> Εσύ κοιτάζεις πόσα έχω τώρα μαγαζιά,
+> εκεί τελειώνει η σκέψη σου, εκεί σταματά. 
+>
+> [Verse 2]
+> Η άποψή σου είναι τόσο μικρή,
+> δεν βλέπεις πέρα από όσα μετράς στη ζωή.
+> Μα όταν εσύ δεν υπήρχες πουθενά,
+> εγώ έβλεπα τη ζωή πολύ πιο βαθιά. 
+>
+> Όλα τα κέρδισα με κόπο και αξία,
+> χωρίς να νιώσω μέσα μου ποτέ ντροπή καμία.
+> Με αγάπη, σεβασμό και σύνεση πορεύτηκα,
+> και όλα με αγώνες τίμιους τα απέκτησα.
+>
+> [Chorus]
+>
+>
+> …（全文见 [archive/2026-12-07.md](archive/2026-12-07.md)）
+
+### ElevenLabs：亚特兰大午后人行道氛围歌词/音乐提示词
+
+- **模型 tags：** `elevenlabs`
+- **来源：** [https://x.com/PrometheanAIX/status/2129623738618417184](https://x.com/PrometheanAIX/status/2129623738618417184)
+- **作者：** [@PrometheanAIX](https://x.com/PrometheanAIX)
+- **说明：** 原帖为 ElevenLabs 付费合作，正文提供了可复制的 Music Prompt。
+- **热度：** 22 likes · 1 reposts · 1 bookmarks
+- **发布时间：** 2026-12-07 01:07 CST (UTC+8)
+- **收集时间：** 2026-12-07 09:35 CST (UTC+8)
+
+**提示词正文：**
+
+> Afternoon sun on the glass by the curb
+>
+> I’m posted up where the crosswalks work
+>
+> Sweet tea in hand and the tempo slow
+>
+> Traffic rolling by but I let it go
+>
+> Downtown steps with a steady stride
+>
+> Sidewalk shining on the Atlanta side
+>
+> Laughs from the block, we alive
+>
+> Sidewalk sunshine, I'm feeling alright
+>
+> Downtown glow in the afternoon light
+>
+> Ride the day slow, let the moment ride
+>
+> In Atlanta, we alive, we alive
 
 ## 收录标准 / Criteria
 
