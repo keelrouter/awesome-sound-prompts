@@ -8,18 +8,18 @@ A daily collection of trending sound / music prompts gathered from public posts 
 
 ## 今日热门模型 / Today's trending models
 
-统计仅来自 2026-12-07 实际收录条目中的模型标签（同一条目提及多个模型会分别计数），不虚构数字。
+统计仅来自 2026-12-08 实际收录条目中的模型标签（同一条目提及多个模型会分别计数），不虚构数字。
 
 | 模型 tag | 出现次数 |
 | --- | ---: |
-| [`suno`](#tag-suno) | 2 |
-| [`elevenlabs`](#tag-elevenlabs) | 1 |
-
+| [`gemini`](#tag-gemini) | 1 |
+| [`suno`](#tag-suno) | 1 |
 
 ## 按模型浏览 / Browse by tag
 
 ### <a id="tag-suno"></a>`suno`
 
+- [Suno：希腊语歌词《Τα μηνύματα της αγάπης》](https://x.com/arikar70/status/2130015880474189920) — @arikar70 · 28 likes · 11 reposts · 0 bookmarks
 - [Suno：希腊语歌词《Η αγάπη δεν χρειάζεται πολλά》](https://x.com/arikar70/status/2129632924626505816) — @arikar70 · 41 likes · 12 reposts · 0 bookmarks
 - [Suno：希腊语歌词《Η διαδρομή μου δεν διαγράφεται》](https://x.com/arikar70/status/2129510632193970495) — @arikar70 · 37 likes · 12 reposts · 0 bookmarks
 - [Suno V6：《Guardian of the Turning Day》电影管弦风格](https://x.com/DavidLi36143625/status/2129359778103341372) — @DavidLi36143625 · 2 likes · 0 reposts · 1 bookmarks
@@ -61,6 +61,7 @@ A daily collection of trending sound / music prompts gathered from public posts 
 
 ### <a id="tag-gemini"></a>`gemini`
 
+- [16 比特 SNES 风格 RPG 首领战 BGM《SKYNET CEO – The Iron Tyrant》音乐提示词](https://x.com/KuonMii_Love/status/2129829344524881956) — @KuonMii_Love · 0 likes · 0 reposts · 1 bookmarks
 - [Gemini 纯器乐：阳光高地骑马的动漫冒险配乐](https://x.com/lran2034/status/2126214452429353076) — @lran2034 · 0 likes · 0 reposts · 0 bookmarks
 
 ### 未标注模型
@@ -71,6 +72,7 @@ A daily collection of trending sound / music prompts gathered from public posts 
 
 ## 最新收集 / Latest collection
 
+- **[2026-12-08](archive/2026-12-08.md)** — 2 条
 - **[2026-12-07](archive/2026-12-07.md)** — 3 条
 - **[2026-12-06](archive/2026-12-06.md)** — 2 条
 - **[2026-12-05](archive/2026-12-05.md)** — 3 条
@@ -83,122 +85,107 @@ A daily collection of trending sound / music prompts gathered from public posts 
 - **[2026-11-28](archive/2026-11-28.md)** — 2 条
 - **[2026-11-27](archive/2026-11-27.md)** — 3 条
 
-### 2026-12-07 精选
+### 2026-12-08 精选
 
-完整正文、热度数字与原帖链接见 [archive/2026-12-07.md](archive/2026-12-07.md)。下方长提示词只展示节选。
+完整正文、热度数字与原帖链接见 [archive/2026-12-08.md](archive/2026-12-08.md)。下方长提示词只展示节选。
 
-当日大量声音帖是工具盘点、付费礼包或只有风格讨论没有可复制歌词/提示词，已如实少收，最终收录 3 条。
+当日声音/音乐类帖子多为平台政策讨论、工具盘点，或只有成品链接而无提示词/歌词正文；最终只收录 2 条带完整歌词或音乐提示词正文的条目。
 
-### Suno：希腊语歌词《Η αγάπη δεν χρειάζεται πολλά》
-
-- **模型 tags：** `suno`
-- **来源：** [https://x.com/arikar70/status/2129632924626505816](https://x.com/arikar70/status/2129632924626505816)
-- **作者：** [@arikar70](https://x.com/arikar70)
-- **热度：** 41 likes · 12 reposts · 0 bookmarks
-- **发布时间：** 2026-12-07 01:43 CST (UTC+8)
-- **收集时间：** 2026-12-07 09:35 CST (UTC+8)
-
-**提示词正文：**
-
-> Η αγάπη δεν χρειάζεται πολλά!!
-> [Verse 1]
-> Εγώ, κορίτσι μου, νομίζω πως δεν με θες,
-> κι εσύ κολλάς πάνω μου, γεμάτη κέφια και ορμές.
-> Όσες φορές κι αν πω πως σε γνωρίζω,
-> σε λάθος δρόμο βαδίζω και πάλι γυρίζω πίσω.
->
-> Κι ενώ εσύ με ποθείς, εγώ δεν το παίρνω χαμπάρι,
-> κι αναρωτιέμαι γιατί άφησα μόνο του
-> το δικό μου το βλαστάρι.
-> Μετανοώ που έμεινα τόσο καιρό μακριά σου,
-> που έχασα τόσο χρόνο, έξω απ' την αγκαλιά σου.
->
-> [Chorus]
-> Γιατί η αγάπη δεν χρειάζεται πολλά,
-> λέει μονάχα ένα «σε θέλω» αληθινά.
-> Αναρωτιέμαι,
-> γιατί δεν ήρθα πιο νωρίς κοντά σου;
-> Και δεν είχα καταλάβει πόσο ποθώ την αγκαλιά σου.
->
-> Τώρα νιώθω την αγάπη σου καθαρά,
-> κι όσα δεν έβλεπα, πια είναι φανερά.
-> Πίστευα πως ήταν μια απλή συνήθεια,
->
->
-> …（全文见 [archive/2026-12-07.md](archive/2026-12-07.md)）
-
-### Suno：希腊语歌词《Η διαδρομή μου δεν διαγράφεται》
+### Suno：希腊语歌词《Τα μηνύματα της αγάπης》
 
 - **模型 tags：** `suno`
-- **来源：** [https://x.com/arikar70/status/2129510632193970495](https://x.com/arikar70/status/2129510632193970495)
+- **来源：** [https://x.com/arikar70/status/2130015880474189920](https://x.com/arikar70/status/2130015880474189920)
 - **作者：** [@arikar70](https://x.com/arikar70)
-- **热度：** 37 likes · 12 reposts · 0 bookmarks
-- **发布时间：** 2026-12-06 17:37 CST (UTC+8)
-- **收集时间：** 2026-12-07 09:35 CST (UTC+8)
+- **热度：** 28 likes · 11 reposts · 0 bookmarks
+- **发布时间：** 2026-12-08 03:05 CST (UTC+8)
+- **收集时间：** 2026-12-08 09:45 CST (UTC+8)
 
 **提示词正文：**
 
-> Η διαδρομή μου δεν διαγράφεται!!
-> [Verse 1]
-> Όσα έχω ζήσει δεν χωρούν στη λέξη «πια»,
-> η ιστορία μου δεν αλλάζει κι αυτό μετρά.
-> Αγωνίστηκα, πόνεσα, με επιλογή δική μου,
-> έτσι έδωσα αξία στην ύπαρξή μου.
+> Τα μηνύματα της αγάπης!!
+> [Verse 1 ]
+> Όταν οι λέξεις κρύβουν νοήματα άγνωστα και κρυφά,
+> μα γνώριμα κι αγαπημένα για μένα και για σένα,
+> τότε όλα μπρος στα μάτια μου
+> φαίνονται πλέον καθαρά.
 >
-> Ποτέ η ύλη δεν ήταν η ουσία της ζωής μου,
-> ούτε καθόριζε τις επιλογές και την οπτική μου.
-> Εσύ κοιτάζεις πόσα έχω τώρα μαγαζιά,
-> εκεί τελειώνει η σκέψη σου, εκεί σταματά. 
+> Κι ό,τι κι αν γίνει, θα στέκομαι πλάι σου πιστή,
+> δεν με νοιάζει αν απλώνεται γύρω μας βαθιά σιωπή.
+> Ξέρω πως εγώ ζω μέσα
+> στης ευτυχίας τη μουσική.
 >
-> [Verse 2]
-> Η άποψή σου είναι τόσο μικρή,
-> δεν βλέπεις πέρα από όσα μετράς στη ζωή.
-> Μα όταν εσύ δεν υπήρχες πουθενά,
-> εγώ έβλεπα τη ζωή πολύ πιο βαθιά. 
->
-> Όλα τα κέρδισα με κόπο και αξία,
-> χωρίς να νιώσω μέσα μου ποτέ ντροπή καμία.
-> Με αγάπη, σεβασμό και σύνεση πορεύτηκα,
-> και όλα με αγώνες τίμιους τα απέκτησα.
+> [Verse 2 ]
+> Μπορεί να γεμίζω την ψυχή μου
+> με της αχόρταγης αγάπης την περισυλλογή,
+> μα ξέρω πως, όπως σ' αγαπώ,
+> μ' αγαπάς κι εσύ.
 >
 > [Chorus]
+> Οι σκέψεις για μας δεν είναι λόγια του αέρα,
+> που σαν αόρατα σήματα πετούν.
+> Είναι λέξεις και μηνύματα
+> που μέσα μας ζουν,
+> κι όπου κι αν είμαστε,
+> «σ' αγαπώ» μας λένε.
 >
->
-> …（全文见 [archive/2026-12-07.md](archive/2026-12-07.md)）
+> [Verse 3]
+> Χαράζουν, σμιλεύουν και δημιουργούν,
 
-### ElevenLabs：亚特兰大午后人行道氛围歌词/音乐提示词
 
-- **模型 tags：** `elevenlabs`
-- **来源：** [https://x.com/PrometheanAIX/status/2129623738618417184](https://x.com/PrometheanAIX/status/2129623738618417184)
-- **作者：** [@PrometheanAIX](https://x.com/PrometheanAIX)
-- **说明：** 原帖为 ElevenLabs 付费合作，正文提供了可复制的 Music Prompt。
-- **热度：** 22 likes · 1 reposts · 1 bookmarks
-- **发布时间：** 2026-12-07 01:07 CST (UTC+8)
-- **收集时间：** 2026-12-07 09:35 CST (UTC+8)
+…（全文见 [archive/2026-12-08.md](archive/2026-12-08.md)）
+
+### 16 比特 SNES 风格 RPG 首领战 BGM《SKYNET CEO – The Iron Tyrant》音乐提示词
+
+- **模型 tags：** `gemini`
+- **来源：** [https://x.com/KuonMii_Love/status/2129829344524881956](https://x.com/KuonMii_Love/status/2129829344524881956)
+- **作者：** [@KuonMii_Love](https://x.com/KuonMii_Love)
+- **热度：** 0 likes · 0 reposts · 1 bookmarks
+- **发布时间：** 2026-12-07 14:44 CST (UTC+8)
+- **收集时间：** 2026-12-08 09:45 CST (UTC+8)
 
 **提示词正文：**
 
-> Afternoon sun on the glass by the curb
->
-> I’m posted up where the crosswalks work
->
-> Sweet tea in hand and the tempo slow
->
-> Traffic rolling by but I let it go
->
-> Downtown steps with a steady stride
->
-> Sidewalk shining on the Atlanta side
->
-> Laughs from the block, we alive
->
-> Sidewalk sunshine, I'm feeling alright
->
-> Downtown glow in the afternoon light
->
-> Ride the day slow, let the moment ride
->
-> In Atlanta, we alive, we alive
+> KUON NO AI RPG ORIGINAL SOUNDTRACK
+> スカイネット社長 ～鋼鉄の狂宴～
+> SKYNET CEO – The Iron Tyrant
+> 曲の長さ：3分00秒
+> スーパーファミコン後期の16ビットRPG風
+> SPC700風サンプリング音源
+> 通常ボス戦専用BGM
+> 不気味、邪悪、重厚、機械的
+> テンポ：145 BPM前後
+> 完全オリジナル楽曲
+> 男性の低く不気味な笑い声あり
+> 歌詞や通常の歌唱は不要
+> 使用音源
+> 不協和音のパイプオルガン
+> 重低音のシンセベース
+> 金属的なパーカッション
+> 高速ストリングス
+> 重厚なティンパニ
+> 不気味な電子音
+> 低い男性の笑い声
+> 楽曲構成
+> 0:00～0:15
+> 不気味な電子音と低音のオルガン。
+> 男性の声：
+> 「フ……フハハハハハハッ！！」
+> 機械的な残響を加える。
+> 0:15～1:00
+> 激しいボス戦のメインテーマ。
+> 重低音と高速ストリングスによる緊迫した旋律。
+> 1:00～1:45
+> 狂気を感じさせるパイプオルガン。
+> 男性の低い笑い声が再び響く。
+> 「フハハハハハッ……！」
+> 1:45～2:30
+> 戦闘が激化する。
+> 金属的なリズムと不協和音を強調する。
+> 2:30～3:00
+> メインテーマへ戻る。
+> 最後に不気味な男性の笑い声を響かせ、自然にループする。
+> English Music Prompt
+> Original three-minute 16-bit SNES-style JRPG boss battle theme. Dark, sinister, mechanical and menacing. SPC700-inspired pipe organ, heavy synthesized bass, dissonant strings, metallic percussion and timpani. Deep male villain laughter: “Fu-ha-ha-ha-ha!” with robotic echo. No singing, no lyrics. Retro sampled audio. Seamless loop.
 
 ## 收录标准 / Criteria
 
