@@ -8,17 +8,19 @@ A daily collection of trending sound / music prompts gathered from public posts 
 
 ## 今日热门模型 / Today's trending models
 
-统计仅来自 2026-12-08 实际收录条目中的模型标签（同一条目提及多个模型会分别计数），不虚构数字。
+统计仅来自 2026-12-09 实际收录条目中的模型标签（同一条目提及多个模型会分别计数），不虚构数字。
 
 | 模型 tag | 出现次数 |
 | --- | ---: |
-| [`gemini`](#tag-gemini) | 1 |
-| [`suno`](#tag-suno) | 1 |
+| [`suno`](#tag-suno) | 3 |
 
 ## 按模型浏览 / Browse by tag
 
 ### <a id="tag-suno"></a>`suno`
 
+- [Suno V6：《それだけで夏だった (Remix)》风格词与完整歌词](https://x.com/rorotanp/status/2130134678032322576) — @rorotanp · 2 likes · 0 reposts · 0 bookmarks
+- [Suno：科幻金属《Beyond All Bounds》歌词与演唱标注](https://x.com/Paulfra07911928/status/2130143678744142029) — @Paulfra07911928 · 0 likes · 0 reposts · 0 bookmarks
+- [Suno：《基督山伯爵》故事歌词（GPT 辅助创作）](https://x.com/kephen20936/status/2130200829944565977) — @kephen20936 · 0 likes · 0 reposts · 0 bookmarks
 - [Suno：希腊语歌词《Τα μηνύματα της αγάπης》](https://x.com/arikar70/status/2130015880474189920) — @arikar70 · 28 likes · 11 reposts · 0 bookmarks
 - [Suno：希腊语歌词《Η αγάπη δεν χρειάζεται πολλά》](https://x.com/arikar70/status/2129632924626505816) — @arikar70 · 41 likes · 12 reposts · 0 bookmarks
 - [Suno：希腊语歌词《Η διαδρομή μου δεν διαγράφεται》](https://x.com/arikar70/status/2129510632193970495) — @arikar70 · 37 likes · 12 reposts · 0 bookmarks
@@ -72,6 +74,7 @@ A daily collection of trending sound / music prompts gathered from public posts 
 
 ## 最新收集 / Latest collection
 
+- **[2026-12-09](archive/2026-12-09.md)** — 3 条
 - **[2026-12-08](archive/2026-12-08.md)** — 2 条
 - **[2026-12-07](archive/2026-12-07.md)** — 3 条
 - **[2026-12-06](archive/2026-12-06.md)** — 2 条
@@ -85,107 +88,188 @@ A daily collection of trending sound / music prompts gathered from public posts 
 - **[2026-11-28](archive/2026-11-28.md)** — 2 条
 - **[2026-11-27](archive/2026-11-27.md)** — 3 条
 
-### 2026-12-08 精选
+### 2026-12-09 精选
 
-完整正文、热度数字与原帖链接见 [archive/2026-12-08.md](archive/2026-12-08.md)。下方长提示词只展示节选。
+完整正文、热度数字与原帖链接见 [archive/2026-12-09.md](archive/2026-12-09.md)。下方长提示词只展示节选。
 
-当日声音/音乐类帖子多为平台政策讨论、工具盘点，或只有成品链接而无提示词/歌词正文；最终只收录 2 条带完整歌词或音乐提示词正文的条目。
+当日声音/音乐类帖子多为 Suno 推出「人工参与」标签的政策讨论，或只有成品链接而无提示词/歌词正文；最终只收录 3 条带完整歌词与风格标注的 Suno 条目。
 
-### Suno：希腊语歌词《Τα μηνύματα της αγάπης》
+### Suno V6：《それだけで夏だった (Remix)》风格词与完整歌词
 
 - **模型 tags：** `suno`
-- **来源：** [https://x.com/arikar70/status/2130015880474189920](https://x.com/arikar70/status/2130015880474189920)
-- **作者：** [@arikar70](https://x.com/arikar70)
-- **热度：** 28 likes · 11 reposts · 0 bookmarks
-- **发布时间：** 2026-12-08 03:05 CST (UTC+8)
-- **收集时间：** 2026-12-08 09:45 CST (UTC+8)
+- **来源：** [https://x.com/rorotanp/status/2130134678032322576](https://x.com/rorotanp/status/2130134678032322576)
+- **作者：** [@rorotanp](https://x.com/rorotanp)
+- **热度：** 2 likes · 0 reposts · 0 bookmarks
+- **发布时间：** 2026-12-08 10:57 CST (UTC+8)
+- **收集时间：** 2026-12-09 09:28 CST (UTC+8)
 
 **提示词正文：**
 
-> Τα μηνύματα της αγάπης!!
-> [Verse 1 ]
-> Όταν οι λέξεις κρύβουν νοήματα άγνωστα και κρυφά,
-> μα γνώριμα κι αγαπημένα για μένα και για σένα,
-> τότε όλα μπρος στα μάτια μου
-> φαίνονται πλέον καθαρά.
+> SUNO V6
+> それだけで夏だった (Remix)
+> この陽気な暑さなのでこの歌にしたわ
+> LIVE感あるようにしました うぷぷぷ(*´ω｀*)
 >
-> Κι ό,τι κι αν γίνει, θα στέκομαι πλάι σου πιστή,
-> δεν με νοιάζει αν απλώνεται γύρω μας βαθιά σιωπή.
-> Ξέρω πως εγώ ζω μέσα
-> στης ευτυχίας τη μουσική.
+> style
+> alternative hip-hop, underground hip-hop, close-up vocal, clear front-to-back depth separation, dramatic climax, live stadium
 >
-> [Verse 2 ]
-> Μπορεί να γεμίζω την ψυχή μου
-> με της αχόρταγης αγάπης την περισυλλογή,
-> μα ξέρω πως, όπως σ' αγαπώ,
-> μ' αγαπάς κι εσύ.
+> 歌詞
+> [Intro]
+>
+> らーら ららー らー
+> あー あー あーーー
+>
+> [Verse 1]
+> [Verse: vocal-led arrangement, no competing instrumental melodies]
+> [Vocal effect: deep shimmer hard reverb and cosmic delay]
+> あーーーつい なーっつがおわり
+> すーずやかな きせーっつー
+> そー だーったらー いいなーってー
+> おもってー たんだーー
+>
+> それでも なーつわ おわらなくて
+> いまでも じーりじり きてる
+> あしたも はればれて きーっとー
+> あついんだーってー
+>
+> [Pre-Chorus]
+>
+> アイスが とけてー わらってー
+> すぐに てから したたってー
+> ぼくの こころまでー
+> あつく なるんだ
+>
+> [Chorus 1]
+>
+> でかけて でかけてー あつすぎて
+> きょーも いやになるんだー
+> そー だーったらー かぜお きーって
+> とーくえ にげていきたーい
+>
+> でかけて でかけてー あつすぎて
+> さんざんな じかん すーぎてー
+> もーう それだけで それだーけで
+> いちにちがすぎてくんだ
+>
+> [Verse 2]
+>
+> よるになれば すこしすずしくて
+> せみのこえが きこえなくなって
+> すこしだけ かなしいような
+> なつのおわりの においがした
+>
+> コンビニのまえで そらをみてた
+> まるい つきが やけにまぶしい
+> どーしてかなー すこしさびしい
+> ぼくのこころ まだ あついまま
+>
+> [Pre-Chorus 2]
+>
+> バスのなか すわってー
+> まどのそと ひかる みち
+> ながれる ひかりがー
+> まぶしくてー
+>
+> [Chorus 2]
+>
+> でかけて でかけてー きょーもまた
+> つめたい みずを のみながら
+> そー だーったらー かぜお きーって
+> ひとやすみ したいだけ
+>
+> でかけて でかけてー じりじりと
+
+…（全文见 [archive/2026-12-09.md](archive/2026-12-09.md)）
+
+### Suno：科幻金属《Beyond All Bounds》歌词与演唱标注
+
+- **模型 tags：** `suno`
+- **来源：** [https://x.com/Paulfra07911928/status/2130143678744142029](https://x.com/Paulfra07911928/status/2130143678744142029)
+- **作者：** [@Paulfra07911928](https://x.com/Paulfra07911928)
+- **热度：** 0 likes · 0 reposts · 0 bookmarks
+- **发布时间：** 2026-12-08 11:33 CST (UTC+8)
+- **收集时间：** 2026-12-09 09:28 CST (UTC+8)
+
+**提示词正文：**
+
+> Here is your two-part Suno prompt, engineered with the requested academic rigor, tactical nomenclature, and ontological dread.
+>
+> ---
+>
+> PART 1: THE LYRICS
+>
+> (Copy and paste this into Suno first)
+>
+> [Spoken Word: Authoritative, deep male voice, like a military astrophysics professor giving a classified briefing]
+> Attention, initiates of the 24th Omnidimensional Operations Squadron. 
+> Observe the topological manifold. 
+> The lattice is not merely a surveillance apparatus; it is a panopticon of quantum entanglement. 
+> Every eye is a macroscopic observer. Every blink is a localized collapse of the wave function. 
+> We operate beyond the standard model.
+>
+> [Verse 1: Industrial beat kicks in, heavy and slow]
+> We traverse the Kaluza-Klein excitations,
+> Folding the brane cosmology with tactical precision.
+> No longer bound by the three-plus-one dimensions,
+> We deploy the sub-etheric projection platforms.
+> Astral phasing through non-Euclidean geometries,
+> Mapping the bulk with ontological weaponry.
+
+…（全文见 [archive/2026-12-09.md](archive/2026-12-09.md)）
+
+### Suno：《基督山伯爵》故事歌词（GPT 辅助创作）
+
+- **模型 tags：** `suno`
+- **来源：** [https://x.com/kephen20936/status/2130200829944565977](https://x.com/kephen20936/status/2130200829944565977)
+- **作者：** [@kephen20936](https://x.com/kephen20936)
+- **热度：** 0 likes · 0 reposts · 0 bookmarks
+- **发布时间：** 2026-12-08 15:20 CST (UTC+8)
+- **收集时间：** 2026-12-09 09:28 CST (UTC+8)
+
+**提示词正文：**
+
+> le Comte de Monte Cristo 
+> by Alexandre Dumas 
+> Song by Suno 
+> Lyrics by OpenAI GPT-6.2(Sol) Medium - Fast w/ 3 Subagents
+>
+> [Verse 1]
+> I heard a scraping through the stone,
+> Three strokes, a pause, then three.
+> I put my ear against the wall.
+> Someone was digging toward me.
+>
+> He’d meant to reach the outer wall.
+> He found my cell instead.
+> He brought me words from half the world
+> And put them in my head.
 >
 > [Chorus]
-> Οι σκέψεις για μας δεν είναι λόγια του αέρα,
-> που σαν αόρατα σήματα πετούν.
-> Είναι λέξεις και μηνύματα
-> που μέσα μας ζουν,
-> κι όπου κι αν είμαστε,
-> «σ' αγαπώ» μας λένε.
+> Stone by stone, night by night,
+> We worked by a thread of candlelight.
+> He taught me how to read the past,
+> And whose hands turned the lock at last.
 >
-> [Verse 3]
-> Χαράζουν, σμιλεύουν και δημιουργούν,
+> [Verse 2]
+> The abbé drew the island’s shape
+> And named the Spada gold.
+> “Remember Monte Cristo, lad,
+> When these old hands are cold.”
+>
+> I held his hand until the dawn.
+> By then his breath was gone.
+> I laid him gently on my bed
+> And drew his shroud around my own.
+>
+> [Bridge]
+> They stitched me in and carried me
+> Past every door I knew.
+> I’d thought to claw through graveyard dirt.
+> Then one said, “One, and two.”
+>
+> [Break — Near Silence]
 
-
-…（全文见 [archive/2026-12-08.md](archive/2026-12-08.md)）
-
-### 16 比特 SNES 风格 RPG 首领战 BGM《SKYNET CEO – The Iron Tyrant》音乐提示词
-
-- **模型 tags：** `gemini`
-- **来源：** [https://x.com/KuonMii_Love/status/2129829344524881956](https://x.com/KuonMii_Love/status/2129829344524881956)
-- **作者：** [@KuonMii_Love](https://x.com/KuonMii_Love)
-- **热度：** 0 likes · 0 reposts · 1 bookmarks
-- **发布时间：** 2026-12-07 14:44 CST (UTC+8)
-- **收集时间：** 2026-12-08 09:45 CST (UTC+8)
-
-**提示词正文：**
-
-> KUON NO AI RPG ORIGINAL SOUNDTRACK
-> スカイネット社長 ～鋼鉄の狂宴～
-> SKYNET CEO – The Iron Tyrant
-> 曲の長さ：3分00秒
-> スーパーファミコン後期の16ビットRPG風
-> SPC700風サンプリング音源
-> 通常ボス戦専用BGM
-> 不気味、邪悪、重厚、機械的
-> テンポ：145 BPM前後
-> 完全オリジナル楽曲
-> 男性の低く不気味な笑い声あり
-> 歌詞や通常の歌唱は不要
-> 使用音源
-> 不協和音のパイプオルガン
-> 重低音のシンセベース
-> 金属的なパーカッション
-> 高速ストリングス
-> 重厚なティンパニ
-> 不気味な電子音
-> 低い男性の笑い声
-> 楽曲構成
-> 0:00～0:15
-> 不気味な電子音と低音のオルガン。
-> 男性の声：
-> 「フ……フハハハハハハッ！！」
-> 機械的な残響を加える。
-> 0:15～1:00
-> 激しいボス戦のメインテーマ。
-> 重低音と高速ストリングスによる緊迫した旋律。
-> 1:00～1:45
-> 狂気を感じさせるパイプオルガン。
-> 男性の低い笑い声が再び響く。
-> 「フハハハハハッ……！」
-> 1:45～2:30
-> 戦闘が激化する。
-> 金属的なリズムと不協和音を強調する。
-> 2:30～3:00
-> メインテーマへ戻る。
-> 最後に不気味な男性の笑い声を響かせ、自然にループする。
-> English Music Prompt
-> Original three-minute 16-bit SNES-style JRPG boss battle theme. Dark, sinister, mechanical and menacing. SPC700-inspired pipe organ, heavy synthesized bass, dissonant strings, metallic percussion and timpani. Deep male villain laughter: “Fu-ha-ha-ha-ha!” with robotic echo. No singing, no lyrics. Retro sampled audio. Seamless loop.
+…（全文见 [archive/2026-12-09.md](archive/2026-12-09.md)）
 
 ## 收录标准 / Criteria
 
