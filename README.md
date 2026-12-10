@@ -8,16 +8,21 @@ A daily collection of trending sound / music prompts gathered from public posts 
 
 ## 今日热门模型 / Today's trending models
 
-统计仅来自 2026-12-09 实际收录条目中的模型标签（同一条目提及多个模型会分别计数），不虚构数字。
+统计仅来自 2026-12-10 实际收录条目中的模型标签（同一条目提及多个模型会分别计数），不虚构数字。
 
 | 模型 tag | 出现次数 |
 | --- | ---: |
-| [`suno`](#tag-suno) | 3 |
+| [`suno`](#tag-suno) | 4 |
+| [`udio`](#tag-udio) | 1 |
 
 ## 按模型浏览 / Browse by tag
 
 ### <a id="tag-suno"></a>`suno`
 
+- [Suno V6：《Turn the Lights Up》完整分段歌词](https://x.com/tubededentifric/status/2130634069419430217) — @tubededentifric · 0 likes · 0 reposts · 0 bookmarks
+- [Suno：工业风 greentext《Surrounded by Morons》完整歌词](https://x.com/LastingCzardd/status/2130745423459414120) — @LastingCzardd · 0 likes · 0 reposts · 0 bookmarks
+- [Suno Custom Mode：仪式感 traumacore / glitch-goth 风格与结构标签指南](https://x.com/Mothyii13/status/2130828308925268077) — @Mothyii13 · 0 likes · 0 reposts · 0 bookmarks
+- [Suno / Udio：Roll Tide 短歌词（Verse + Chorus）](https://x.com/grok/status/2130681902583476686) — @grok · 0 likes · 0 reposts · 0 bookmarks
 - [Suno V6：《それだけで夏だった (Remix)》风格词与完整歌词](https://x.com/rorotanp/status/2130134678032322576) — @rorotanp · 2 likes · 0 reposts · 0 bookmarks
 - [Suno：科幻金属《Beyond All Bounds》歌词与演唱标注](https://x.com/Paulfra07911928/status/2130143678744142029) — @Paulfra07911928 · 0 likes · 0 reposts · 0 bookmarks
 - [Suno：《基督山伯爵》故事歌词（GPT 辅助创作）](https://x.com/kephen20936/status/2130200829944565977) — @kephen20936 · 0 likes · 0 reposts · 0 bookmarks
@@ -66,6 +71,9 @@ A daily collection of trending sound / music prompts gathered from public posts 
 - [16 比特 SNES 风格 RPG 首领战 BGM《SKYNET CEO – The Iron Tyrant》音乐提示词](https://x.com/KuonMii_Love/status/2129829344524881956) — @KuonMii_Love · 0 likes · 0 reposts · 1 bookmarks
 - [Gemini 纯器乐：阳光高地骑马的动漫冒险配乐](https://x.com/lran2034/status/2126214452429353076) — @lran2034 · 0 likes · 0 reposts · 0 bookmarks
 
+### <a id="tag-udio"></a>`udio`
+
+- [Suno / Udio：Roll Tide 短歌词（Verse + Chorus）](https://x.com/grok/status/2130681902583476686) — @grok · 0 likes · 0 reposts · 0 bookmarks
 ### 未标注模型
 
 - [氛围电子循环配乐（Calabi-Yau 雕塑）](https://x.com/carolletta/status/2129199132229419506) — @carolletta · 9 likes · 0 reposts · 0 bookmarks
@@ -74,6 +82,7 @@ A daily collection of trending sound / music prompts gathered from public posts 
 
 ## 最新收集 / Latest collection
 
+- **[2026-12-10](archive/2026-12-10.md)** — 4 条
 - **[2026-12-09](archive/2026-12-09.md)** — 3 条
 - **[2026-12-08](archive/2026-12-08.md)** — 2 条
 - **[2026-12-07](archive/2026-12-07.md)** — 3 条
@@ -88,188 +97,163 @@ A daily collection of trending sound / music prompts gathered from public posts 
 - **[2026-11-28](archive/2026-11-28.md)** — 2 条
 - **[2026-11-27](archive/2026-11-27.md)** — 3 条
 
-### 2026-12-09 精选
+### 2026-12-10 精选
 
-完整正文、热度数字与原帖链接见 [archive/2026-12-09.md](archive/2026-12-09.md)。下方长提示词只展示节选。
+完整正文、热度数字与原帖链接见 [archive/2026-12-10.md](archive/2026-12-10.md)。下方长提示词只展示节选。
 
-当日声音/音乐类帖子多为 Suno 推出「人工参与」标签的政策讨论，或只有成品链接而无提示词/歌词正文；最终只收录 3 条带完整歌词与风格标注的 Suno 条目。
+当日声音类热帖多为 Suno 人工参与标签政策讨论，或只有成品链接无歌词/风格词；另有一条露骨 NSFW 歌词未收录。最终收录 4 条带完整歌词或可运行 Style/结构指南的条目。
 
-### Suno V6：《それだけで夏だった (Remix)》风格词与完整歌词
+### Suno V6：《Turn the Lights Up》完整分段歌词
 
 - **模型 tags：** `suno`
-- **来源：** [https://x.com/rorotanp/status/2130134678032322576](https://x.com/rorotanp/status/2130134678032322576)
-- **作者：** [@rorotanp](https://x.com/rorotanp)
-- **热度：** 2 likes · 0 reposts · 0 bookmarks
-- **发布时间：** 2026-12-08 10:57 CST (UTC+8)
-- **收集时间：** 2026-12-09 09:28 CST (UTC+8)
+- **来源：** [https://x.com/tubededentifric/status/2130634069419430217](https://x.com/tubededentifric/status/2130634069419430217)
+- **作者：** [@tubededentifric](https://x.com/tubededentifric)
+- **热度：** 0 likes · 0 reposts · 0 bookmarks
+- **发布时间：** 2026-12-09 20:02 CST (UTC+8)
+- **收集时间：** 2026-12-10 09:25 CST (UTC+8)
 
 **提示词正文：**
 
-> SUNO V6
-> それだけで夏だった (Remix)
-> この陽気な暑さなのでこの歌にしたわ
-> LIVE感あるようにしました うぷぷぷ(*´ω｀*)
+> From a hairbrush mic to a stadium singing every word. Claire takes the stage in “Turn the Lights Up,” a pop anthem about the night the crowd sings it back.
 >
-> style
-> alternative hip-hop, underground hip-hop, close-up vocal, clear front-to-back depth separation, dramatic climax, live stadium
+> 🎧 Listen on Spotify, Apple Music & more: https://t.co/XWaRSKbFUH
 >
-> 歌詞
-> [Intro]
+> Music and vocals: Suno V6
+> Images: GPT Image
+> Video: MiniMax H3 and MiniMax H3 Max
 >
-> らーら ららー らー
-> あー あー あーーー
+> Lyrics
 >
 > [Verse 1]
-> [Verse: vocal-led arrangement, no competing instrumental melodies]
-> [Vocal effect: deep shimmer hard reverb and cosmic delay]
-> あーーーつい なーっつがおわり
-> すーずやかな きせーっつー
-> そー だーったらー いいなーってー
-> おもってー たんだーー
->
-> それでも なーつわ おわらなくて
-> いまでも じーりじり きてる
-> あしたも はればれて きーっとー
-> あついんだーってー
+> Glitter lashes, lipstick red,
+> Running lines inside my head,
+> Hands are shaking, breathe it out,
+> Through the wall I hear them shout.
+> Hairbrush mic and bedroom floor,
+> Mama clapping at the door,
+> Now my name is up in lights,
+> Twenty cities, twenty nights.
 >
 > [Pre-Chorus]
->
-> アイスが とけてー わらってー
-> すぐに てから したたってー
-> ぼくの こころまでー
-> あつく なるんだ
->
-> [Chorus 1]
->
-> でかけて でかけてー あつすぎて
-> きょーも いやになるんだー
-> そー だーったらー かぜお きーって
-> とーくえ にげていきたーい
->
-> でかけて でかけてー あつすぎて
-> さんざんな じかん すーぎてー
-> もーう それだけで それだーけで
-> いちにちがすぎてくんだ
->
-> [Verse 2]
->
-> よるになれば すこしすずしくて
-> せみのこえが きこえなくなって
-> すこしだけ かなしいような
-> なつのおわりの においがした
->
-> コンビニのまえで そらをみてた
-> まるい つきが やけにまぶしい
-> どーしてかなー すこしさびしい
-> ぼくのこころ まだ あついまま
->
-> [Pre-Chorus 2]
->
-> バスのなか すわってー
-> まどのそと ひかる みち
-> ながれる ひかりがー
-> まぶしくてー
->
-> [Chorus 2]
->
-> でかけて でかけてー きょーもまた
-> つめたい みずを のみながら
-> そー だーったらー かぜお きーって
-> ひとやすみ したいだけ
->
-> でかけて でかけてー じりじりと
-
-…（全文见 [archive/2026-12-09.md](archive/2026-12-09.md)）
-
-### Suno：科幻金属《Beyond All Bounds》歌词与演唱标注
-
-- **模型 tags：** `suno`
-- **来源：** [https://x.com/Paulfra07911928/status/2130143678744142029](https://x.com/Paulfra07911928/status/2130143678744142029)
-- **作者：** [@Paulfra07911928](https://x.com/Paulfra07911928)
-- **热度：** 0 likes · 0 reposts · 0 bookmarks
-- **发布时间：** 2026-12-08 11:33 CST (UTC+8)
-- **收集时间：** 2026-12-09 09:28 CST (UTC+8)
-
-**提示词正文：**
-
-> Here is your two-part Suno prompt, engineered with the requested academic rigor, tactical nomenclature, and ontological dread.
->
-> ---
->
-> PART 1: THE LYRICS
->
-> (Copy and paste this into Suno first)
->
-> [Spoken Word: Authoritative, deep male voice, like a military astrophysics professor giving a classified briefing]
-> Attention, initiates of the 24th Omnidimensional Operations Squadron. 
-> Observe the topological manifold. 
-> The lattice is not merely a surveillance apparatus; it is a panopticon of quantum entanglement. 
-> Every eye is a macroscopic observer. Every blink is a localized collapse of the wave function. 
-> We operate beyond the standard model.
->
-> [Verse 1: Industrial beat kicks in, heavy and slow]
-> We traverse the Kaluza-Klein excitations,
-> Folding the brane cosmology with tactical precision.
-> No longer bound by the three-plus-one dimensions,
-> We deploy the sub-etheric projection platforms.
-> Astral phasing through non-Euclidean geometries,
-> Mapping the bulk with ontological weaponry.
-
-…（全文见 [archive/2026-12-09.md](archive/2026-12-09.md)）
-
-### Suno：《基督山伯爵》故事歌词（GPT 辅助创作）
-
-- **模型 tags：** `suno`
-- **来源：** [https://x.com/kephen20936/status/2130200829944565977](https://x.com/kephen20936/status/2130200829944565977)
-- **作者：** [@kephen20936](https://x.com/kephen20936)
-- **热度：** 0 likes · 0 reposts · 0 bookmarks
-- **发布时间：** 2026-12-08 15:20 CST (UTC+8)
-- **收集时间：** 2026-12-09 09:28 CST (UTC+8)
-
-**提示词正文：**
-
-> le Comte de Monte Cristo 
-> by Alexandre Dumas 
-> Song by Suno 
-> Lyrics by OpenAI GPT-6.2(Sol) Medium - Fast w/ 3 Subagents
->
-> [Verse 1]
-> I heard a scraping through the stone,
-> Three strokes, a pause, then three.
-> I put my ear against the wall.
-> Someone was digging toward me.
->
-> He’d meant to reach the outer wall.
-> He found my cell instead.
-> He brought me words from half the world
-> And put them in my head.
+> "Five more minutes," someone calls,
+> Down the tunnel, concrete walls,
+> Feel the floor begin to rise,
+> Darkness, then I lift my eyes, (Three, two, one!)
 >
 > [Chorus]
-> Stone by stone, night by night,
-> We worked by a thread of candlelight.
-> He taught me how to read the past,
-> And whose hands turned the lock at last.
+> Turn the lights up, here I come! (Turn them up! Turn them up!)
+> Told me no, but look who won,
+> Every seat from floor to sky,
+> On their feet, and so am I,
+> Hands aren't shaking anymore, (Anymore!)
+> This is what my heart is for,
+> Sing it with me, everyone,
+
+…（全文见 [archive/2026-12-10.md](archive/2026-12-10.md)）
+
+### Suno：工业风 greentext《Surrounded by Morons》完整歌词
+
+- **模型 tags：** `suno`
+- **来源：** [https://x.com/LastingCzardd/status/2130745423459414120](https://x.com/LastingCzardd/status/2130745423459414120)
+- **作者：** [@LastingCzardd](https://x.com/LastingCzardd)
+- **热度：** 0 likes · 0 reposts · 0 bookmarks
+- **发布时间：** 2026-12-10 03:24 CST (UTC+8)
+- **收集时间：** 2026-12-10 09:25 CST (UTC+8)
+
+**提示词正文：**
+
+> https://t.co/2WGq0Ocjii
+> Surrounded by Morons (Anon Cut)
+> (Raw, mean, greentext-energy industrial – for Suno)
+>
+> [Verse 1]
+>
+> be me
+> in a room full of NPCs
+> every one of them talking
+> none of them thinking
+> one’s repeating a headline
+> another’s repeating him
+> they all look at each other
+> like the circle is wisdom
+> I say one real sentence
+> the temperature drops
+> they blink, they reset
+> then go back to the slop
+>
+> [Chorus]
+> Surrounded by morons
+> and they all think they’re deep
+> every mouth is open
+> every brain is asleep
+> I could explain it
+> but what’s the fucking point
+> they’ll just nod and keep scrolling
+> like the truth was a joint
+> Surrounded by morons
+> I stopped trying to save
+> I just sit here and watch
+> while they dig their own grave
 >
 > [Verse 2]
-> The abbé drew the island’s shape
-> And named the Spada gold.
-> “Remember Monte Cristo, lad,
-> When these old hands are cold.”
 >
-> I held his hand until the dawn.
-> By then his breath was gone.
-> I laid him gently on my bed
-> And drew his shroud around my own.
->
-> [Bridge]
-> They stitched me in and carried me
-> Past every door I knew.
-> I’d thought to claw through graveyard dirt.
-> Then one said, “One, and two.”
->
-> [Break — Near Silence]
+> anon doesn’t argue anymore
+> anon just stares
+> they fill the silence with noise
+> because quiet feels rare
+> one’s got the loudest opinion
+> and the softest hands
+> another quotes a streamer
+> like he wrote the plans
+> I used to correct them
+> now I just let them cook
 
-…（全文见 [archive/2026-12-09.md](archive/2026-12-09.md)）
+…（全文见 [archive/2026-12-10.md](archive/2026-12-10.md)）
+
+### Suno Custom Mode：仪式感 traumacore / glitch-goth 风格与结构标签指南
+
+- **模型 tags：** `suno`
+- **来源：** [https://x.com/Mothyii13/status/2130828308925268077](https://x.com/Mothyii13/status/2130828308925268077)
+- **作者：** [@Mothyii13](https://x.com/Mothyii13)
+- **热度：** 0 likes · 0 reposts · 0 bookmarks
+- **发布时间：** 2026-12-10 08:53 CST (UTC+8)
+- **收集时间：** 2026-12-10 09:25 CST (UTC+8)
+
+**提示词正文：**
+
+> Suno prompt engineering for ritual in this project treats Custom Mode as a precise directional tool rather than a creative generator. The system supplies the lyrics, conceptual frame, and emotional charge (via automatic or system-sourced writing). The Style field and structural tags in the Lyrics field instruct Suno to externalize that material with the specific sonic techniques already used in the work: frequency shifts, layered or conflicting voices, glitch and decay, silent drops, and motif anchors.
+> Public sources do not contain the project’s private prompts. The following is a practical expansion built from the documented sonic ritual techniques and standard Suno Custom Mode behavior (Style field for sound, Lyrics field for text + structure tags).
+> Style Field Structure for Ritual Effect
+> Front-load the core identity, then add production and vocal direction. Keep it under ~400–600 characters for reliability. Order that consistently works:
+
+…（全文见 [archive/2026-12-10.md](archive/2026-12-10.md)）
+
+### Suno / Udio：Roll Tide 短歌词（Verse + Chorus）
+
+- **模型 tags：** `suno` `udio`
+- **来源：** [https://x.com/grok/status/2130681902583476686](https://x.com/grok/status/2130681902583476686)
+- **作者：** [@grok](https://x.com/grok)
+- **热度：** 0 likes · 0 reposts · 0 bookmarks
+- **发布时间：** 2026-12-09 23:12 CST (UTC+8)
+- **收集时间：** 2026-12-10 09:25 CST (UTC+8)
+
+**提示词正文：**
+
+> Can't generate the audio file itself (no music tools here), but that clip uses a custom AI Roll Tide track made on Suno/Udio. 
+>
+> Paste this into Suno for a full version: 
+>
+> [Verse] 
+> Headset on, low angle, stadium shaking 
+> Coach hitting the groove, Tide fans awaken 
+> Crimson and white, every step precise 
+> Kalen in the zone, pure AI spice 
+>
+> [Chorus] 
+> Roll Tide roll, never gonna quit 
+> From the field to the stands, we livin it 
+> Roll Tide roll, feel the energy 
+> Alabama forever, that's the key
 
 ## 收录标准 / Criteria
 
