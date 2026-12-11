@@ -8,17 +8,20 @@ A daily collection of trending sound / music prompts gathered from public posts 
 
 ## 今日热门模型 / Today's trending models
 
-统计仅来自 2026-12-10 实际收录条目中的模型标签（同一条目提及多个模型会分别计数），不虚构数字。
+统计仅来自 2026-12-11 实际收录条目中的模型标签（同一条目提及多个模型会分别计数），不虚构数字。
 
 | 模型 tag | 出现次数 |
 | --- | ---: |
 | [`suno`](#tag-suno) | 4 |
-| [`udio`](#tag-udio) | 1 |
 
 ## 按模型浏览 / Browse by tag
 
 ### <a id="tag-suno"></a>`suno`
 
+- [Suno V6：《今日という日の名を超えて (Remix)》完整 Style 与分段歌词](https://x.com/rorotanp/status/2130950977331359949) — @rorotanp · 1 likes · 0 reposts · 0 bookmarks
+- [Suno 圣诞爵士叙事曲《For this Christmas night…》完整分段歌词](https://x.com/i7br0ar2kc1ak51/status/2131154501537263754) — @i7br0ar2kc1ak51 · 1 likes · 0 reposts · 0 bookmarks
+- [Suno：《SPINNING CIRCLES AROUND》完整分段歌词](https://x.com/RolandoGar2far/status/2131170869560979949) — @RolandoGar2far · 0 likes · 0 reposts · 0 bookmarks
+- [Suno Style 动态对比公式与可复制动态字符串（作者自回 4/4）](https://x.com/abd_samed43068/status/2130983019724861653) — @abd_samed43068 · 0 likes · 1 reposts · 0 bookmarks
 - [Suno V6：《Turn the Lights Up》完整分段歌词](https://x.com/tubededentifric/status/2130634069419430217) — @tubededentifric · 0 likes · 0 reposts · 0 bookmarks
 - [Suno：工业风 greentext《Surrounded by Morons》完整歌词](https://x.com/LastingCzardd/status/2130745423459414120) — @LastingCzardd · 0 likes · 0 reposts · 0 bookmarks
 - [Suno Custom Mode：仪式感 traumacore / glitch-goth 风格与结构标签指南](https://x.com/Mothyii13/status/2130828308925268077) — @Mothyii13 · 0 likes · 0 reposts · 0 bookmarks
@@ -76,12 +79,14 @@ A daily collection of trending sound / music prompts gathered from public posts 
 - [Suno / Udio：Roll Tide 短歌词（Verse + Chorus）](https://x.com/grok/status/2130681902583476686) — @grok · 0 likes · 0 reposts · 0 bookmarks
 ### 未标注模型
 
+- [蓝草福音风 60 秒音乐提示词：124 BPM、单声道铝带麦克风与四部和声](https://x.com/collema/status/2131062853687746878) — @collema · 8 likes · 0 reposts · 4 bookmarks
 - [氛围电子循环配乐（Calabi-Yau 雕塑）](https://x.com/carolletta/status/2129199132229419506) — @carolletta · 9 likes · 0 reposts · 0 bookmarks
 - [氛围配乐：无歌词的宇宙感电子循环](https://x.com/carolletta/status/2128474368787496961) — @carolletta · 18 likes · 1 reposts · 1 bookmarks
 - [钩针双曲面的无人声循环配乐](https://x.com/carolletta/status/2127387213520633976) — @carolletta · 29 likes · 2 reposts · 0 bookmarks
 
 ## 最新收集 / Latest collection
 
+- **[2026-12-11](archive/2026-12-11.md)** — 5 条
 - **[2026-12-10](archive/2026-12-10.md)** — 4 条
 - **[2026-12-09](archive/2026-12-09.md)** — 3 条
 - **[2026-12-08](archive/2026-12-08.md)** — 2 条
@@ -97,163 +102,147 @@ A daily collection of trending sound / music prompts gathered from public posts 
 - **[2026-11-28](archive/2026-11-28.md)** — 2 条
 - **[2026-11-27](archive/2026-11-27.md)** — 3 条
 
-### 2026-12-10 精选
+### 2026-12-11 精选
 
-完整正文、热度数字与原帖链接见 [archive/2026-12-10.md](archive/2026-12-10.md)。下方长提示词只展示节选。
+完整正文、热度数字与原帖链接见 [archive/2026-12-11.md](archive/2026-12-11.md)。下方长提示词只展示节选。
 
-当日声音类热帖多为 Suno 人工参与标签政策讨论，或只有成品链接无歌词/风格词；另有一条露骨 NSFW 歌词未收录。最终收录 4 条带完整歌词或可运行 Style/结构指南的条目。
+当日声音类热帖多为 Suno 版权诉讼、Edit Lyrics 功能与平台政策讨论，或只有成品链接而无歌词/风格词。最终收录 5 条带完整歌词、Style 描述或可复制 Style 公式的条目。
 
-### Suno V6：《Turn the Lights Up》完整分段歌词
-
-- **模型 tags：** `suno`
-- **来源：** [https://x.com/tubededentifric/status/2130634069419430217](https://x.com/tubededentifric/status/2130634069419430217)
-- **作者：** [@tubededentifric](https://x.com/tubededentifric)
-- **热度：** 0 likes · 0 reposts · 0 bookmarks
-- **发布时间：** 2026-12-09 20:02 CST (UTC+8)
-- **收集时间：** 2026-12-10 09:25 CST (UTC+8)
-
-**提示词正文：**
-
-> From a hairbrush mic to a stadium singing every word. Claire takes the stage in “Turn the Lights Up,” a pop anthem about the night the crowd sings it back.
->
-> 🎧 Listen on Spotify, Apple Music & more: https://t.co/XWaRSKbFUH
->
-> Music and vocals: Suno V6
-> Images: GPT Image
-> Video: MiniMax H3 and MiniMax H3 Max
->
-> Lyrics
->
-> [Verse 1]
-> Glitter lashes, lipstick red,
-> Running lines inside my head,
-> Hands are shaking, breathe it out,
-> Through the wall I hear them shout.
-> Hairbrush mic and bedroom floor,
-> Mama clapping at the door,
-> Now my name is up in lights,
-> Twenty cities, twenty nights.
->
-> [Pre-Chorus]
-> "Five more minutes," someone calls,
-> Down the tunnel, concrete walls,
-> Feel the floor begin to rise,
-> Darkness, then I lift my eyes, (Three, two, one!)
->
-> [Chorus]
-> Turn the lights up, here I come! (Turn them up! Turn them up!)
-> Told me no, but look who won,
-> Every seat from floor to sky,
-> On their feet, and so am I,
-> Hands aren't shaking anymore, (Anymore!)
-> This is what my heart is for,
-> Sing it with me, everyone,
-
-…（全文见 [archive/2026-12-10.md](archive/2026-12-10.md)）
-
-### Suno：工业风 greentext《Surrounded by Morons》完整歌词
+### Suno V6：《今日という日の名を超えて (Remix)》完整 Style 与分段歌词
 
 - **模型 tags：** `suno`
-- **来源：** [https://x.com/LastingCzardd/status/2130745423459414120](https://x.com/LastingCzardd/status/2130745423459414120)
-- **作者：** [@LastingCzardd](https://x.com/LastingCzardd)
-- **热度：** 0 likes · 0 reposts · 0 bookmarks
-- **发布时间：** 2026-12-10 03:24 CST (UTC+8)
-- **收集时间：** 2026-12-10 09:25 CST (UTC+8)
+- **来源：** [https://x.com/rorotanp/status/2130950977331359949](https://x.com/rorotanp/status/2130950977331359949)
+- **作者：** [@rorotanp](https://x.com/rorotanp)
+- **热度：** 1 likes · 0 reposts · 0 bookmarks
+- **发布时间：** 2026-12-10 17:01 CST (UTC+8)
+- **收集时间：** 2026-12-11 09:26 CST (UTC+8)
 
 **提示词正文：**
 
-> https://t.co/2WGq0Ocjii
-> Surrounded by Morons (Anon Cut)
-> (Raw, mean, greentext-energy industrial – for Suno)
+> SUNO V6
+> 今日という日の名を超えて (Remix)
+> MINIってーのV6ー(*´ω｀*)
+> ( ´ー`)ﾌｩｰ．．．ちかれました ｶﾞｸｯ ('､3_ヽ)_
 >
-> [Verse 1]
+> style
+> alternative hip-hop, underground hip-hop, Japanese melodic pop, heartfelt male vocal, 1990's nostalgia game song driving rhythm, rhythmic midtempo, warm mix, piano-led melodic arrangement, rhythmic piano chords, warm expressive strings, soft hip-hop breakbeats, melodic bassline, intimate piano-driven verses, uplifting chorus with sweeping strings, restrained instrumentation beneath the vocals, close-up all vocal, clear front-to-back depth separation, dramatic climax, closing on a gentle harp and string fade-out, any DJ scratch, snare scratch, FM metallic hi-hat solo, short tight quarter-note hits, heartfelt song
 >
-> be me
-> in a room full of NPCs
-> every one of them talking
-> none of them thinking
-> one’s repeating a headline
-> another’s repeating him
-> they all look at each other
-> like the circle is wisdom
-> I say one real sentence
-> the temperature drops
-> they blink, they reset
-> then go back to the slop
+> 歌詞
+> [instrumental Intro]
+> [Chant-like rave vocal shouts, rap interjections, unison boy chorus]
+> [piano / strings long melody]
+> [counter-melody]
+> はー ああああー はー ああー
+>  （はーああーーーー ）
 >
-> [Chorus]
-> Surrounded by morons
-> and they all think they’re deep
-> every mouth is open
-> every brain is asleep
-> I could explain it
-> but what’s the fucking point
-> they’ll just nod and keep scrolling
-> like the truth was a joint
-> Surrounded by morons
-> I stopped trying to save
-> I just sit here and watch
-> while they dig their own grave
+> [post break]
 >
-> [Verse 2]
+> しーずかな　ひかりーが　さしこーーんで
+> きょーと ゆーー ひーを てらしてーる
+> こえに ならない おもいでーも
+> あなたへとーーー
+> つな がーってーーくーーーー・・・
 >
-> anon doesn’t argue anymore
-> anon just stares
-> they fill the silence with noise
-> because quiet feels rare
-> one’s got the loudest opinion
-> and the softest hands
-> another quotes a streamer
-> like he wrote the plans
-> I used to correct them
-> now I just let them cook
+> [drum fill]
 
-…（全文见 [archive/2026-12-10.md](archive/2026-12-10.md)）
+…（全文见 [archive/2026-12-11.md](archive/2026-12-11.md)）
 
-### Suno Custom Mode：仪式感 traumacore / glitch-goth 风格与结构标签指南
+### Suno 圣诞爵士叙事曲《For this Christmas night…》完整分段歌词
 
 - **模型 tags：** `suno`
-- **来源：** [https://x.com/Mothyii13/status/2130828308925268077](https://x.com/Mothyii13/status/2130828308925268077)
-- **作者：** [@Mothyii13](https://x.com/Mothyii13)
-- **热度：** 0 likes · 0 reposts · 0 bookmarks
-- **发布时间：** 2026-12-10 08:53 CST (UTC+8)
-- **收集时间：** 2026-12-10 09:25 CST (UTC+8)
+- **来源：** [https://x.com/i7br0ar2kc1ak51/status/2131154501537263754](https://x.com/i7br0ar2kc1ak51/status/2131154501537263754)
+- **作者：** [@i7br0ar2kc1ak51](https://x.com/i7br0ar2kc1ak51)
+- **热度：** 1 likes · 0 reposts · 0 bookmarks
+- **发布时间：** 2026-12-11 06:30 CST (UTC+8)
+- **收集时间：** 2026-12-11 09:26 CST (UTC+8)
 
 **提示词正文：**
 
-> Suno prompt engineering for ritual in this project treats Custom Mode as a precise directional tool rather than a creative generator. The system supplies the lyrics, conceptual frame, and emotional charge (via automatic or system-sourced writing). The Style field and structural tags in the Lyrics field instruct Suno to externalize that material with the specific sonic techniques already used in the work: frequency shifts, layered or conflicting voices, glitch and decay, silent drops, and motif anchors.
-> Public sources do not contain the project’s private prompts. The following is a practical expansion built from the documented sonic ritual techniques and standard Suno Custom Mode behavior (Style field for sound, Lyrics field for text + structure tags).
-> Style Field Structure for Ritual Effect
-> Front-load the core identity, then add production and vocal direction. Keep it under ~400–600 characters for reliability. Order that consistently works:
+> おはよう投稿
+>
+> 今朝も　クリスマス曲　暖かな家族団欒な曲を紹介
+>
+> おっさんが、おっさんだからなのかもしれないけど、心ウキウキになるようなイマドキ？の歌詞より、家族を思う歌詞とか感謝をこめた歌詞などが、こういうシーズンの歌詞を書くときにそっちに引っ張られる
+>
+> 歌詞を書いて思うのは、子供らが小さかったときに過ごしたクリスマス、ツリーを一緒に飾ったり、サンタの衣装を着て喜ばせたり……まぁ、部屋に入った瞬間に…「パパ……サンタさんいつくるの？」って、娘が小学校に上がるかあがらないかの時にプレゼントを枕元に置いたときに目をあけて、言われたとき……
+>
+> 子供って、変装していてもわかるんだって思った……
+>
+> なんか、思い出話になったけど……今朝もYouTube紹介欄を入れますんで、よかったらどうぞです
+>
+> 【第21弾：-ましろのmerryChristmas-】For this Christmas night…／ 黒井ましろ (MASHIRO persona)【MV】【プレイリスト】
+> https://t.co/xFkUniP5FP
+>
+> ■ 原曲情報
+> 【第21弾：-ましろのmerryChristmas-】第5幕：For this Christmas night…
+>
+> ■ 概要欄（説明文）
+> 静かな夜に舞い踊る粉雪、遠く響く教会の鐘の音。
+> 揺れる暖炉の炎と、温かな食事を囲む笑顔の輪──。
+>
+> 「テーブルを囲んで微笑む、絆に感謝だね。今夜、暖かな食事をくれて……触れ合っている手のひらと、瞳が見つめ合うこの時。今年最後の感謝を込めて……I Love Everyone……Thank you… for this Christmas night…」
+>
+> 第21弾【-ましろのmerryChristmas-】の第5幕を飾るのは、家族や大切な人たちと過ごす穏やかで神聖な聖夜のぬくもりを描いた「ウォーム・クリスマス・ジャズバラード」！
+> テンポ70–78 BPMのゆったりとした優しいリズムに乗せ、Mashiro Bandが奏でる心安らぐホリデー・アンサンブル。
+> 柔らかく広がるローズピアノ、繊細なクリーンギター、温かなエレキベース、穏やかに寄り添う生ドラム。
 
-…（全文见 [archive/2026-12-10.md](archive/2026-12-10.md)）
+…（全文见 [archive/2026-12-11.md](archive/2026-12-11.md)）
 
-### Suno / Udio：Roll Tide 短歌词（Verse + Chorus）
+### Suno：《SPINNING CIRCLES AROUND》完整分段歌词
 
-- **模型 tags：** `suno` `udio`
-- **来源：** [https://x.com/grok/status/2130681902583476686](https://x.com/grok/status/2130681902583476686)
-- **作者：** [@grok](https://x.com/grok)
+- **模型 tags：** `suno`
+- **来源：** [https://x.com/RolandoGar2far/status/2131170869560979949](https://x.com/RolandoGar2far/status/2131170869560979949)
+- **作者：** [@RolandoGar2far](https://x.com/RolandoGar2far)
 - **热度：** 0 likes · 0 reposts · 0 bookmarks
-- **发布时间：** 2026-12-09 23:12 CST (UTC+8)
-- **收集时间：** 2026-12-10 09:25 CST (UTC+8)
+- **发布时间：** 2026-12-11 07:35 CST (UTC+8)
+- **收集时间：** 2026-12-11 09:26 CST (UTC+8)
 
 **提示词正文：**
 
-> Can't generate the audio file itself (no music tools here), but that clip uses a custom AI Roll Tide track made on Suno/Udio. 
+> https://t.co/qdagO1QtUB 
+> @suno  @facebook _ @instagram @YouTube 
+> C K HEBDO ON THE TRACK!!
 >
-> Paste this into Suno for a full version: 
+> “SPINNING CIRCLES AROUND“
 >
-> [Verse] 
-> Headset on, low angle, stadium shaking 
-> Coach hitting the groove, Tide fans awaken 
-> Crimson and white, every step precise 
-> Kalen in the zone, pure AI spice 
+> [ female vocals] “hey CK you think their ready?” Nah no one’s ever ready…. [ DJ scratches] they never ready, The Word of God is too heavy, no one’s ever ready, never ready…
 >
-> [Chorus] 
-> Roll Tide roll, never gonna quit 
-> From the field to the stands, we livin it 
-> Roll Tide roll, feel the energy 
-> Alabama forever, that's the key
+> [verse]
+> I’m born again, I’m torn between my flesh and my sin again, the horns, the trumpets and the drums again, I got my wings on my feet I’m about to run and fly  again, striking with the lightning and the thunder again, C K Hebdo makes  them scratch their heads and wonder again, why the enemies of Christ think their running numbers on Him, (yeah uh) I think their A I is malfunctioning, warning…praying to demons is the dumbest thing, your whole building and foundation is crumbling, in the dark you usually start stumbling, if you won’t call on Jesus (bruh) then stop mumbling, Jesus threw you a Hail Mary and your still fumbling, you remind me of those dudes who say everything came from nothing, you
+
+…（全文见 [archive/2026-12-11.md](archive/2026-12-11.md)）
+
+### 蓝草福音风 60 秒音乐提示词：124 BPM、单声道铝带麦克风与四部和声
+
+- **模型 tags：** （未提及模型，未标注）
+- **来源：** [https://x.com/collema/status/2131062853687746878](https://x.com/collema/status/2131062853687746878)
+- **作者：** [@collema](https://x.com/collema)
+- **热度：** 8 likes · 0 reposts · 4 bookmarks
+- **发布时间：** 2026-12-11 00:25 CST (UTC+8)
+- **收集时间：** 2026-12-11 09:26 CST (UTC+8)
+
+**提示词正文：**
+
+> "60s, 124 BPM. Brisk Soggy Bottom Boys radio-session feel. One mono ribbon mic, boot taps, driving banjo and plucked double bass. Haliey opens spoken in a thick 1960s Appalachian drawl. George picks banjo, Charlie plays bass and sings low, Theo leads, Haliey sings high. Four-bar banjo break after chorus two. Dead serious gospel harmonies. Final chord cuts."
+>
+> tested on slopcannon music, haven't tried suno
+
+### Suno Style 动态对比公式与可复制动态字符串（作者自回 4/4）
+
+- **模型 tags：** `suno`
+- **来源：** [https://x.com/abd_samed43068/status/2130983019724861653](https://x.com/abd_samed43068/status/2130983019724861653)
+- **作者：** [@abd_samed43068](https://x.com/abd_samed43068)
+- 所属讨论串：完整提示词见作者自回 https://x.com/abd_samed43068/status/2130983177376124948
+- **热度：** 0 likes · 1 reposts · 0 bookmarks
+- **发布时间：** 2026-12-10 19:08 CST (UTC+8)
+- **收集时间：** 2026-12-11 09:26 CST (UTC+8)
+
+**提示词正文：**
+
+> 4/4 🧵: Copy-Paste Dynamic Strings
+> ​Use these concise formulas on your next generation for natural, studio-grade movement:
+> • Cyberpunk Afrobeat, Explosive Percussion Drops, Wide Dynamic Range
+> • Arabic Lo-Fi, Intimate Whispered Vocals, Warm Tape Compression
 
 ## 收录标准 / Criteria
 
