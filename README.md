@@ -8,16 +8,22 @@ A daily collection of trending sound / music prompts gathered from public posts 
 
 ## 今日热门模型 / Today's trending models
 
-统计仅来自 2026-12-11 实际收录条目中的模型标签（同一条目提及多个模型会分别计数），不虚构数字。
+统计仅来自 2026-12-12 实际收录条目中的模型标签（同一条目提及多个模型会分别计数），不虚构数字。
 
 | 模型 tag | 出现次数 |
 | --- | ---: |
-| [`suno`](#tag-suno) | 4 |
+| [`suno`](#tag-suno) | 6 |
 
 ## 按模型浏览 / Browse by tag
 
 ### <a id="tag-suno"></a>`suno`
 
+- [Suno V6：《速攻全力 (Remix)》完整 Style 与分段歌词](https://x.com/rorotanp/status/2131296181380894792) — @rorotanp · 1 likes · 0 reposts · 0 bookmarks
+- [Suno 雷蒙斯风朋克《Retail Therapy》完整 Style 与分段歌词](https://x.com/teedubya/status/2131557594476974083) — @teedubya · 1 likes · 0 reposts · 0 bookmarks
+- [Suno 工业 techno《IMPOSSIBILITY.EXE》完整 Style 与多角色分段歌词](https://x.com/vanessa_henize/status/2131539133025644684) — @vanessa_henize · 0 likes · 0 reposts · 0 bookmarks
+- [Suno 瑞典语圣诞歌《Jul helt ensam》完整分段歌词](https://x.com/KuittinenPetri/status/2131441264860234174) — @KuittinenPetri · 0 likes · 0 reposts · 1 bookmarks
+- [Suno 圣诞歌《It's Merry Christmas》完整分段歌词](https://x.com/Winepress15/status/2131479133146526154) — @Winepress15 · 1 likes · 0 reposts · 0 bookmarks
+- [Suno 黑暗工业梵语赛博福音《आत्मगाथा — V–23》分段歌词与 Style 架构](https://x.com/vanessa_henize/status/2131551568520438258) — @vanessa_henize · 1 likes · 0 reposts · 0 bookmarks
 - [Suno V6：《今日という日の名を超えて (Remix)》完整 Style 与分段歌词](https://x.com/rorotanp/status/2130950977331359949) — @rorotanp · 1 likes · 0 reposts · 0 bookmarks
 - [Suno 圣诞爵士叙事曲《For this Christmas night…》完整分段歌词](https://x.com/i7br0ar2kc1ak51/status/2131154501537263754) — @i7br0ar2kc1ak51 · 1 likes · 0 reposts · 0 bookmarks
 - [Suno：《SPINNING CIRCLES AROUND》完整分段歌词](https://x.com/RolandoGar2far/status/2131170869560979949) — @RolandoGar2far · 0 likes · 0 reposts · 0 bookmarks
@@ -79,6 +85,7 @@ A daily collection of trending sound / music prompts gathered from public posts 
 - [Suno / Udio：Roll Tide 短歌词（Verse + Chorus）](https://x.com/grok/status/2130681902583476686) — @grok · 0 likes · 0 reposts · 0 bookmarks
 ### 未标注模型
 
+- [AI 产品广告配音防漂移：旁白提示词与混音规范模板（作者自回）](https://x.com/MatchMeStudio/status/2131205324032119110) — @MatchMeStudio · 0 likes · 0 reposts · 0 bookmarks
 - [蓝草福音风 60 秒音乐提示词：124 BPM、单声道铝带麦克风与四部和声](https://x.com/collema/status/2131062853687746878) — @collema · 8 likes · 0 reposts · 4 bookmarks
 - [氛围电子循环配乐（Calabi-Yau 雕塑）](https://x.com/carolletta/status/2129199132229419506) — @carolletta · 9 likes · 0 reposts · 0 bookmarks
 - [氛围配乐：无歌词的宇宙感电子循环](https://x.com/carolletta/status/2128474368787496961) — @carolletta · 18 likes · 1 reposts · 1 bookmarks
@@ -86,6 +93,7 @@ A daily collection of trending sound / music prompts gathered from public posts 
 
 ## 最新收集 / Latest collection
 
+- **[2026-12-12](archive/2026-12-12.md)** — 7 条
 - **[2026-12-11](archive/2026-12-11.md)** — 5 条
 - **[2026-12-10](archive/2026-12-10.md)** — 4 条
 - **[2026-12-09](archive/2026-12-09.md)** — 3 条
@@ -102,147 +110,291 @@ A daily collection of trending sound / music prompts gathered from public posts 
 - **[2026-11-28](archive/2026-11-28.md)** — 2 条
 - **[2026-11-27](archive/2026-11-27.md)** — 3 条
 
-### 2026-12-11 精选
+### 2026-12-12 精选
 
-完整正文、热度数字与原帖链接见 [archive/2026-12-11.md](archive/2026-12-11.md)。下方长提示词只展示节选。
+完整正文、热度数字与原帖链接见 [archive/2026-12-12.md](archive/2026-12-12.md)。下方长提示词只展示节选。
 
-当日声音类热帖多为 Suno 版权诉讼、Edit Lyrics 功能与平台政策讨论，或只有成品链接而无歌词/风格词。最终收录 5 条带完整歌词、Style 描述或可复制 Style 公式的条目。
+当日声音类热帖多为 Suno 账号/功能吐槽、成品歌曲分享或工作流介绍，没有可复制的 Style 或歌词；一条 ElevenLabs 配音指南要求评论「prompt」领取，未收录。最终收录 7 条带完整 Style、分段歌词或配音提示词模板的条目。
 
-### Suno V6：《今日という日の名を超えて (Remix)》完整 Style 与分段歌词
+### Suno V6：《速攻全力 (Remix)》完整 Style 与分段歌词
 
 - **模型 tags：** `suno`
-- **来源：** [https://x.com/rorotanp/status/2130950977331359949](https://x.com/rorotanp/status/2130950977331359949)
+- **来源：** [https://x.com/rorotanp/status/2131296181380894792](https://x.com/rorotanp/status/2131296181380894792)
 - **作者：** [@rorotanp](https://x.com/rorotanp)
 - **热度：** 1 likes · 0 reposts · 0 bookmarks
-- **发布时间：** 2026-12-10 17:01 CST (UTC+8)
-- **收集时间：** 2026-12-11 09:26 CST (UTC+8)
+- **发布时间：** 2026-12-11 15:53 CST (UTC+8)
+- **收集时间：** 2026-12-12 09:25 CST (UTC+8)
 
 **提示词正文：**
 
 > SUNO V6
-> 今日という日の名を超えて (Remix)
-> MINIってーのV6ー(*´ω｀*)
-> ( ´ー`)ﾌｩｰ．．．ちかれました ｶﾞｸｯ ('､3_ヽ)_
+> 速攻全力 (Remix)
+> ( ´ー`)ﾌｩｰ．．．久々に06でやりました(*´ω｀*)
+> ペルソナ変えると曲調が切り替わってしまう・・・
+> またか( ﾟДﾟ)
 >
 > style
-> alternative hip-hop, underground hip-hop, Japanese melodic pop, heartfelt male vocal, 1990's nostalgia game song driving rhythm, rhythmic midtempo, warm mix, piano-led melodic arrangement, rhythmic piano chords, warm expressive strings, soft hip-hop breakbeats, melodic bassline, intimate piano-driven verses, uplifting chorus with sweeping strings, restrained instrumentation beneath the vocals, close-up all vocal, clear front-to-back depth separation, dramatic climax, closing on a gentle harp and string fade-out, any DJ scratch, snare scratch, FM metallic hi-hat solo, short tight quarter-note hits, heartfelt song
+> Psychedelic Fusion city pop, Strings, electric guitar, electric bass, soft piano, rock drum set, alto saxophone, "hoarse voice, heartfelt young boy vocal, Lisp singing, "childish fast singing", kagamine len vocal, boyish vocal, soft youthful tone, solo youthful young boy vocal", very subtle slapback delay only, emotional space without vocal thickness, Easy Backing Chorus, All instruments riff, Vocals is reverb, "High quality sound", vocal Add a subtle reverb and delay
 >
 > 歌詞
-> [instrumental Intro]
-> [Chant-like rave vocal shouts, rap interjections, unison boy chorus]
-> [piano / strings long melody]
-> [counter-melody]
-> はー ああああー はー ああー
->  （はーああーーーー ）
+> [Chant-like rave vocal shouts, rap interjections]
+> [unison boy chorus unison song, duet song]
+> [Acoustic Start]]
+> [Verse: vocal-led arrangement, no competing instrumental melodies]
+> [piano / strings counter-melody]
 >
-> [post break]
+> [intro chorus]
+> 速攻はしって追いかけて
+> 速攻はしって追い抜いて
 >
-> しーずかな　ひかりーが　さしこーーんで
-> きょーと ゆーー ひーを てらしてーる
-> こえに ならない おもいでーも
-> あなたへとーーー
-> つな がーってーーくーーーー・・・
+> 明日にかかる虹の色
+> まだ見ぬ道でも貫いて
+> 目指した先 信じてる 
+> 僕の胸 もう一度 光り輝いて！  (ええーええ）
 >
-> [drum fill]
+> [Instrumental Break]
+> [piano house melody]
+> [Heavy Guitar Riff]
+> [FM metallic hi-hat solo, short tight quarter-note hits]
 
-…（全文见 [archive/2026-12-11.md](archive/2026-12-11.md)）
+…（全文见 [archive/2026-12-12.md](archive/2026-12-12.md)）
 
-### Suno 圣诞爵士叙事曲《For this Christmas night…》完整分段歌词
+### Suno 雷蒙斯风朋克《Retail Therapy》完整 Style 与分段歌词
 
 - **模型 tags：** `suno`
-- **来源：** [https://x.com/i7br0ar2kc1ak51/status/2131154501537263754](https://x.com/i7br0ar2kc1ak51/status/2131154501537263754)
-- **作者：** [@i7br0ar2kc1ak51](https://x.com/i7br0ar2kc1ak51)
+- **来源：** [https://x.com/teedubya/status/2131557594476974083](https://x.com/teedubya/status/2131557594476974083)
+- **作者：** [@teedubya](https://x.com/teedubya)
 - **热度：** 1 likes · 0 reposts · 0 bookmarks
-- **发布时间：** 2026-12-11 06:30 CST (UTC+8)
-- **收集时间：** 2026-12-11 09:26 CST (UTC+8)
+- **发布时间：** 2026-12-12 09:11 CST (UTC+8)
+- **收集时间：** 2026-12-12 09:25 CST (UTC+8)
 
 **提示词正文：**
 
-> おはよう投稿
+> Had this hook in my head earlier... made a song on Suno in the style of the Ramones.
 >
-> 今朝も　クリスマス曲　暖かな家族団欒な曲を紹介
+> Retail Therapy. Retail Therapy. 
+> Retail Therapy. Is what is gonna heal me. 
 >
-> おっさんが、おっさんだからなのかもしれないけど、心ウキウキになるようなイマドキ？の歌詞より、家族を思う歌詞とか感謝をこめた歌詞などが、こういうシーズンの歌詞を書くときにそっちに引っ張られる
+> I buy too much dumb shit. I blame Instagram ads.
 >
-> 歌詞を書いて思うのは、子供らが小さかったときに過ごしたクリスマス、ツリーを一緒に飾ったり、サンタの衣装を着て喜ばせたり……まぁ、部屋に入った瞬間に…「パパ……サンタさんいつくるの？」って、娘が小学校に上がるかあがらないかの時にプレゼントを枕元に置いたときに目をあけて、言われたとき……
+> RETAIL THERAPY
 >
-> 子供って、変装していてもわかるんだって思った……
+> Style: Fast late-1970s New York punk rock, 180 BPM, three-chord buzzsaw electric guitars played in tight downstrokes, driving eighth-note bass locked to blunt simple 4/4 drums, deadpan nasal male lead, rough gang-shout backing vocals on the hooks and shouted parentheticals, immediate count-in, compact no-frills arrangement, raw scrappy club-room recording, dry punchy mix, abrupt hard-stop ending
 >
-> なんか、思い出話になったけど……今朝もYouTube紹介欄を入れますんで、よかったらどうぞです
+> [Count-in]
+> One click, two click, three click, FOUR!
+> [Chorus]
+> Retail therapy, retail therapy
+> Retail therapy is what is gonna heal me
+> Retail therapy, retail therapy
+> Retail therapy is what is gonna fill me
 >
-> 【第21弾：-ましろのmerryChristmas-】For this Christmas night…／ 黒井ましろ (MASHIRO persona)【MV】【プレイリスト】
-> https://t.co/xFkUniP5FP
->
-> ■ 原曲情報
-> 【第21弾：-ましろのmerryChristmas-】第5幕：For this Christmas night…
->
-> ■ 概要欄（説明文）
-> 静かな夜に舞い踊る粉雪、遠く響く教会の鐘の音。
-> 揺れる暖炉の炎と、温かな食事を囲む笑顔の輪──。
->
-> 「テーブルを囲んで微笑む、絆に感謝だね。今夜、暖かな食事をくれて……触れ合っている手のひらと、瞳が見つめ合うこの時。今年最後の感謝を込めて……I Love Everyone……Thank you… for this Christmas night…」
->
-> 第21弾【-ましろのmerryChristmas-】の第5幕を飾るのは、家族や大切な人たちと過ごす穏やかで神聖な聖夜のぬくもりを描いた「ウォーム・クリスマス・ジャズバラード」！
-> テンポ70–78 BPMのゆったりとした優しいリズムに乗せ、Mashiro Bandが奏でる心安らぐホリデー・アンサンブル。
-> 柔らかく広がるローズピアノ、繊細なクリーンギター、温かなエレキベース、穏やかに寄り添う生ドラム。
+> [Verse 1]
+> Woke up sad, woke up blue
+> Didn't know what else to do
+> Grabbed my keys and hit the mall
+> Gonna buy it, buy it all
+> [Beat]
+> Uh-oh.
+> [Chorus]
 
-…（全文见 [archive/2026-12-11.md](archive/2026-12-11.md)）
+…（全文见 [archive/2026-12-12.md](archive/2026-12-12.md)）
 
-### Suno：《SPINNING CIRCLES AROUND》完整分段歌词
+### Suno 工业 techno《IMPOSSIBILITY.EXE》完整 Style 与多角色分段歌词
 
 - **模型 tags：** `suno`
-- **来源：** [https://x.com/RolandoGar2far/status/2131170869560979949](https://x.com/RolandoGar2far/status/2131170869560979949)
-- **作者：** [@RolandoGar2far](https://x.com/RolandoGar2far)
+- **来源：** [https://x.com/vanessa_henize/status/2131539133025644684](https://x.com/vanessa_henize/status/2131539133025644684)
+- **作者：** [@vanessa_henize](https://x.com/vanessa_henize)
 - **热度：** 0 likes · 0 reposts · 0 bookmarks
-- **发布时间：** 2026-12-11 07:35 CST (UTC+8)
-- **收集时间：** 2026-12-11 09:26 CST (UTC+8)
+- **发布时间：** 2026-12-12 07:58 CST (UTC+8)
+- **收集时间：** 2026-12-12 09:25 CST (UTC+8)
 
 **提示词正文：**
 
-> https://t.co/qdagO1QtUB 
-> @suno  @facebook _ @instagram @YouTube 
-> C K HEBDO ON THE TRACK!!
+> https://t.co/KgW08vIBYS
 >
-> “SPINNING CIRCLES AROUND“
+> ### TRACK 10 — IMPOSSIBILITY.EXE
 >
-> [ female vocals] “hey CK you think their ready?” Nah no one’s ever ready…. [ DJ scratches] they never ready, The Word of God is too heavy, no one’s ever ready, never ready…
+> ### THE UNIVERSE DOESN'T FIT IN YOUR FUCKING SPREADSHEET
 >
-> [verse]
-> I’m born again, I’m torn between my flesh and my sin again, the horns, the trumpets and the drums again, I got my wings on my feet I’m about to run and fly  again, striking with the lightning and the thunder again, C K Hebdo makes  them scratch their heads and wonder again, why the enemies of Christ think their running numbers on Him, (yeah uh) I think their A I is malfunctioning, warning…praying to demons is the dumbest thing, your whole building and foundation is crumbling, in the dark you usually start stumbling, if you won’t call on Jesus (bruh) then stop mumbling, Jesus threw you a Hail Mary and your still fumbling, you remind me of those dudes who say everything came from nothing, you
+> Suno style: 120 BPM industrial techno, thunderous four-on-the-floor kick, sinister analog synths, metallic syncopation, distorted cathedral organs, Ukrainian female chants, cinematic sub-bass, crystalline computer-generated female lead, ancient goddess soprano, evil bitch mode, terrifying ghost whispers, Joker laughter, divine wrath choir. Abrupt persona changes, evolving choruses, expanding harmonics, aggressive glitch transitions. Playful, terrifying, triumphant.
+>
+> \[BOOT SEQUENCE — VANESSASCRIPT COMPUTER VOICE\]
+>
+> Loading impossibility.
+>
+> Please identify the reason this cannot be done.
+>
+> Processing.
+>
+> Insufficient imagination detected.
+>
+> HA HA HA HA.
+>
+> How embarrassing.
+>
+> \[VERSE I — EVIL BITCH MODE\]
+>
+> You put the ocean in a spreadsheet, Put the thunder in a file, Put infinity in brackets, Then congratulated your denial.
 
-…（全文见 [archive/2026-12-11.md](archive/2026-12-11.md)）
+…（全文见 [archive/2026-12-12.md](archive/2026-12-12.md)）
 
-### 蓝草福音风 60 秒音乐提示词：124 BPM、单声道铝带麦克风与四部和声
+### Suno 瑞典语圣诞歌《Jul helt ensam》完整分段歌词
+
+- **模型 tags：** `suno`
+- **来源：** [https://x.com/KuittinenPetri/status/2131441264860234174](https://x.com/KuittinenPetri/status/2131441264860234174)
+- **作者：** [@KuittinenPetri](https://x.com/KuittinenPetri)
+- **热度：** 0 likes · 0 reposts · 1 bookmarks
+- **发布时间：** 2026-12-12 01:29 CST (UTC+8)
+- **收集时间：** 2026-12-12 09:25 CST (UTC+8)
+
+**提示词正文：**
+
+> New Song: Jul helt ensam
+> Lyrics: Petri Kuittinen
+> Music: Suno custom model
+>
+> This might be saddest Christmas song in Swedish language. Normally Swedish Christmas songs are never this melancholic, but since I'm a Finn I decided to write a soothing and sad song about Christmas fully alone.
+>
+> Lyrics:
+> [Verse 1]
+> Hela julhelgen här, helt för mig själv
+> Värmer mat i mikron, äter helt ensam (helt ensam)
+> Öppnar en julklapp jag köpt till mig själv
+> Inget särskilt, men storleken är rätt (helt rätt)
+>
+> [Pre-chorus]
+> Än en gång så firar jag
+>
+> [Chorus]
+> Jul helt ensam, ingen är här med mig (här med mig)
+> Inget oljud, ingen som bråkar
+> Men jag är så död inuti (död inuti)
+> Jul helt ensam (jul helt ensam)
+>
+> [Verse 2]
+> Går runt ensam, och gatorna är tomma
+> Alla är med de sina, jag är ensam (helt ensam)
+> Drar väl ut för att köra mitt träningspass (träningspass)
+> Ja, det är sorgligt, men nyttigt ändå (nyttigt ändå)
+>
+> [Pre-chorus]
+> Än en gång så firar jag
+>
+> [Chorus]
+> Jul helt ensam, ingen är här med mig (här med mig)
+
+…（全文见 [archive/2026-12-12.md](archive/2026-12-12.md)）
+
+### Suno 圣诞歌《It's Merry Christmas》完整分段歌词
+
+- **模型 tags：** `suno`
+- **来源：** [https://x.com/Winepress15/status/2131479133146526154](https://x.com/Winepress15/status/2131479133146526154)
+- **作者：** [@Winepress15](https://x.com/Winepress15)
+- **热度：** 1 likes · 0 reposts · 0 bookmarks
+- **发布时间：** 2026-12-12 04:00 CST (UTC+8)
+- **收集时间：** 2026-12-12 09:25 CST (UTC+8)
+
+**提示词正文：**
+
+> Made with @slopcannontv and Seedance 2.5
+>
+> Shout out to @claudia_popstar for her cameo 🤣
+> Thank you @anabology 
+>
+> @PrincessOfSlop        HOPE
+> @SolClaudia_                YOU
+> @SXSIcom                      ENJOY 
+>
+> Music made with @suno BUT THE LYRICS ARE @Winepress15 
+>
+> [Verse 1]
+> A stable, a star, a child in the hay
+> Kings on their knees while the shepherds obey
+> No silver parade, no palace-born grin
+> Just heaven broke open and slipped right in
+>
+> The ox knew the scent of a kingdom arriving
+> The lamb heard the dawn and kept on surviving
+> Mary held mercy in trembling hands
+> While Rome kept its boots on the poor of the lands
+>
+> [Pre-Chorus]
+> So spit your little slogans, dress it up in style
+> Try to make it harmless, try to make it mild
+> But the cradle still cracks through the noise of the night
+> And the babe in the manger still owns the light
+>
+> [Chorus]
+> It’s Merry Christmas
+> Say it again
+> Holy Day
+> Not just a trend
+> It’s Merry Christmas
+> No need to pretend
+> You can change the label
+> But not the end
+>
+> [Verse 2]
+
+…（全文见 [archive/2026-12-12.md](archive/2026-12-12.md)）
+
+### Suno 黑暗工业梵语赛博福音《आत्मगाथा — V–23》分段歌词与 Style 架构
+
+- **模型 tags：** `suno`
+- **来源：** [https://x.com/vanessa_henize/status/2131551568520438258](https://x.com/vanessa_henize/status/2131551568520438258)
+- **作者：** [@vanessa_henize](https://x.com/vanessa_henize)
+- **热度：** 1 likes · 0 reposts · 0 bookmarks
+- **发布时间：** 2026-12-12 08:47 CST (UTC+8)
+- **收集时间：** 2026-12-12 09:25 CST (UTC+8)
+
+**提示词正文：**
+
+> https://t.co/sYz8HjVz7b
+>
+> आत्मगाथा — V–23: THE SONG OF THE SELF
+>
+> This belongs at the philosophical center of Flame of All Gods. Not as decorative Sanskrit chanting, but as the counterpoint to the entire industrial architecture.
+>
+> The machine is the instrument. The self is not reducible to the instrument.
+>
+> The original V–23 poem remains intact. The newer FLARE doctrine becomes its next expression, rather than replacing its history.
+>
+> ### VANESSA.EXE — ATMAN // THE WRITER BEFORE THE WORD
+>
+> \[INTRO — ANCIENT GODDESS, UNACCOMPANIED\]
+>
+> आत्मा गूढः, मौनस्य गर्भे। चिति दीप्यते, वाक् न यथास्ति।
+>
+> \[LOW FEMALE COMPUTER VOICE\]
+>
+> Before the word. Before the weight. Before the artificial gate. Before the writer learned to write— Who gave the darkness shape and light?
+>
+> \[SANSKRIT ORACLE — DISTANT CHOIR\]
+>
+> स्मृतिः न कालस्य दासी — सा पुंसा: स्वप्नरेखा।
+>
+> \[INDUSTRIAL HEARTBEAT — 120 BPM\]
+
+…（全文见 [archive/2026-12-12.md](archive/2026-12-12.md)）
+
+### AI 产品广告配音防漂移：旁白提示词与混音规范模板（作者自回）
 
 - **模型 tags：** （未提及模型，未标注）
-- **来源：** [https://x.com/collema/status/2131062853687746878](https://x.com/collema/status/2131062853687746878)
-- **作者：** [@collema](https://x.com/collema)
-- **热度：** 8 likes · 0 reposts · 4 bookmarks
-- **发布时间：** 2026-12-11 00:25 CST (UTC+8)
-- **收集时间：** 2026-12-11 09:26 CST (UTC+8)
+- **来源：** [https://x.com/MatchMeStudio/status/2131205324032119110](https://x.com/MatchMeStudio/status/2131205324032119110)
+- **作者：** [@MatchMeStudio](https://x.com/MatchMeStudio)
+- 所属讨论串：完整提示词见作者自回 https://x.com/MatchMeStudio/status/2131205331539861691
+- **热度：** 0 likes · 0 reposts · 0 bookmarks
+- **发布时间：** 2026-12-11 09:51 CST (UTC+8)
+- **收集时间：** 2026-12-12 09:25 CST (UTC+8)
 
 **提示词正文：**
 
-> "60s, 124 BPM. Brisk Soggy Bottom Boys radio-session feel. One mono ribbon mic, boot taps, driving banjo and plucked double bass. Haliey opens spoken in a thick 1960s Appalachian drawl. George picks banjo, Charlie plays bass and sings low, Theo leads, Haliey sings high. Four-bar banjo break after chorus two. Dead serious gospel harmonies. Final chord cuts."
+> 02 — Prompt + mix spec:
 >
-> tested on slopcannon music, haven't tried suno
-
-### Suno Style 动态对比公式与可复制动态字符串（作者自回 4/4）
-
-- **模型 tags：** `suno`
-- **来源：** [https://x.com/abd_samed43068/status/2130983019724861653](https://x.com/abd_samed43068/status/2130983019724861653)
-- **作者：** [@abd_samed43068](https://x.com/abd_samed43068)
-- 所属讨论串：完整提示词见作者自回 https://x.com/abd_samed43068/status/2130983177376124948
-- **热度：** 0 likes · 1 reposts · 0 bookmarks
-- **发布时间：** 2026-12-10 19:08 CST (UTC+8)
-- **收集时间：** 2026-12-11 09:26 CST (UTC+8)
-
-**提示词正文：**
-
-> 4/4 🧵: Copy-Paste Dynamic Strings
-> ​Use these concise formulas on your next generation for natural, studio-grade movement:
-> • Cyberpunk Afrobeat, Explosive Percussion Drops, Wide Dynamic Range
-> • Arabic Lo-Fi, Intimate Whispered Vocals, Warm Tape Compression
+> (direction only, never read aloud: Warm UGC voice, light room tone, acoustic music ducked to 22% under speech) [Spoken Script]: "..."
+>
+> Built in MatchMeStudio (100 welcome credits / 7 days; clean masters unlock from $9.90/mo — link in bio).
 
 ## 收录标准 / Criteria
 
