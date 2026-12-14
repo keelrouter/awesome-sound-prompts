@@ -8,17 +8,18 @@ A daily collection of trending sound / music prompts gathered from public posts 
 
 ## 今日热门模型 / Today's trending models
 
-统计仅来自 2026-12-13 实际收录条目中的模型标签（同一条目提及多个模型会分别计数），不虚构数字。
+统计仅来自 2026-12-14 实际收录条目中的模型标签（同一条目提及多个模型会分别计数），不虚构数字。
 
 | 模型 tag | 出现次数 |
 | --- | ---: |
-| [`suno`](#tag-suno) | 5 |
-| [`elevenlabs`](#tag-elevenlabs) | 1 |
+| [`suno`](#tag-suno) | 2 |
 
 ## 按模型浏览 / Browse by tag
 
 ### <a id="tag-suno"></a>`suno`
 
+- [Suno 复刻流行朋克的 Style 提示词（日文分享）](https://x.com/sa9029nameless/status/2132063551150018773) — @sa9029nameless · 7 likes · 1 reposts · 0 bookmarks
+- [可直接复制的 Suno 音乐风格提示词：怀旧电子流行](https://x.com/ai_musicforlife/status/2132000239494025279) — @ai_musicforlife · 0 likes · 0 reposts · 0 bookmarks
 - [《彼此的光》：关于「人类」的歌的歌词、制作流程与动漫 MV 分镜提示词要点](https://x.com/ChantoziQ/status/2131627285224825137) — @ChantoziQ · 6 likes · 3 reposts · 2 bookmarks
 - [Suno Prompt：生活音采样改编无声电影配乐的乐器与风格描述](https://x.com/SDT_side/status/2131829330624057730) — @SDT_side · 3 likes · 0 reposts · 0 bookmarks
 - [Suno v6 风格提示词：突变新灵魂 × 电声迷幻，附 Weirdness / Style influence 参数](https://x.com/ZefredAi/status/2131848565060468766) — @ZefredAi · 0 likes · 0 reposts · 0 bookmarks
@@ -100,6 +101,7 @@ A daily collection of trending sound / music prompts gathered from public posts 
 
 ## 最新收集 / Latest collection
 
+- **[2026-12-14](archive/2026-12-14.md)** — 2 条
 - **[2026-12-13](archive/2026-12-13.md)** — 6 条
 - **[2026-12-12](archive/2026-12-12.md)** — 7 条
 - **[2026-12-11](archive/2026-12-11.md)** — 5 条
@@ -118,189 +120,56 @@ A daily collection of trending sound / music prompts gathered from public posts 
 - **[2026-11-28](archive/2026-11-28.md)** — 2 条
 - **[2026-11-27](archive/2026-11-27.md)** — 3 条
 
-### 2026-12-13 精选
+### 2026-12-14 精选
 
-完整正文、热度数字与原帖链接见 [archive/2026-12-13.md](archive/2026-12-13.md)。下方长提示词只展示节选。
+完整正文、热度数字与原帖链接见 [archive/2026-12-14.md](archive/2026-12-14.md)。下方长提示词只展示节选。
 
-当日声音类热帖多为 ACE Music 开源、Suno 功能讨论或成品歌曲分享，没有可复制的 Style 或歌词；@wiNK296、@omusubihitotu 等歌曲分享未附提示词，@alexbarlowrnman 的 Suno 提示词挑战只有链接。最终收录 6 条带 Style 描述、分段歌词或音乐提示词的条目，互动普遍较低，已如实标注。
+当日声音类热帖多为成品歌曲分享、Suno 功能与 ACE Music 对比讨论，没有可复制的 Style 或歌词；@Al_Falkenberg 的 SUNO style 文本以「(...)」截断、@rorotanp 的 style 被链接截断，正文不完整，未收录；@ClandestineMerk 的长提示词是让聊天模型创作歌曲的对话实验，不是音乐生成提示词。最终收录 2 条带完整 Style 提示词的条目，互动较低，已如实标注。
 
-### 《彼此的光》：关于「人类」的歌的歌词、制作流程与动漫 MV 分镜提示词要点
+### Suno 复刻流行朋克的 Style 提示词（日文分享）
 
 - **模型 tags：** `suno`
-- **来源：** [https://x.com/ChantoziQ/status/2131627285224825137](https://x.com/ChantoziQ/status/2131627285224825137)
-- **作者：** [@ChantoziQ](https://x.com/ChantoziQ)
-- **热度：** 6 likes · 3 reposts · 2 bookmarks
-- **发布时间：** 2026-12-12 13:48 CST (UTC+8)
-- **收集时间：** 2026-12-13 09:25 CST (UTC+8)
+- **来源：** [https://x.com/sa9029nameless/status/2132063551150018773](https://x.com/sa9029nameless/status/2132063551150018773)
+- **作者：** [@sa9029nameless](https://x.com/sa9029nameless)
+- **热度：** 7 likes · 1 reposts · 0 bookmarks
+- **发布时间：** 2026-12-13 18:42 CST (UTC+8)
+- **收集时间：** 2026-12-14 09:42 CST (UTC+8)
 
 **提示词正文：**
 
-> 我写了一首关于「人类」的歌，做成了动漫 MV。
+> Sunoでのポップパンクを再現する為のstyleプロンプトを公開しておきます
 >
-> 歌词全是普通人的小事：站台有人把伞倾向陌生人，病房有人握着手等天明，母亲把最后一块肉夹进孩子的碗。
+> 軽い意図はnoteに載せてます
 >
-> 副歌只唱一句：因为我们是彼此的光。
+> 実際の出音
+> ⬇Suno
+> https://t.co/0W2KarA5u7
 >
-> 写词、作曲、28 镜分镜、字幕对轴，全程 AI 协作。提示词和流程放首评。
+> ⬇YouTube
+> https://t.co/lM98miWxHd
 >
-> 我写了一首关于「人类」的歌，做成了动漫 MV，歌名《彼此的光》。
+> ⬇note
+> https://t.co/5a3kB79aTC
 >
-> **歌词**
-> 清晨的站台 有人把伞倾向陌生人
-> 深夜的病房 有人握着手等天明
-> 母亲把最后一块肉 夹进孩子的碗
-> 父亲的背影 弯成了回家的路
+> ▼styleプロンプト
+> Pop-punk, clean electric guitar arpeggios swell into palm-muted riffs and crunchy power chords over deep bass and heavy drums; tom builds and weeping melodic lead guitar rise through a drums-out bridge, building to a cathartic full-band final chorus and ringing guitar harmonic ending; crisp modern rock mix, roomy and unprocessed lead with natural breaths audible against the band; hushed, fragile, raw close vocals rise to aching belted choruses with call-and-response gang shouts; 71 BPM half-time stomp, melancholic and bittersweet.
 >
-> 因为我们是彼此的光
-> 在长夜里互相照亮
-> 这一生不长 不过是
-> 爱过人 也被人爱过一场
->
-> **制作流程**
-> 1. 写歌词，定曲风：钢琴抒情叙事，女声起，弦乐层层推进
-> 2. Suno 生成歌曲，3分28秒
-> 3. 按歌词意境拆 28 镜分镜，逐镜生成日系动漫视频
-> 4. 语音识别对时间轴，歌词字幕逐句烧进画面
-> 5. 剪辑拼装成片
->
-> **提示词要点**
-> 不用长，把意境写具体就行。撑伞那镜：
-> 「雨天站台，一把暖黄色雨伞缓缓倾向孤单女孩，撑伞的陌生人自己半边肩膀被淋湿，冷暖光影对比，日系治愈动漫」
->
-> **用到的技能**
-> 歌词与分镜创作、AI 音乐生成、AI 视频生成、语音识别对轴、视频剪辑与字幕烧录。
+> #Suno  #プロンプト #AI
 
-### Suno Prompt：生活音采样改编无声电影配乐的乐器与风格描述
+### 可直接复制的 Suno 音乐风格提示词：怀旧电子流行
 
 - **模型 tags：** `suno`
-- **来源：** [https://x.com/SDT_side/status/2131829330624057730](https://x.com/SDT_side/status/2131829330624057730)
-- **作者：** [@SDT_side](https://x.com/SDT_side)
-- **热度：** 3 likes · 0 reposts · 0 bookmarks
-- **发布时间：** 2026-12-13 03:11 CST (UTC+8)
-- **收集时间：** 2026-12-13 09:25 CST (UTC+8)
-
-**提示词正文：**
-
-> 足音、扉の開閉、金属がぶつかる音。日常の音をサンプリングして、1つの曲をAstra 6.3で100年以上前の無声映画に、新しいリズムを吹き込んだ
->
-> 前半は原曲とリミックスの比較
-> 後半は完成版
->
-> 🎛️ Suno Prompt
-> instrument: slap bass, rimshot drums, short muted e.piano stabs, airy analog pad, shimmer noise FX, whisper vox, gated vocoder fragments, compressed lofi groove, TikTok loop cut, airy & talky bounce
->
-> 🎬 映像素材：One Week（1920年）
-> 🎧 原曲：生活音のサンプリング
-> 🤖 Remix：Suno 
->
-> EVERYTHING IS MUSIC — Foley Rhythm
-> 耳を澄ませば、世界はすでに音楽だ
-
-### Suno v6 风格提示词：突变新灵魂 × 电声迷幻，附 Weirdness / Style influence 参数
-
-- **模型 tags：** `suno`
-- **来源：** [https://x.com/ZefredAi/status/2131848565060468766](https://x.com/ZefredAi/status/2131848565060468766)
-- **作者：** [@ZefredAi](https://x.com/ZefredAi)
+- **来源：** [https://x.com/ai_musicforlife/status/2132000239494025279](https://x.com/ai_musicforlife/status/2132000239494025279)
+- **作者：** [@ai_musicforlife](https://x.com/ai_musicforlife)
 - **热度：** 0 likes · 0 reposts · 0 bookmarks
-- **发布时间：** 2026-12-13 04:28 CST (UTC+8)
-- **收集时间：** 2026-12-13 09:25 CST (UTC+8)
+- **发布时间：** 2026-12-13 14:30 CST (UTC+8)
+- **收集时间：** 2026-12-14 09:42 CST (UTC+8)
 
 **提示词正文：**
 
-> Suno v6 style prompt:
-> A crooked, hypnotic prepared Rhodes motif pulses through a deep, elastic fingerplayed bass groove, with raw broken-beat drums slipping unpredictably around the accents, Mutant neo-soul meets electroacoustic psychedelia: metallic piano resonances, saturated guitar harmonics, reversed tape fragments and strange melodic echoes gradually transform the recurring riff, An intimate, weathered male tenor sings about two lovers trapped in the same midnight walk, delaying the goodbye neither can bear to say, His restrained, conversational phrasing grows increasingly urgent, opening into a haunting, irresistibly melodic chorus, Bass and voice pull against the rhythm while guitars answer from distant, shifting spaces, Familiar phrases return subtly altered, as if the music itself remembers previous versions of the night, Tactile, hypnotic, emotionally charged, beautifully unpredictable
-> Weirdness 65 · Style influence 55
-
-### Eleven Music 2.5 四十五秒古装喜剧配乐：按时间轴编排的音乐提示词
-
-- **模型 tags：** `elevenlabs`
-- **来源：** [https://x.com/buraktuyan/status/2131856950388298087](https://x.com/buraktuyan/status/2131856950388298087)
-- **作者：** [@buraktuyan](https://x.com/buraktuyan)
-- **热度：** 0 likes · 0 reposts · 0 bookmarks
-- **发布时间：** 2026-12-13 05:01 CST (UTC+8)
-- **收集时间：** 2026-12-13 09:25 CST (UTC+8)
-
-**提示词正文：**
-
-> 8/ For the music, I used Eleven Music 2.5, with this prompt:
+> Prompt musical à copier : "Pop électro nostalgique, tempo medium, synthés chauds, piano doux, voix féminine aérienne." Génère 3 versions dans Suno, garde la plus forte. 🎵 Quel genre tu testes ?
 >
-> [MUSIC PROMPT] (Custom duration set to 00:45) Instrumental, 45s, period-comedy score: harpsichord, chamber strings, bassoon, light timpani. 00:00:00–00:03:00 bouncy harpsichord gigue, tongue-in-cheek. 00:04:00–00:05:50 strings sink low and tense. 00:05:75–00:08:50 one timpani hit then brass stab, no sustained bed. 00:08:50–00:11:00 weeping solo violin, melodramatic. 00:12:00–00:17:50 FULL SILENCE, no music at all. 00:18:00–00:22:50 hushed pizzicato, barely audible, sly. 00:23:00–00:26:00 plucked cello and bassoon, playful chewing rhythm. 00:26:50–00:30:00 mandolin tarantella burst. 00:30:25–00:33:20 ABSOLUTE SILENCE. 00:33:50–00:36:00 single low string tremolo creeps in. 00:37:75–00:39:75 eerie sustained high strings, a question hanging. 00:40:25–00:44:00 harpsichord resolves into a clean, warm modern pad with a soft bright chord, confident brand ending, hold and fade. No vocals.
-
-### Suno 黑暗电影感法语旁白：Style of Music 提示词与声音演变设计
-
-- **模型 tags：** `suno`
-- **来源：** [https://x.com/francine2705/status/2131845510763774020](https://x.com/francine2705/status/2131845510763774020)
-- **作者：** [@francine2705](https://x.com/francine2705)
-- 所属讨论串：提示词分两部分，按顺序取自本帖及其作者后续回复 https://x.com/francine2705/status/2131845510763774020、https://x.com/francine2705/status/2131845717874315474
-- **热度：** 2 likes · 0 reposts · 1 bookmarks
-- **发布时间：** 2026-12-13 04:15 CST (UTC+8)
-- **收集时间：** 2026-12-13 09:25 CST (UTC+8)
-
-**提示词正文：**
-
-> Chess Lactetue1
-> "Peux tu piloter ceci pour suno avec juste un fond musical lugubre (pas trop fort) et une voix parlée qui devient de + en + caverneuse"
-> Oui ! Et je partirais sur quelque chose de très cinématographique, presque horrifique, mais surtout pas une chanson.
-> L'idée : une voix masculine parlée, grave, froide, menaçante, qui commence presque normalement et descend progressivement dans les profondeurs. La musique doit rester discrète, comme une présence maléfique derrière le narrateur.
-> Prompt Suno – Style of Music
->
-> Dark cinematic horror spoken word, NOT a song, NOT singing, NOT rap.
-> A very low-volume, ominous atmospheric background throughout. Deep dark ambient drone, subtle sub-bass rumble, distant metallic resonances, sparse eerie piano notes, faint dissonant strings and cold atmospheric textures.
-> Music must remain minimal, restrained and clearly behind the voice. No strong percussion, no drums, no beat, no rhythmic groove, no orchestral climax.
-
-…（全文见 [archive/2026-12-13.md](archive/2026-12-13.md)）
-
-### Suno 民谣摇滚 / 叙事曲《Turtle Against the Tide》完整分段歌词
-
-- **模型 tags：** `suno`
-- **来源：** [https://x.com/KYMaverickreal/status/2131819812779352263](https://x.com/KYMaverickreal/status/2131819812779352263)
-- **作者：** [@KYMaverickreal](https://x.com/KYMaverickreal)
-- **热度：** 1 likes · 0 reposts · 0 bookmarks
-- **发布时间：** 2026-12-13 02:33 CST (UTC+8)
-- **收集时间：** 2026-12-13 09:25 CST (UTC+8)
-
-**提示词正文：**
-
-> Turtle Against the Tide
-> by LegalTubes (Suno AI, folk-rock/ballad) is advocacy art!  Here is the lyrics so you can sing along. 
->
-> Lyrics
->
-> (Verse 1)
->
-> A dashboard mount, a phone screen glowing white
->
-> Rolling down the backroads in the middle of the night
->
-> They say the truth belongs behind a closed-door pane
->
-> Behind the granite columns in the Norfolk rain
->
-> I drove with the window down, called out every name
->
-> Now they’re printing up an indictment to pin me with the blame.
->
-> (Pre-Chorus)
->
-> They call it intimidation when the questions get too loud
->
-> They don’t like a bullhorn cutting through the crowd
->
-> It’s easy keeping quiet when the gavels fall in line
->
-> But silence never sat right with a restless mind.
->
-> (Chorus)
->
-> I’m just the echo on the wire, the voice you couldn’t stall
->
-> A turtle against the tide when the shadows start to fall
->
-> Take my phone, take my peace, put a docket on my chest
->
-> Tell the commonwealth I’m waiting, put the doctrine to the test
-
-…（全文见 [archive/2026-12-13.md](archive/2026-12-13.md)）
+> #suno #musiqueIA #compositionIA
 
 ## 收录标准 / Criteria
 
