@@ -8,16 +8,22 @@ A daily collection of trending sound / music prompts gathered from public posts 
 
 ## 今日热门模型 / Today's trending models
 
-统计仅来自 2026-12-15 实际收录条目中的模型标签（同一条目提及多个模型会分别计数），不虚构数字。
+统计仅来自 2026-12-16 实际收录条目中的模型标签（同一条目提及多个模型会分别计数），不虚构数字。
 
 | 模型 tag | 出现次数 |
 | --- | ---: |
-| [`suno`](#tag-suno) | 4 |
+| [`suno`](#tag-suno) | 5 |
+| [`gpt-image`](#tag-gpt-image) | 1 |
 
 ## 按模型浏览 / Browse by tag
 
 ### <a id="tag-suno"></a>`suno`
 
+- [Suno 希腊语歌曲《Η ανατολή της ελευθερίας》：完整分段歌词](https://x.com/arikar70/status/2132921825986584977) — @arikar70 · 18 likes · 6 reposts · 0 bookmarks
+- [Promptmas 第 15 天：根据 OC 参考图与 GPT 记忆创作圣诞新奇歌曲的 Suno Style 与歌词生成提示词，附专辑封面（作者自回）](https://x.com/Lepperkon/status/2132859547547279490) — @Lepperkon · 14 likes · 3 reposts · 2 bookmarks
+- [Suno V6.1《きらきらミルクティー (Remix)》：复古街机 FM 合成器风格 Style 与完整歌词](https://x.com/rorotanp/status/2132762418686382124) — @rorotanp · 0 likes · 0 reposts · 0 bookmarks
+- [Suno 高级模式 Style 提示词：鼓打贝斯、浩室与灵魂乐混合的百分比风格配方](https://x.com/TimeCuratorTM/status/2132704928770695365) — @TimeCuratorTM · 0 likes · 0 reposts · 0 bookmarks
+- [Suno 约 23 秒放克迪斯科 house 片头曲：Lyrics 与 Styles 及生成参数](https://x.com/PElfines71321/status/2132826440844423254) — @PElfines71321 · 0 likes · 0 reposts · 0 bookmarks
 - [Suno 圣诞歌曲风歌词：《♪ 星降る並木の、冬の宵》](https://x.com/Wakarankoro/status/2132440459696042311) — @Wakarankoro · 71 likes · 22 reposts · 1 bookmarks
 - [根据角色设定图创作原创起源故事歌曲：Suno Style 与歌词生成提示词](https://x.com/The_Rebel_Corp/status/2132409497343631835) — @The_Rebel_Corp · 1 likes · 1 reposts · 0 bookmarks
 - [Suno V6.1「Like or Love (Remix)」：8-bit / FM 合成器风格 Style 与完整歌词](https://x.com/rorotanp/status/2132647879148015849) — @rorotanp · 0 likes · 0 reposts · 0 bookmarks
@@ -95,6 +101,9 @@ A daily collection of trending sound / music prompts gathered from public posts 
 ### <a id="tag-udio"></a>`udio`
 
 - [Suno / Udio：Roll Tide 短歌词（Verse + Chorus）](https://x.com/grok/status/2130681902583476686) — @grok · 0 likes · 0 reposts · 0 bookmarks
+### <a id="tag-gpt-image"></a>`gpt-image`
+
+- [Promptmas 第 15 天：根据 OC 参考图与 GPT 记忆创作圣诞新奇歌曲的 Suno Style 与歌词生成提示词，附专辑封面（作者自回）](https://x.com/Lepperkon/status/2132859547547279490) — @Lepperkon · 14 likes · 3 reposts · 2 bookmarks
 ### 未标注模型
 
 - [AI 产品广告配音防漂移：旁白提示词与混音规范模板（作者自回）](https://x.com/MatchMeStudio/status/2131205324032119110) — @MatchMeStudio · 0 likes · 0 reposts · 0 bookmarks
@@ -105,6 +114,7 @@ A daily collection of trending sound / music prompts gathered from public posts 
 
 ## 最新收集 / Latest collection
 
+- **[2026-12-16](archive/2026-12-16.md)** — 5 条
 - **[2026-12-15](archive/2026-12-15.md)** — 4 条
 - **[2026-12-14](archive/2026-12-14.md)** — 2 条
 - **[2026-12-13](archive/2026-12-13.md)** — 6 条
@@ -125,242 +135,175 @@ A daily collection of trending sound / music prompts gathered from public posts 
 - **[2026-11-28](archive/2026-11-28.md)** — 2 条
 - **[2026-11-27](archive/2026-11-27.md)** — 3 条
 
-### 2026-12-15 精选
+### 2026-12-16 精选
 
-完整正文、热度数字与原帖链接见 [archive/2026-12-15.md](archive/2026-12-15.md)。下方长提示词只展示节选。
+完整正文、热度数字与原帖链接见 [archive/2026-12-16.md](archive/2026-12-16.md)。下方长提示词只展示节选。
 
-当日声音类热帖多为 ElevenLabs / Suno v6.1 的产品展示、成品歌曲分享与功能讨论，没有可复制的 Style 或歌词；多条 Suno 帖只晒成品。最终收录 4 条带完整歌词或 Style / 歌词生成提示词的条目，互动较低，已如实标注。
+当日声音类热帖多为 Suno v6.1 与 Google Lyria 4 发布的产品介绍、成品歌曲分享，没有可复制的 Style 或歌词。最终收录 5 条带完整歌词、Style 或歌词生成提示词的条目，部分互动较低，已如实标注。
 
-### Suno 圣诞歌曲风歌词：《♪ 星降る並木の、冬の宵》
+### Suno 希腊语歌曲《Η ανατολή της ελευθερίας》：完整分段歌词
 
 - **模型 tags：** `suno`
-- **来源：** [https://x.com/Wakarankoro/status/2132440459696042311](https://x.com/Wakarankoro/status/2132440459696042311)
-- **作者：** [@Wakarankoro](https://x.com/Wakarankoro)
-- **热度：** 71 likes · 22 reposts · 1 bookmarks
-- **发布时间：** 2026-12-14 19:39 CST (UTC+8)
-- **收集时间：** 2026-12-15 09:29 CST (UTC+8)
+- **来源：** [https://x.com/arikar70/status/2132921825986584977](https://x.com/arikar70/status/2132921825986584977)
+- **作者：** [@arikar70](https://x.com/arikar70)
+- **热度：** 18 likes · 6 reposts · 0 bookmarks
+- **发布时间：** 2026-12-16 03:32 CST (UTC+8)
+- **收集时间：** 2026-12-16 09:40 CST (UTC+8)
 
 **提示词正文：**
 
-> #これを見た全クリエイターの皆さんタイムラインを光で埋めつくしませんカノ
+> Καληνύχτα!!
+> Στίχοι: Μ. Σέλλεϋ
+> Μελοποίηση: Suno
 >
-> クリスマスソング風
-> イルミネーションについての歌詞ですが、日本語縛りになっています
-> 聴いていただけたら嬉しいです🎄
->
-> ♪ 星降る並木の、冬の宵
->
-> [Intro]
+> Η ανατολή της ελευθερίας!!
 > [Verse 1]
-> 暮れゆく宵の 並木道
-> 枯れ枝ごとに 咲く光
-> 黄金の雫 こぼれ落ち
-> 石畳まで 星の色
+> Είναι η ώρα που τα πουλιά πετούν ψηλά,
+> μπορεί να τα συναντήσεις, να τα δεις να σε χαιρετούν.
+> Κι εσύ να τα κοιτάς, να τα ζηλεύεις σιωπηλά,
+> να τα θαυμάζεις από μακριά και να καρδιοχτυπάς.
 >
-> [Pre-Chorus]
-> 冬の風さえ 歩みを止めて
-> 瞬く梢 見上げる街よ
->
-> [Chorus]
-> 天の川から こぼれた星が
-> 街の角ごと 光を紡ぐ
-> 聖なる夜に 重なる声は
-> まばゆき冬の 花束になる
+> Κι ίσως να σκέφτεσαι πως θα μπορούσες κι εσύ
+> να βρεις τον τρόπο μαζί τους να βρεθείς,
+> να αφήσεις πίσω όσα σε κρατούν στη γη
+> και χωρίς δεσμά να κάνεις μια νέα αρχή.
 >
 > [Verse 2]
-> 軒端をなぞる 銀の糸
-> 硝子の窓に 幾重にも
-> 行き交う人の 瞳にも
-> 小さな星が 宿る宵
+> Κι αν κάποτε τον εαυτό σου ρωτήσεις,
+> η απάντηση ίσως να φανεί απλή.
+> «Τι ήταν αυτό που περίμενα τόσο καιρό;
+> Γιατί δεν τόλμησα το πρώτο βήμα στη ζωή;»
 >
-> [Pre-Chorus]
-> 白き吐息と 笑い声とが
-> 琥珀の風に 溶けてゆくころ
+> Γιατί κι εγώ μπορούσα τη Γη να αφήσω,
+> στα ουράνια της ελευθερίας να βρεθώ.
+> Όλα μπορούσα, αρκούσε να τολμήσω,
+> το θάρρος που μου έλειπε μέσα μου να βρω.
 >
 > [Chorus]
-> 天の川から こぼれた星が
-> 街の角ごと 光を紡ぐ
-> 聖なる夜に 重なる声は
-> まばゆき冬の 花束になる
+> Γιατί η ελευθερία γεννιέται όταν
+> το πνεύμα σπάει τα δικά του δεσμά.
+> Είναι το θάρρος που γίνεται πνοή
+> και την ψυχή στην ελευθερία ωθεί.
 >
-> [Vocal Bridge]
-> 玉響の 光に抱かれ
-> 冬木立 星を纏いて
-> 誰彼も 微笑み交わす
-> 聖夜へと 響けこの歌
->
-> [Final Chorus]
-> 天の川から こぼれた星が
-> 街の角ごと 光を紡ぐ
-> 聖なる夜に 重なる声は
-> まばゆき冬の 花束になる
->
-> [Outro]
-> 冬の宵 光と声が 満ちる街
->
-> クリスマステーマ✨
-> #AIart #SUNO
+> Είναι η τόλμη που έχει χαθεί,
+> η πίστη πως κάτι μπορεί ν' αλλάξει,
+> μα δεν θα έρθει μόνη της η αυγή,
 
-### 根据角色设定图创作原创起源故事歌曲：Suno Style 与歌词生成提示词
+…（全文见 [archive/2026-12-16.md](archive/2026-12-16.md)）
 
-- **模型 tags：** `suno`
-- **来源：** [https://x.com/The_Rebel_Corp/status/2132409497343631835](https://x.com/The_Rebel_Corp/status/2132409497343631835)
-- **作者：** [@The_Rebel_Corp](https://x.com/The_Rebel_Corp)
-- **热度：** 1 likes · 1 reposts · 0 bookmarks
-- **发布时间：** 2026-12-14 17:36 CST (UTC+8)
-- **收集时间：** 2026-12-15 09:29 CST (UTC+8)
+### Promptmas 第 15 天：根据 OC 参考图与 GPT 记忆创作圣诞新奇歌曲的 Suno Style 与歌词生成提示词，附专辑封面（作者自回）
+
+- **模型 tags：** `suno` `gpt-image`
+- **来源：** [https://x.com/Lepperkon/status/2132859547547279490](https://x.com/Lepperkon/status/2132859547547279490)
+- **作者：** [@Lepperkon](https://x.com/Lepperkon)
+- 所属讨论串：完整提示词见作者自回 https://x.com/Lepperkon/status/2132859930747301955
+- **热度：** 14 likes · 3 reposts · 2 bookmarks
+- **发布时间：** 2026-12-15 23:25 CST (UTC+8)
+- **收集时间：** 2026-12-16 09:40 CST (UTC+8)
 
 **提示词正文：**
 
-> #Xstreet Art Prompts 
-> Custom Origin Story Song (Suno) 
+> 🎄 PROMPTMAS DAY 15
 >
-> @AsNmJackal48xl 
-> (Song using her character sheet) 
-> _____________________________________
-> Analyze @image1 in extraordinary detail, including character design, anatomy, expressions, personality, clothing, weapons, accessories, colors, symbolism, abilities, and all written character-sheet information.
+> ALL I WANT FOR CHRISTMAS IS… WHAT?!
 >
-> Invent a compelling original origin story explaining their upbringing, defining experiences, relationships, transformation, motivations, emotional conflicts, and the significance behind their present appearance. Respect established lore and creatively expand unspecified details.
+> Using the attached OC reference sheet, your available GPT memories, and accessible previous conversations, create a completely original, outrageously ridiculous Christmas novelty single specifically tailored to the character and their creator.
 >
-> Transform their entire identity into an original, professionally written Suno AI song that narrates their origin and evolution.
+> 01 | MEMORY MINING & CHARACTER ANALYSIS
+> Before creating anything, examine the supplied reference sheet and actively search your available memories and accessible conversation history for:
+>
+> Character personality, lore and signature traits.
+>
+> Running jokes, recurring obsessions and eccentric habits.
+> Favorite things, irrational dislikes and amusing contradictions.
+> Established comedic moments and harmless inside jokes.
+> Recurring creative projects, interests and humorous experiences.
+> Anything that could inspire an absurdly specific Christmas wish.
+> Combine this information to determine the single most ridiculous thing this character could possibly ask Santa to bring them for Christmas.
 
-…（全文见 [archive/2026-12-15.md](archive/2026-12-15.md)）
+…（全文见 [archive/2026-12-16.md](archive/2026-12-16.md)）
 
-### Suno V6.1「Like or Love (Remix)」：8-bit / FM 合成器风格 Style 与完整歌词
+### Suno V6.1《きらきらミルクティー (Remix)》：复古街机 FM 合成器风格 Style 与完整歌词
 
 - **模型 tags：** `suno`
-- **来源：** [https://x.com/rorotanp/status/2132647879148015849](https://x.com/rorotanp/status/2132647879148015849)
+- **来源：** [https://x.com/rorotanp/status/2132762418686382124](https://x.com/rorotanp/status/2132762418686382124)
 - **作者：** [@rorotanp](https://x.com/rorotanp)
 - **热度：** 0 likes · 0 reposts · 0 bookmarks
-- **发布时间：** 2026-12-15 09:24 CST (UTC+8)
-- **收集时间：** 2026-12-15 09:29 CST (UTC+8)
+- **发布时间：** 2026-12-15 16:59 CST (UTC+8)
+- **收集时间：** 2026-12-16 09:40 CST (UTC+8)
 
 **提示词正文：**
 
 > SUNO V6.1
-> Like or Love (Remix)
-> ( ´ー`)ﾌｩｰ．．． やってみたけどやっぱりないよりあった方がいいのかなーとか色々やり進めてーこの曲でやって新規でテーマは四聖竜。
+> きらきらミルクティー (Remix)
+> 久々にroro4で(*´ω｀*)
+> 声設定ましましで( ﾟДﾟ)
 >
 > style
-> Instrumental JRPG final boss, 180 BPM, 8bit, YM2151 FM brass relentless repeated staccato riffs, dramatic strings, rapid SSG arps, driving FM bass, pounding ADPCM drums, epic four dragon battle climax, whistle
+> heartfelt young boy vocal, Lisp singing, "childish singing", kagamine len vocal, boyish vocal, soft youthful tone, solo young boy vocal, Retro arcade FM rave cyber horror chiptune, pitched-down synthetic Japanese vocals with detuned doubling and vowel refrains; YM2151 FM lead, punchy FM drums, layered YM brass, SN76489 PSG arpeggio sparkle, tight electric bass with FM sub, distorted arcade rhythm guitar, detuned FM pad and reverse cymbal; radio-style intro with distant reverb, glitch noise and heavy lowpass fading into a 90s arcade board mix, subtle filtered breakdown, brass-and-pad climax, return to the groove without an EDM drop; fast 160 BPM 4/4 hard-techno rave pulse, close-up dry vocal, clear front-to-back depth separation, DJ scratch / snare scratch, dramatic climax, FM metallic percussion, metallic drum rolls, sharp arcade impact hits
 >
 > 歌詞
-> [Instrumental intro]
-> [YM2203 FM bell arpeggio]
-> [YM2203 SSG arpeggio]
-> [YM2203 Pitched FM hi-hat melody]
-> [YM2203 FM Brass Stab accents]
-> [YM2203 FM Bell Hit]
->
-> [Intro]
-> [90s rave-house FM brass chords start]
-> [Deep cavernous reverb on atmospheric vocals]
-> [Fast breakbeat kicks in]
-> [FM metallic hi-hat solo, short tight quarter-note hits]
-> [DJ scratch / snare scratch]
-> [Chant-like rave vocal shouts, rap interjections]
-> [whisper voice]
-> like or love...
->
-> like like like like
-> like like like like
-> like or lo--ve! 
->
-> [verse]
-> [Verse: vocal-led arrangement, no competing instrumental melodies]
-> [Vocal effect: deep shimmer hard reverb and cosmic delay]
-> こい だの あい だの
-> わかんねー
-> Like or Love
-> 言ってたっけー
+> [Genre:Retro arcade FM rave  cyber horror chiptune]
 
-…（全文见 [archive/2026-12-15.md](archive/2026-12-15.md)）
+…（全文见 [archive/2026-12-16.md](archive/2026-12-16.md)）
 
-### Suno 男女对唱歌词提示词：用方括号标注段落与演唱者的对话式说唱
+### Suno 高级模式 Style 提示词：鼓打贝斯、浩室与灵魂乐混合的百分比风格配方
 
 - **模型 tags：** `suno`
-- **来源：** [https://x.com/seiiiiiiiiiiru/status/2132631622520557655](https://x.com/seiiiiiiiiiiru/status/2132631622520557655)
-- **作者：** [@seiiiiiiiiiiru](https://x.com/seiiiiiiiiiiru)
-- **热度：** 1 likes · 0 reposts · 0 bookmarks
-- **发布时间：** 2026-12-15 08:19 CST (UTC+8)
-- **收集时间：** 2026-12-15 09:29 CST (UTC+8)
+- **来源：** [https://x.com/TimeCuratorTM/status/2132704928770695365](https://x.com/TimeCuratorTM/status/2132704928770695365)
+- **作者：** [@TimeCuratorTM](https://x.com/TimeCuratorTM)
+- **热度：** 0 likes · 0 reposts · 0 bookmarks
+- **发布时间：** 2026-12-15 13:10 CST (UTC+8)
+- **收集时间：** 2026-12-16 09:40 CST (UTC+8)
 
 **提示词正文：**
 
-> 歌詞プロンプトの聴き方がレベチになった！
-> きしょい曲やけど交互に歌うテスト！笑
+> Legit @suno Advanced Mode Style Prompt:
 >
-> -------
-> 歌詞プロンプト
-> -------
->
-> [Intro - Playful Dialogue]
->
-> [Female] ねえねえ、聞いた？
-> [Male] 何の話？
-> [Female] Sunoの新モデル！
-> [Male] 何が変わった？
->
-> [Verse 1 - Conversational Rap]
->
-> [Female] まずは歌声！
-> [Male] どうなった？
-> [Female] 発音くっきり！
-> [Male] 日本語も？
-> [Female] いろんな言語で！
-> [Male] それはいいね！
->
-> [Female] 楽器もクリア！
-> [Male] ギターもドラムも？
-> [Female] 一音一音、輪郭鮮明！
-> [Male] 長い曲だと？
-> [Female] 最後まで安定！
-> [Male] おお、いいじゃん！
->
-> [Female] さらにステム分離！
-> [Male] 何が違う？
-> [Female] 声と楽器の音漏れ軽減！
-> [Male] ミックスしやすい？
-> [Female] そういうこと！
-> [Male] なるほどね！
->
-> [Chorus - Catchy Call and Response]
->
-> [Female] もっとクリア！
-> [Male] もっと聴きたい！
-> [Female] もっと自由に！
-> [Male] もっと作りたい！
->
-> [Female] できることが
-> [Male] 増えていく！
->
-> [Verse 2 - Fast Conversational Rap]
->
-> [Male] 長いプロンプトは？
-> [Female] 理解力アップ！
-> [Male] 細かな指示は？
-> [Female] 追従性アップ！
-> [Male] 曲の途中も？
-> [Female] 狙って演出！
-> [Male] どうやるの？
-> [Female] かっこで記述！
->
-> [Male] ここでブレイク！
-> [Female] ここからドラム！
-> [Male] 俺が歌って！
-> [Female] 次は私！
->
-> [Male] あれ？ これって？
-> [Female] そう、デュエット！
-> [Male] 交代も上手に？
-> [Female] なったってこと！
->
-> [Male] MIDIはどうなの？
-> [Female] 追従性向上！
-> [Male] 自分のメロディー？
-> [Female] より忠実に！
+> 10% drum & bass/10% Appalachian poetic society of underground music/5% rap chanting with melancholic backup vibe/ 5% afrohouse /45% house music main base character vibe, 5% Deep Playa House, 5% 2010-2015 EDM Masters all combined, full Clapping & A cappella soul lift ending chorus, clapping chanting outro with hip-hop breakbeat main song structures, singer that can move from rap solo's into sining, back up singers that can rap and sing ordinary, over house song structure, 16-bar main loop/; Main mantra of entire track no matter the variation is House music and arrangement, although with wild elements experimental but universally focused on pop music timing and ending assumptions to keep cohesive on angles of experiment vs experience of the sound, Massive top range pop singer, Singer restricted to being a rhythmic sampled sounding house voice used more as an instrument  Bars 1–4: C# Bars 5–8: G# Bars 9–12: A#m Bars 13–16: F Intro a deeply perspective story, ‑straight up soul singing only
 
-…（全文见 [archive/2026-12-15.md](archive/2026-12-15.md)）
+### Suno 约 23 秒放克迪斯科 house 片头曲：Lyrics 与 Styles 及生成参数
+
+- **模型 tags：** `suno`
+- **来源：** [https://x.com/PElfines71321/status/2132826440844423254](https://x.com/PElfines71321/status/2132826440844423254)
+- **作者：** [@PElfines71321](https://x.com/PElfines71321)
+- **热度：** 0 likes · 0 reposts · 0 bookmarks
+- **发布时间：** 2026-12-15 21:13 CST (UTC+8)
+- **收集时间：** 2026-12-16 09:40 CST (UTC+8)
+
+**提示词正文：**
+
+> ③SUNOのプロンプト
+> 20秒程度に収めるまでにかなりリテイクしています。
+> 歌声はVoice使ったのでこれだけだと同じ声にはならないですが、雰囲気は出ると思うので好みのVoiceを当てたりしてみてくださいね。
+> ＜Lyrics＞
+> [intro]
+>
+> [HOOKS]
+> [Sexy and dynamic funk × disco house,  alt sax soaring, no singing]
+> uh --- yeah --- uh 
+> uh lala--  uh --- yeah --- uh 
+> uh lala-- 
+>
+> [maim theme]
+>
+> [Sexy and dynamic funk × disco house,  alt sax soaring, no singing]
+>
+> yah yah yah hu--  
+> [outro][young female R&B singer singing] 
+> 「えーあい　 コウハクぅー」 
+> Ah huh...[FX: sigh breath]
+> [End]
+>
+> ＜styles＞
+> 23秒の曲。アルトサックスをフィーチャーしたセクシーなファンクジングル、インストゥルメンタル。
+>
+> v6.1 Pro
+> Weirdness 58%
+> Style Influence 80%
+> Audio Influence 18%
+> Variety Off
+> Max Mode On
 
 ## 收录标准 / Criteria
 
