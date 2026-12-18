@@ -8,16 +8,28 @@ A daily collection of trending sound / music prompts gathered from public posts 
 
 ## 今日热门模型 / Today's trending models
 
-统计仅来自 2026-12-17 实际收录条目中的模型标签（同一条目提及多个模型会分别计数），不虚构数字。
+统计仅来自 2026-12-18 实际收录条目中的模型标签（同一条目提及多个模型会分别计数），不虚构数字。
 
 | 模型 tag | 出现次数 |
 | --- | ---: |
-| [`suno`](#tag-suno) | 3 |
+| [`suno`](#tag-suno) | 10 |
+| [`chatgpt`](#tag-chatgpt) | 1 |
+
 
 ## 按模型浏览 / Browse by tag
 
 ### <a id="tag-suno"></a>`suno`
 
+- [Suno：《BLACK COMPANY Live Version》日语摇滚现场版完整分段歌词与演出指令](https://x.com/hitomixyz0303/status/2133568795457491009) — @hitomixyz0303 · 24 likes · 6 reposts · 1 bookmarks
+- [Suno v6.0：《Redeemed Survivor》励志 R&B 流行风格提示词](https://x.com/A5Nptpm3oOGvnw1/status/2133465555558388076) — @A5Nptpm3oOGvnw1 · 10 likes · 2 reposts · 0 bookmarks
+- [Suno v6.0：《Vivace of Passion》1970 年代 ABBA 风格戏剧感流行舞曲提示词](https://x.com/A5Nptpm3oOGvnw1/status/2133459917663248498) — @A5Nptpm3oOGvnw1 · 9 likes · 2 reposts · 0 bookmarks
+- [Suno v6.0：《Love Came Down at Christmas》Pentatonix 风格圣诞阿卡贝拉人声提示词](https://x.com/A5Nptpm3oOGvnw1/status/2133432387681841603) — @A5Nptpm3oOGvnw1 · 5 likes · 1 reposts · 0 bookmarks
+- [Suno：圣诞氛围流行歌曲完整结构化歌词（Intro / Verse / Chorus）](https://x.com/MoeBrady999/status/2133382237840167180) — @MoeBrady999 · 2 likes · 2 reposts · 0 bookmarks
+- [ChatGPT + Suno：基于结构图生成的完整分段歌词提示词](https://x.com/MsSevier_/status/2133717644553355307) — @MsSevier_ · 3 likes · 0 reposts · 0 bookmarks
+- [Suno：小调木吉他民谣摇滚结构化 `genre / production / mastering` 风格提示词](https://x.com/peteshimshock/status/2133403238477279626) — @peteshimshock · 2 likes · 0 reposts · 0 bookmarks
+- [Suno：61 BPM 半拍 Chill Trap / Cloud Rap / Ambient Phonk 风格提示词](https://x.com/Ultrademic/status/2133619882415607987) — @Ultrademic · 1 likes · 0 reposts · 0 bookmarks
+- [Suno v6：1980 年代门控鼓 Pop-Funk / 迈克尔·杰克逊风格提示词](https://x.com/NewproductR/status/2133554042970259916) — @NewproductR · 0 likes · 0 reposts · 0 bookmarks
+- [Suno v6.1：《今日を忘れない (Remix)》16bit 镜音连风格 Rave 曲风与歌词指令](https://x.com/rorotanp/status/2133383763954712923) — @rorotanp · 0 likes · 0 reposts · 0 bookmarks
 - [Suno V6.1《にゃにゃにゃにゃ・らいふ！(Remix)》：另类嘻哈与福音合唱风格 Style 与完整分段歌词](https://x.com/rorotanp/status/2133048307614388421) — @rorotanp · 0 likes · 0 reposts · 0 bookmarks
 - [Suno 风格提示词：暗黑电子 hyperpop trap 与强势日语说唱《最悪が最高》](https://x.com/akira_BBQ/status/2133273420033048617) — @akira_BBQ · 0 likes · 0 reposts · 0 bookmarks
 - [Suno 圣诞爵士流行情歌《Christmas Night……》：完整分段歌词与编曲标注](https://x.com/i7br0ar2kc1ak51/status/2133327560473977279) — @i7br0ar2kc1ak51 · 0 likes · 0 reposts · 0 bookmarks
@@ -106,6 +118,9 @@ A daily collection of trending sound / music prompts gathered from public posts 
 ### <a id="tag-gpt-image"></a>`gpt-image`
 
 - [Promptmas 第 15 天：根据 OC 参考图与 GPT 记忆创作圣诞新奇歌曲的 Suno Style 与歌词生成提示词，附专辑封面（作者自回）](https://x.com/Lepperkon/status/2132859547547279490) — @Lepperkon · 14 likes · 3 reposts · 2 bookmarks
+### <a id="tag-chatgpt"></a>`chatgpt`
+
+- [ChatGPT + Suno：基于结构图生成的完整分段歌词提示词](https://x.com/MsSevier_/status/2133717644553355307) — @MsSevier_ · 3 likes · 0 reposts · 0 bookmarks
 ### 未标注模型
 
 - [AI 产品广告配音防漂移：旁白提示词与混音规范模板（作者自回）](https://x.com/MatchMeStudio/status/2131205324032119110) — @MatchMeStudio · 0 likes · 0 reposts · 0 bookmarks
@@ -116,6 +131,7 @@ A daily collection of trending sound / music prompts gathered from public posts 
 
 ## 最新收集 / Latest collection
 
+- **[2026-12-18](archive/2026-12-18.md)** — 10 条
 - **[2026-12-17](archive/2026-12-17.md)** — 3 条
 - **[2026-12-16](archive/2026-12-16.md)** — 5 条
 - **[2026-12-15](archive/2026-12-15.md)** — 4 条
@@ -138,129 +154,347 @@ A daily collection of trending sound / music prompts gathered from public posts 
 - **[2026-11-28](archive/2026-11-28.md)** — 2 条
 - **[2026-11-27](archive/2026-11-27.md)** — 3 条
 
-### 2026-12-17 精选
+### 2026-12-18 精选
 
-完整正文、热度数字与原帖链接见 [archive/2026-12-17.md](archive/2026-12-17.md)。下方长提示词只展示节选。
+完整正文、热度数字与原帖链接见 [archive/2026-12-18.md](archive/2026-12-18.md)。下方长提示词只展示节选。
 
-当日声音类热帖多为 Google Lyria 4 与 Suno v6.1 的发布介绍、成品歌曲分享，没有可复制的 Style 或歌词；@hitomixyz0303 的歌词帖主题围绕敏感内容标签与性感服装，未收录；@grok 自动回复生成的 Suno 提示词不是作者原创分享，未收录。最终收录 3 条带完整 Style 或分段歌词的条目，互动很低，已如实标注。
+本日共收录 10 条完整音乐与歌词提示词，主要覆盖 Suno v6 / v6.1 的摇滚现场、R&B、复古 Pop-Funk、民谣摇滚结构化风格指令与完整分段歌词。
 
-### Suno V6.1《にゃにゃにゃにゃ・らいふ！(Remix)》：另类嘻哈与福音合唱风格 Style 与完整分段歌词
+### Suno：《BLACK COMPANY Live Version》日语摇滚现场版完整分段歌词与演出指令
 
 - **模型 tags：** `suno`
-- **来源：** [https://x.com/rorotanp/status/2133048307614388421](https://x.com/rorotanp/status/2133048307614388421)
+- **来源：** [https://x.com/hitomixyz0303/status/2133568795457491009](https://x.com/hitomixyz0303/status/2133568795457491009)
+- **作者：** [@hitomixyz0303](https://x.com/hitomixyz0303)
+- **热度：** 24 likes · 6 reposts · 1 bookmarks
+- **发布时间：** 2026-12-17 22:23 CST (UTC+8)
+- **收集时间：** 2026-12-18 09:30 CST (UTC+8)
+
+**提示词正文：**
+
+> BLACK COMPANYをsunoで公開したら
+>
+> 結構好評だったので、
+>
+> 調子こいて Live Version を作ってみました。
+>
+> ブラック企業で働く人々へ捧げます。
+>
+> BLACK COMPANY Live Version
+>
+> 聴いて下さい。
+>
+> BLACK COMPANY Live Version
+> ひとみちゃんバンド
+>
+> [Intro – Spoken Shout]
+>
+> 「社員はお前らの奴隷じゃない！！」
+>
+> 「BLACK CAMPANY！！」
+>
+> （激しいギターリフとツーバスドラム）
+>
+> [Verse 1]
+>
+> 朝から晩まで働かされ
+>
+> 終電さえも見送る日々
+>
+> サービス残業　当たり前
+>
+> 上司の口癖「気合いが足りない！」
+>
+> 有給休暇は絵空事
+>
+> 休めば浴びせる罵声の嵐
+>
+> 社員の涙で築いた城
+>
+> いつまで王様気取りなんだ？
+>
+> [Pre-Chorus]
+>
+> もう我慢なんてするもんか
+>
+> 壊される前に立ち上がれ
+>
+> 俺たちの人生は
+>
+> お前らのものじゃない！
+>
+> [Chorus]
+>
+> BLACK CAMPANY！　BLACK CAMPANY！
+>
+> 腐った支配を終わらせろ！
+>
+> BLACK CAMPANY！　BLACK CAMPANY！
+>
+> こんな会社に未来はない！
+>
+> 一人、二人と去ってゆく
+>
+> もう誰も振り返らない
+>
+> 社員がいなけりゃ何もできない
+>
+> さあ、崩壊の始まりだ！
+>
+> [Verse 2]
+>
+> 社長の自慢は売上高
+>
+> 社員の給料は据え置きだ
+>
+> 人手不足は自己責任？
+>
+> 辞めた理由も分からない！
+>
+> 新人たちも逃げ出して
+>
+> ベテランたちも見限った
+>
+> 求人広告は嘘ばかり
+>
+> もう���一人やって来ない！
+>
+> [Pre-Chorus]
+>
+> 机の上に退職届
+>
+> 仲間が次々立ち上がる
+>
+> 引き止めたってもう遅い
+>
+> さよなら　偽りの楽園！
+>
+> [Chorus]
+>
+> BLACK CAMPANY！　BLACK CAMPANY！
+>
+> 理不尽な命令に終止符を！
+>
+> BLACK CAMPANY！　BLACK CAMPANY！
+>
+> お前の時代は終わったんだ！
+>
+> 電話が鳴っても誰もいない
+>
+> 仕事をする者も残っていない
+>
+> 偉そうにしていた社長だけ
+>
+> 空っぽの会社に取り残される！
+>
+> [Instrumental Battle]
+>
+> （白石ひとみ：超高速ギターソロ）
+>
+> （青山ひとみ：激しいベースソロ）
+>
+> （桃田ひとみ：超高速キーボードソロ）
+
+…（全文见 [archive/2026-12-18.md](archive/2026-12-18.md)）
+
+### Suno v6.0：《Redeemed Survivor》励志 R&B 流行风格提示词
+
+- **模型 tags：** `suno`
+- **来源：** [https://x.com/A5Nptpm3oOGvnw1/status/2133465555558388076](https://x.com/A5Nptpm3oOGvnw1/status/2133465555558388076)
+- **作者：** [@A5Nptpm3oOGvnw1](https://x.com/A5Nptpm3oOGvnw1)
+- **热度：** 10 likes · 2 reposts · 0 bookmarks
+- **发布时间：** 2026-12-17 15:33 CST (UTC+8)
+- **收集时间：** 2026-12-18 09:30 CST (UTC+8)
+
+**提示词正文：**
+
+> The music style prompt used when creating ‘Redeemed Survivor’ with Suno ver. 6.0.
+> ‘Redeemed Survivor’をSuno ver6.0で制作する際に使用した音楽スタイルプロンプト。
+>
+> Empowering R&B pop like Destiny's Child's 'Survivor', with female trio vocals, strong harmonies, upbeat groove, and baroque classical infusions from Bach's cantata aria – urgent strings, choral echoes, and triumphant melody twists."
+> This should guide Suno to remix your uploaded Bach audio input into a fresh, "Survivor"-inspired track while preserving some original essence. Experiment with variations in Suno for the best output.
+
+### Suno v6.0：《Vivace of Passion》1970 年代 ABBA 风格戏剧感流行舞曲提示词
+
+- **模型 tags：** `suno`
+- **来源：** [https://x.com/A5Nptpm3oOGvnw1/status/2133459917663248498](https://x.com/A5Nptpm3oOGvnw1/status/2133459917663248498)
+- **作者：** [@A5Nptpm3oOGvnw1](https://x.com/A5Nptpm3oOGvnw1)
+- **热度：** 9 likes · 2 reposts · 0 bookmarks
+- **发布时间：** 2026-12-17 15:10 CST (UTC+8)
+- **收集时间：** 2026-12-18 09:30 CST (UTC+8)
+
+**提示词正文：**
+
+> The music style prompt used when creating ‘Vivace of Passion’ with Suno ver. 6.0.
+> ‘Vivace of Passion’をSuno ver6.0で制作する際に使用した音楽スタイルプロンプト。
+>
+> 1970s ABBA-style euphoric theatrical disco pop, precise adaptation of J.S. Bach Violin Concerto for Two Violins in D minor BWV 1043 first movement (Vivace), intricate Baroque counterpoint and fugal violin dialogue faithfully transformed into passionate soprano and alto female duet, crystal clear high soprano (Agnetha style) and warm powerful alto (Frida style) in perfect call-and-response and stretto-like overlapping harmonies, rich layered ABBA-style background vocals, sparkling piano riffs and elegant string hooks carrying perpetual motion 16th note drive, driving disco beat with warm analog bass, handclaps and dynamic orchestral swells, emotional dynamic contrasts from intimate verses to explosive chorus, joyful yet deeply passionate 1970s analog production, 134 BPM, D minor, extremely catchy, danceable and sophisticated.
+
+### Suno v6.0：《Love Came Down at Christmas》Pentatonix 风格圣诞阿卡贝拉人声提示词
+
+- **模型 tags：** `suno`
+- **来源：** [https://x.com/A5Nptpm3oOGvnw1/status/2133432387681841603](https://x.com/A5Nptpm3oOGvnw1/status/2133432387681841603)
+- **作者：** [@A5Nptpm3oOGvnw1](https://x.com/A5Nptpm3oOGvnw1)
+- **热度：** 5 likes · 1 reposts · 0 bookmarks
+- **发布时间：** 2026-12-17 13:21 CST (UTC+8)
+- **收集时间：** 2026-12-18 09:30 CST (UTC+8)
+
+**提示词正文：**
+
+> The music style prompt used when creating 'Love Came Down at Christmas' with Suno ver. 6.0.
+> [Love Came Down at ChristmasをSuno ver6.0で
+> 制作する際に使用した音楽スタイルプロンプト]
+> Pentatonix-style Christmas a cappella, modern vocal group, rich 5-part harmony, soaring soprano, deep bass, beatboxing percussion, gospel runs, huge dynamic builds, cinematic reverb, warm holiday atmosphere, epic key change in final chorus, like "Hallelujah" + "Mary, Did You Know?" + "O Come All Ye Faithful/Hallelujah" mashup energy, professional studio vocal production.
+
+### Suno：圣诞氛围流行歌曲完整结构化歌词（Intro / Verse / Chorus）
+
+- **模型 tags：** `suno`
+- **来源：** [https://x.com/MoeBrady999/status/2133382237840167180](https://x.com/MoeBrady999/status/2133382237840167180)
+- **作者：** [@MoeBrady999](https://x.com/MoeBrady999)
+- **热度：** 2 likes · 2 reposts · 0 bookmarks
+- **发布时间：** 2026-12-17 10:02 CST (UTC+8)
+- **收集时间：** 2026-12-18 09:30 CST (UTC+8)
+
+**提示词正文：**
+
+> Listen and make your own song with Suno. https://t.co/ZEfdagXtf7 
+> Intro
+>  (Ooh-ooh, feel it coming) The bells are ringing, the lights are shining bright… 
+>  Verse 1
+>  Walking down the street in the winter air Smiles on faces, love everywhere Children laughing, holding hands so tight Something in the spirit feels just right  
+> Chorus 
+> Joy on every corner, glory in the air Raise your voice and let the people hear Joy on every corner, let the whole world know This Christmas feeling’s gonna overflow (Joy, joy, joy on every corner)  
+> Verse 2 
+> Mama in the kitchen with the sweet potato pie Daddy singing low while the snow falls by Friends at the door with a gift in hand Love’s the only language we understand 
+>  Chorus 
+> Joy on every corner, glory in the air Raise your voice and let the people hear Joy on every corner, let the whole world know This Christmas feeling’s gonna overflow (Sing it now, joy on every corner)
+>   Verse 3
+
+…（全文见 [archive/2026-12-18.md](archive/2026-12-18.md)）
+
+### ChatGPT + Suno：基于结构图生成的完整分段歌词提示词
+
+- **模型 tags：** `suno` `chatgpt`
+- **来源：** [https://x.com/MsSevier_/status/2133717644553355307](https://x.com/MsSevier_/status/2133717644553355307)
+- **作者：** [@MsSevier_](https://x.com/MsSevier_)
+- **热度：** 3 likes · 0 reposts · 0 bookmarks
+- **发布时间：** 2026-12-18 08:15 CST (UTC+8)
+- **收集时间：** 2026-12-18 09:30 CST (UTC+8)
+
+**提示词正文：**
+
+> I fed structure image into ChatGPT and it created the lyrics below. Then fed that into Suno Lyrics section and it created a couple of good tunes.  Not great songs. Very AI. Ai likes songwriting cliches. 
+>
+> The AI breakup starter pack: one cold coffee, one stolen hoodie, one kitchen at 2 a.m. 😂 Different models can still reach for the same songwriting cliches. Ban coffee and they’ll hand you a whiskey glass.
+>
+> Lyrics:
+>
+> [Verse 1]
+> I said I liked the house this quiet
+> I even turned the TV down
+> Then headlights crossed the living room ceiling
+> And I was halfway off the couch
+>
+> [Pre-Chorus 1]
+> I know the sound your tires make
+> When you turn into our drive
+> I knew it wasn’t you this time
+> So why am I still outside?
+>
+> [Chorus]
+> Don’t wait for me
+> Don’t wait for me
+> You text it like it sets me free
+> I still sleep on my half of the bed
+> And keep the hall light on
+> All night long
+>
+> [Verse 2]
+> There’s a coffee ring on the counter
+> From the last cup you had with me
+> One pass would wipe the whole thing clean
+
+…（全文见 [archive/2026-12-18.md](archive/2026-12-18.md)）
+
+### Suno：小调木吉他民谣摇滚结构化 `genre / production / mastering` 风格提示词
+
+- **模型 tags：** `suno`
+- **来源：** [https://x.com/peteshimshock/status/2133403238477279626](https://x.com/peteshimshock/status/2133403238477279626)
+- **作者：** [@peteshimshock](https://x.com/peteshimshock)
+- **热度：** 2 likes · 0 reposts · 0 bookmarks
+- **发布时间：** 2026-12-17 11:25 CST (UTC+8)
+- **收集时间：** 2026-12-18 09:30 CST (UTC+8)
+
+**提示词正文：**
+
+> Because I'm a bastard and couldn't help myself - I ran it through my prompt enhancer/my tuned Suno model. Here's what it sounds like with drums and tight vocal production. https://t.co/CiydhLWW0C
+>
+> Here was the style prompt modification I did: genre:"MINOR-KEY ACOUSTIC FOLK ROCK with 1960s British folk delicacy and 2000s autumnal indie-rock weight. D minor at 92 BPM shifting from fingerpicked verses to driving strummed rock choruses." vocal:"early-30s male high-baritone with clear woody chest resonance. Close-mic conversational verses with breath detail lifting to sustained chest voice and soft double-tracked chorus harmonies. Quietly haunted." instrumentation:"spruce steel-string acoustic guitar with crisp fingerpicked arpeggios and percussive open-chord strumming and fret squeak. Hollow-body bass and brushed snare shifting to rimshots and full kit on the chorus. Weeping cello and distant Hammond organ in the bridge." production:"small wood-paneled room acoustics with ribbon-mic proximity and analog tape saturation and natural timing drift." mastering:"warm dynamic analog master with midrange intimacy and natural stereo decay."
+
+### Suno：61 BPM 半拍 Chill Trap / Cloud Rap / Ambient Phonk 风格提示词
+
+- **模型 tags：** `suno`
+- **来源：** [https://x.com/Ultrademic/status/2133619882415607987](https://x.com/Ultrademic/status/2133619882415607987)
+- **作者：** [@Ultrademic](https://x.com/Ultrademic)
+- **热度：** 1 likes · 0 reposts · 0 bookmarks
+- **发布时间：** 2026-12-18 01:46 CST (UTC+8)
+- **收集时间：** 2026-12-18 09:30 CST (UTC+8)
+
+**提示词正文：**
+
+> Made a new song- wanna share the suno prompt if anyone else wants to use or tweak! 
+> Prompt: "Chill trap, cloud rap, ambient phonk, 61 BPM half-time with a relaxed double-time hat pulse, Sparse, hypnotic arrangement built around a deep saturated 808 rumble, crisp ticking hi-hats, a dry snapped snare, and a minor-key Rhodes-and-bell loop softened by hazy reverbed synth pads, Keep the groove unhurried and head-nodding; let filtered vocal fragments punctuate the spaces like percussion, pitched low, chopped, distant, and tucked beneath the instrumental, Warm low end, softened highs, roomy tails, restrained dynamics, immersive late-night mix; prioritize repetition and texture over a conventional verse-chorus arc" 
+> Song-
+
+### Suno v6：1980 年代门控鼓 Pop-Funk / 迈克尔·杰克逊风格提示词
+
+- **模型 tags：** `suno`
+- **来源：** [https://x.com/NewproductR/status/2133554042970259916](https://x.com/NewproductR/status/2133554042970259916)
+- **作者：** [@NewproductR](https://x.com/NewproductR)
+- **热度：** 0 likes · 0 reposts · 0 bookmarks
+- **发布时间：** 2026-12-17 21:24 CST (UTC+8)
+- **收集时间：** 2026-12-18 09:30 CST (UTC+8)
+
+**提示词正文：**
+
+> "1980s gated-drum pop-funk, slap bass, brass stabs, high tenor falsetto, percussive hiccups"
+>
+> That's how our Michael Jackson-style Suno prompt starts. Same Style prompt in v6 (video 1) and v6.1 (video 2).
+>
+> Which would you keep, 1 or 2? Full prompt in the reply.
+
+### Suno v6.1：《今日を忘れない (Remix)》16bit 镜音连风格 Rave 曲风与歌词指令
+
+- **模型 tags：** `suno`
+- **来源：** [https://x.com/rorotanp/status/2133383763954712923](https://x.com/rorotanp/status/2133383763954712923)
 - **作者：** [@rorotanp](https://x.com/rorotanp)
 - **热度：** 0 likes · 0 reposts · 0 bookmarks
-- **发布时间：** 2026-12-16 11:55 CST (UTC+8)
-- **收集时间：** 2026-12-17 09:41 CST (UTC+8)
+- **发布时间：** 2026-12-17 10:08 CST (UTC+8)
+- **收集时间：** 2026-12-18 09:30 CST (UTC+8)
 
 **提示词正文：**
 
 > SUNO V6.1
-> にゃにゃにゃにゃ・らいふ！ (Remix)
-> ゴスペルにゃ(*´ω｀*)
+> 今日を忘れない (Remix)
+> 曲調と歌詞のコマンドが違っているとースルーされるか曲調の楽器に応じてソロが鳴ります。
+> あえて変更はしないことが多いです(*´ω｀*)
 >
 > style
-> alternative hip-hop, underground hip-hop, Psychedelic Fusion Techno, city pop, Gospel vocal phrasing, Synth Strings, Chorus Electric Guitar, electric bass, Grand Piano, rock drum set, fusion alto saxophone, very subtle slapback delay only, emotional space without vocal thickness, Easy Backing Chorus, All instruments riff, Vocals is reverb, vocal Add a subtle reverb and delay, riff (guitar, bass, sax), short synth accents, dramatic climax, unison  Gospel male chorus, unison male song, duet male song
+> 16bit, heartfelt kagamine len vocal style, chant-like rave vocal shouts, rave-house fusion, dark atmospheric club atmosphere, FM radio-like detuned vocal effect, Loopable house-inspired chiptune track with YM2608 (OPNA) FM synthesis and 1990s Japanese PC-98 soundtrack vibe, Detuned FM bass with groovy low-end 4/4 pattern, minor key harmony, Bright and glassy FM leads (electric piano, bell, brass) with expressive vibrato, Playful FM koto-like plucks and SSG pentatonic arpeggios for a light Japanese PC-98 touch, Punchy ADPCM house drums with deep kick, hi-hats, and claps, Wide stereo mix, hypnotic repetitive groove, rap interjections and shouts, Epic climax with layered FM riffs and Japanese-flavored motifs, Ending with closing on a gentle PSG arpeggio fade-out
 >
 > 歌詞
-> [intro]
-> [Chant-like rave male vocal shouts, rap interjections, unison  Gospel chorus, unison male song, duet male song]
-> [キュートにうたう]
+> [Instrumental Intro]
+> だだだったー ららら ららたったーー
+> るる らららーー
 >
-> いち
-> にー
-> さん
-> しー
-> ふぁいにゃーーーーあーああーーー
+> [Verse 1]
+> きょうを わすれない
+> あなたの ことば ひとつずつ
+> あなたの おもい あた たかい
+> ずっと こころに とめた
 >
-> [break]
->
-> らったった らったった
-> たらったったらったにゃー
-> にゃー
-> らったった らったった
-> たらったったらったにゃー
-> にゃー
-> にゃにゃにゃにゃ
-> にゃにゃにゃにゃにゃーー
->
-> [break]
-> [Instrumental solo]
-> [MAX ENERGY Gradually LFO effect]
->
-> [chorus]
-> どぅ どぅ どぅ にゃ
-> どぅ どぅ どぅ にゃー
->
-> どぅ どぅ どぅ にゃ
-> どぅ どぅ どぅ にゃー
->
-> にゃにゃにゃにゃにゃ
-> にゃにゃにゃにゃにゃ
-> にゃーあーー
->
-> [FM bell stabs & PSG LFO solo]
+> [Verse 2]
 
-…（全文见 [archive/2026-12-17.md](archive/2026-12-17.md)）
-
-### Suno 风格提示词：暗黑电子 hyperpop trap 与强势日语说唱《最悪が最高》
-
-- **模型 tags：** `suno`
-- **来源：** [https://x.com/akira_BBQ/status/2133273420033048617](https://x.com/akira_BBQ/status/2133273420033048617)
-- **作者：** [@akira_BBQ](https://x.com/akira_BBQ)
-- **热度：** 0 likes · 0 reposts · 0 bookmarks
-- **发布时间：** 2026-12-17 02:49 CST (UTC+8)
-- **收集时间：** 2026-12-17 09:41 CST (UTC+8)
-
-**提示词正文：**
-
-> Suno
->
-> 最悪が最高 / 
-> Listen and make your own song with Suno. https://t.co/dX3LJttx8l 
->
-> Prompt : 
-> Dark electronic hyperpop trap with aggressive Japanese rap vocals, distorted sub-bass and clipped 808s, dizzy detuned synth stabs, jagged chiptune accents, tense half-time verses, fast rising chaotic pre-chorus, explosive dramatic drop into a chantable hook, toxic underground club energy, hard-edged saturated mix, sharp vocal doubles and ad-libs
-
-### Suno 圣诞爵士流行情歌《Christmas Night……》：完整分段歌词与编曲标注
-
-- **模型 tags：** `suno`
-- **来源：** [https://x.com/i7br0ar2kc1ak51/status/2133327560473977279](https://x.com/i7br0ar2kc1ak51/status/2133327560473977279)
-- **作者：** [@i7br0ar2kc1ak51](https://x.com/i7br0ar2kc1ak51)
-- **热度：** 0 likes · 0 reposts · 0 bookmarks
-- **发布时间：** 2026-12-17 06:25 CST (UTC+8)
-- **收集时间：** 2026-12-17 09:41 CST (UTC+8)
-
-**提示词正文：**
-
-> おはよう投稿
->
-> 今朝は……いよいよ　２１弾アルバム型プレイリスト　ましろのHAPPY Merry Christmas 最後から２番目の曲を紹介‼︎
->
-> おっさんの地域でもかなり冷え込んでいて、毎朝居間、便所、風呂……寝室……行く場所行く場所でヒートショックになるんじゃないかと思うほど、暑く寒く、寒く熱くの状態
-> 家の中で生死の恐怖を感じるようになりました
->
-> 皆さんの地域はどうでしょう　お身体には気をつけて、楽しく温かいクリスマスを迎えてほしい……なんて、感じの歌じゃないけど、お身体には気をつけてあっさんの趣味に付き合ってください……😁
->
-> まぁ、そんなこんなで、今日もYouTube紹介欄を入れますんでよかったらどうぞです
->
-> 【第21弾：-ましろのmerryChristmas-】Christmas Night……／ 黒井ましろ (MASHIRO persona)【MV】【プレイリスト】
-> https://t.co/tWTKfqiBt2
->
-> ■ 原曲情報
-> 【第21弾：-ましろのmerryChristmas-】第10幕：Christmas Night……
->
-> ■ 概要欄（説明文）
-> 静かな聖夜に遠くから聞こえる子どもたちの讃美歌、舞い踊る粉雪。
-> ヤドリギの下で交わす淡い口付けと、グラスの中で弾けるシャンパンの泡──。
->
-> 「サンタクロースなんて信じてないけど、そばにいるあなたと出逢わせてくれたのは彼かもね。今年もこの日を一緒にいられたことにありがとう。透き通った夜、舞い踊る雪の儚げな空間で……We can share our love……I……Love……You……So……」
->
-> 第21弾【-ましろのmerryChristmas-】のクライマックスへと向かう第10幕を飾るのは、恋人たちが過ごすロマンチックで優雅な聖夜を描いた「ウォーム・クリスマス・ジャズポップ・バラード」！
-> テンポ76–86 BPMの心地よいリズムに乗せ、Mashiro Bandが紡ぎ出す洗練されたホリデー・アンサンブル。
-> 温かく響くローズピアノ、繊細なクリーンギター、柔らかなエレキベース、ブラシで優しく刻む生ドラム。
-
-…（全文见 [archive/2026-12-17.md](archive/2026-12-17.md)）
+…（全文见 [archive/2026-12-18.md](archive/2026-12-18.md)）
 
 ## 收录标准 / Criteria
 
