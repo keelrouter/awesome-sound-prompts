@@ -8,7 +8,7 @@ A daily collection of trending sound / music prompts gathered from public posts 
 
 ## 今日热门模型 / Today's trending models
 
-统计仅来自 2026-12-23 实际收录条目中的模型标签（同一条目提及多个模型会分别计数），不虚构数字。
+统计仅来自 2026-12-24 实际收录条目中的模型标签（同一条目提及多个模型会分别计数），不虚构数字。
 
 | 模型 tag | 出现次数 |
 | --- | ---: |
@@ -18,6 +18,13 @@ A daily collection of trending sound / music prompts gathered from public posts 
 
 ### <a id="tag-suno"></a>`suno`
 
+- [Suno 6.0 巴赫康塔塔 BWV 78 改编婚礼福音女声二重唱风格提示词](https://x.com/A5Nptpm3oOGvnw1/status/2135596473584906294) — @A5Nptpm3oOGvnw1 · 4 likes · 2 reposts · 0 bookmarks
+- [Suno 6.0 1965 披头士迷幻巴洛克流行 × 尺八/古筝/三味线京都祇园舞妓风提示词（108–114 BPM）](https://x.com/A5Nptpm3oOGvnw1/status/2135630071348277319) — @A5Nptpm3oOGvnw1 · 4 likes · 1 reposts · 1 bookmarks
+- [Suno 6.0 1970 年代 ABBA 迪斯科流行 × 巴赫圣诞清唱剧交响风圣诞情歌提示词](https://x.com/A5Nptpm3oOGvnw1/status/2135584268651008051) — @A5Nptpm3oOGvnw1 · 2 likes · 2 reposts · 0 bookmarks
+- [Suno 6.0 巴赫康塔塔 BWV 140 重金属摇滚改编风格提示词](https://x.com/A5Nptpm3oOGvnw1/status/2135751919943700751) — @A5Nptpm3oOGvnw1 · 3 likes · 1 reposts · 0 bookmarks
+- [Suno 6.0 迷幻灵魂乐 × 霍尔斯特《木星》宇宙欢腾感与巴赫赋格改编提示词（100–120 BPM）](https://x.com/A5Nptpm3oOGvnw1/status/2135707520413085904) — @A5Nptpm3oOGvnw1 · 2 likes · 1 reposts · 0 bookmarks
+- [Suno 暗黑原声民谣（72 BPM）极简卧室录音、黑胶底噪与脆弱女高音风格提示词](https://x.com/SinfullyCynical/status/2135785178345705543) — @SinfullyCynical · 3 likes · 0 reposts · 1 bookmarks
+- [Suno V6.1 日系超级欧陆舞曲 × 8bit/16bit 复古 JRPG 芯片音乐（200 BPM）双风格提示词与编曲歌词](https://x.com/rorotanp/status/2135701005358780847) — @rorotanp · 0 likes · 0 reposts · 0 bookmarks
 - [Suno 夜间合成器流行 × 另类 R&B（F# minor, 104 BPM）女声独白风完整提示词](https://x.com/MsSevier_/status/2135315938001952866) — @MsSevier_ · 36 likes · 5 reposts · 5 bookmarks
 - [Suno v6.0《Age of Jupiter》迷幻灵魂乐 × 霍尔斯特木星交响主题风格提示词](https://x.com/A5Nptpm3oOGvnw1/status/2135255705955475465) — @A5Nptpm3oOGvnw1 · 11 likes · 5 reposts · 1 bookmarks
 - [Suno v6.0《Waiting for True Spring》1960 年代英伦民谣摇滚（Abbey Road 质感）风格提示词](https://x.com/A5Nptpm3oOGvnw1/status/2135372438703841329) — @A5Nptpm3oOGvnw1 · 7 likes · 3 reposts · 1 bookmarks
@@ -180,6 +187,7 @@ A daily collection of trending sound / music prompts gathered from public posts 
 
 ## 最新收集 / Latest collection
 
+- **[2026-12-24](archive/2026-12-24.md)** — 7 条
 - **[2026-12-23](archive/2026-12-23.md)** — 7 条
 - **[2026-12-22](archive/2026-12-22.md)** — 9 条
 - **[2026-12-21](archive/2026-12-21.md)** — 6 条
@@ -208,139 +216,109 @@ A daily collection of trending sound / music prompts gathered from public posts 
 - **[2026-11-28](archive/2026-11-28.md)** — 2 条
 - **[2026-11-27](archive/2026-11-27.md)** — 3 条
 
-### 2026-12-23 精选
-
-完整正文、热度数字与原帖链接见 [archive/2026-12-23.md](archive/2026-12-23.md)。下方长提示词只展示节选。
-
-本日共收录 7 条完整可复制的声音与音乐提示词，例如：Suno 夜间合成器流行 × 另类 R&B（F# minor, 104 BPM）女声独白风完整提示词；Suno v6.0《Age of Jupiter》迷幻灵魂乐 × 霍尔斯特木星交响主题风格提示词。
-
-### Suno 夜间合成器流行 × 另类 R&B（F# minor, 104 BPM）女声独白风完整提示词
+### Suno 6.0 巴赫康塔塔 BWV 78 改编婚礼福音女声二重唱风格提示词
 
 - **模型 tags：** `suno`
-- **来源：** [https://x.com/MsSevier_/status/2135315938001952866](https://x.com/MsSevier_/status/2135315938001952866)
-- **作者：** [@MsSevier_](https://x.com/MsSevier_)
-- **热度：** 36 likes · 5 reposts · 5 bookmarks
-- **发布时间：** 2026-12-22 18:06 CST (UTC+8)
-- **收集时间：** 2026-12-23 09:26 CST (UTC+8)
-
-**提示词正文：**
-
-> Nocturnal synth-pop with an intimate alt-R&B pulse. F# minor, 104 BPM, 4/4. Close-miked female lead, dry and conversational, with a little ache in the delivery. Pulsing synth bass, clipped kick, crisp handclaps, warm analog pads. Keep the chorus melody tight and repetitive. The hook “I don’t mind, never mind” takes one bar. Sing “I don’t MIND” on C#4 C#4 E4, then “nev-er MIND” on C#4 B3 A3. Each half uses two eighth notes and a quarter note. Repeat the hook with identical phrasing every time. Give “You said okay so fast” and “I kinda wish you’d ask” the same answering melody. Thin the drums un
-> ...
-> （完整全文见 [archive/2026-12-23.md](archive/2026-12-23.md)）
-
-### Suno v6.0《Age of Jupiter》迷幻灵魂乐 × 霍尔斯特木星交响主题风格提示词
-
-- **模型 tags：** `suno`
-- **来源：** [https://x.com/A5Nptpm3oOGvnw1/status/2135255705955475465](https://x.com/A5Nptpm3oOGvnw1/status/2135255705955475465)
+- **来源：** [https://x.com/A5Nptpm3oOGvnw1/status/2135596473584906294](https://x.com/A5Nptpm3oOGvnw1/status/2135596473584906294)
 - **作者：** [@A5Nptpm3oOGvnw1](https://x.com/A5Nptpm3oOGvnw1)
-- **热度：** 11 likes · 5 reposts · 1 bookmarks
-- **发布时间：** 2026-12-22 14:06 CST (UTC+8)
-- **收集时间：** 2026-12-23 09:26 CST (UTC+8)
+- **热度：** 4 likes · 2 reposts · 0 bookmarks
+- **发布时间：** 2026-12-23 12:40 CST (UTC+8)
+- **收集时间：** 2026-12-24 09:30 CST (UTC+8)
 
 **提示词正文：**
 
-> Psychedelic soul in the style of The 5th Dimension's Aquarius/Let the Sunshine In, with uplifting harmonious group vocals, brass horns, swirling strings, wind instruments, and groovy R&B rhythms. Astrological theme inspired by Holst's Jupiter: Bringer of Jollity, evoking cosmic joy, expansion, optimism, and the dawning of a new era. Transform scat-covered Bach organ fugue into a celebratory cover with layered harmonies, light psychedelia, and a sense of boundless wonder, mid-tempo groove around 100-120 BPM, featuring call-and-response vocals and instrumental builds.
+> Create a gospel cover of a Baroque duet inspired by J.S. Bach’s Cantata BWV 78, Movement 2 ("Wir eilen mit schwachen, doch emsigen Schritten"). The song should feature two female vocalists (soprano and alto) singing in a soulful, uplifting gospel style, celebrating a wedding with themes of love, joy, and blessing.
 
-### Suno v6.0《Waiting for True Spring》1960 年代英伦民谣摇滚（Abbey Road 质感）风格提示词
+### Suno 6.0 1965 披头士迷幻巴洛克流行 × 尺八/古筝/三味线京都祇园舞妓风提示词（108–114 BPM）
 
 - **模型 tags：** `suno`
-- **来源：** [https://x.com/A5Nptpm3oOGvnw1/status/2135372438703841329](https://x.com/A5Nptpm3oOGvnw1/status/2135372438703841329)
+- **来源：** [https://x.com/A5Nptpm3oOGvnw1/status/2135630071348277319](https://x.com/A5Nptpm3oOGvnw1/status/2135630071348277319)
 - **作者：** [@A5Nptpm3oOGvnw1](https://x.com/A5Nptpm3oOGvnw1)
-- **热度：** 7 likes · 3 reposts · 1 bookmarks
-- **发布时间：** 2026-12-22 21:50 CST (UTC+8)
-- **收集时间：** 2026-12-23 09:26 CST (UTC+8)
+- **热度：** 4 likes · 1 reposts · 1 bookmarks
+- **发布时间：** 2026-12-23 14:54 CST (UTC+8)
+- **收集时间：** 2026-12-24 09:30 CST (UTC+8)
 
 **提示词正文：**
 
-> 1960s British folk rock in the style of The Beatles "Here Comes the Sun", tender melancholic yet hopeful acoustic guitar driven, warm gentle vocal harmonies with emotional depth, soft yearning male or intimate group vocals, 1969 Abbey Road warm vintage production, seamlessly blending Ralph Kirkpatrick's lively harpsichord performance of J.S. Bach Italian Concerto BWV 971 first movement (bright Allegro in F major with elegant dance-like propulsion), transforming baroque harpsichord into acoustic pop, evoking the tender aching longing for true spring slowly turning into joyful heartwarming relea
+> 1965 Beatles Michelle style psychedelic baroque pop ballad, soft fingerstyle acoustic guitar, tender piano, warm bass, delicate string quartet, fused deeply with traditional Japanese instruments: expressive shakuhachi as main melodic instrument, intricate koto and 13-string koto arpeggios, lyrical shamisen phrases, soft tsuzumi hand drum, subtle taiko, biwa dramatic plucks, Japanese pentatonic scales blended with Western harmony, authentic maiko geisha song atmosphere, elegant Gion night teahouse ambience, female J
 > ...
-> （完整全文见 [archive/2026-12-23.md](archive/2026-12-23.md)）
+> （完整全文见 [archive/2026-12-24.md](archive/2026-12-24.md)）
 
-### Suno v6.0《KANSU ON THE KIYOMIZU STAGE》巴洛克流行 × 60 年代民谣摇滚抒情曲风格提示词
+### Suno 6.0 1970 年代 ABBA 迪斯科流行 × 巴赫圣诞清唱剧交响风圣诞情歌提示词
 
 - **模型 tags：** `suno`
-- **来源：** [https://x.com/A5Nptpm3oOGvnw1/status/2135325146554708223](https://x.com/A5Nptpm3oOGvnw1/status/2135325146554708223)
+- **来源：** [https://x.com/A5Nptpm3oOGvnw1/status/2135584268651008051](https://x.com/A5Nptpm3oOGvnw1/status/2135584268651008051)
 - **作者：** [@A5Nptpm3oOGvnw1](https://x.com/A5Nptpm3oOGvnw1)
-- **热度：** 7 likes · 2 reposts · 0 bookmarks
-- **发布时间：** 2026-12-22 18:42 CST (UTC+8)
-- **收集时间：** 2026-12-23 09:26 CST (UTC+8)
+- **热度：** 2 likes · 2 reposts · 0 bookmarks
+- **发布时间：** 2026-12-23 11:52 CST (UTC+8)
+- **收集时间：** 2026-12-24 09:30 CST (UTC+8)
 
 **提示词正文：**
 
-> Gentle baroque-pop ballad, peaceful fusion of Bach’s Sheep May Safely Graze (BWV 208) melody with dreamy 1960s folk-rock atmosphere. Soft warm male vocal, recorder and flute carrying the main motif, acoustic guitar, light harpsichord, subtle cello, distant temple bell. Slow tempo, major key, serene and meditative, slight Japanese traditional incense feel, very intimate and contemplative.
+> Upbeat 1970s ABBA-inspired disco pop Christmas love song, bright Mama Mia energy, joyful and celebratory, passionate female lead vocals with rich layered harmonies, festive Baroque orchestra inspired by Bach Christmas Oratorio, bright trumpets and timpani, sparkling sleigh bells, danceable 4/4 groove, major key, high energy, warm and romantic.
 
-### Suno Custom 模式萌系卡点动画配音提示词（Kawaii Future Bass + Cute J-Pop，128 BPM）
+### Suno 6.0 巴赫康塔塔 BWV 140 重金属摇滚改编风格提示词
 
 - **模型 tags：** `suno`
-- **来源：** [https://x.com/nima2qisi2/status/2135337062328926694](https://x.com/nima2qisi2/status/2135337062328926694)
-- **作者：** [@nima2qisi2](https://x.com/nima2qisi2)
-- **热度：** 2 likes · 0 reposts · 2 bookmarks
-- **发布时间：** 2026-12-22 19:30 CST (UTC+8)
-- **收集时间：** 2026-12-23 09:26 CST (UTC+8)
+- **来源：** [https://x.com/A5Nptpm3oOGvnw1/status/2135751919943700751](https://x.com/A5Nptpm3oOGvnw1/status/2135751919943700751)
+- **作者：** [@A5Nptpm3oOGvnw1](https://x.com/A5Nptpm3oOGvnw1)
+- **热度：** 3 likes · 1 reposts · 0 bookmarks
+- **发布时间：** 2026-12-23 22:58 CST (UTC+8)
+- **收集时间：** 2026-12-24 09:30 CST (UTC+8)
 
 **提示词正文：**
 
-> ### 1. Style of Music（风格提示词，直接复制）
->
-> > **推荐版本（甜美卡点日文MV风）：**
-> > `Kawaii Future Bass, Cute J-Pop, Anime OP style, 128 BPM, sweet energetic Japanese female vocal, bouncy synth bass, crisp finger snaps and claps, sparkling glockenspiel, punchy 4-on-the-floor kick, playful chiptune accents, upbeat, vibrant, clean mix`
->
-> *如果想要**更偏二次元摇滚/元气舞曲**的强卡点感，可替换为：*
->
-> > `Upbeat J-Pop, Denpa-pop, Shibuya-kei, 126 BPM, cute high-pitched Japanese female vocal, funky slap bass, tight snappy drums, brass stabs, bubbly arpeggios, catchy chorus, joyful, anime MV vibe`
->
-> ---
->
-> ### 2. Lyrics（带卡点与转场标签的日文歌词，直接复制）
->
-> 这段结构专门按你视频 **4
+> Remix of Bach's Cantata BWV140 fourth movement Coral, in the style of Heavy Metal.
+
+### Suno 6.0 迷幻灵魂乐 × 霍尔斯特《木星》宇宙欢腾感与巴赫赋格改编提示词（100–120 BPM）
+
+- **模型 tags：** `suno`
+- **来源：** [https://x.com/A5Nptpm3oOGvnw1/status/2135707520413085904](https://x.com/A5Nptpm3oOGvnw1/status/2135707520413085904)
+- **作者：** [@A5Nptpm3oOGvnw1](https://x.com/A5Nptpm3oOGvnw1)
+- **热度：** 2 likes · 1 reposts · 0 bookmarks
+- **发布时间：** 2026-12-23 20:02 CST (UTC+8)
+- **收集时间：** 2026-12-24 09:30 CST (UTC+8)
+
+**提示词正文：**
+
+> Psychedelic soul in the style of The 5th Dimension's Aquarius/Let the Sunshine In, with uplifting harmonious group vocals, brass horns, swirling strings, wind instruments, and groovy R&B rhythms. Astrological theme inspired by Holst's Jupiter: Bringer of Jollity, evoking cosmic joy, expansion, optimism, and the dawning of a new era. Transform scat-covered Bach organ fugue into a celebratory cover with layered harmonies, light psychedelia, and a sense of boundless wonder, mid-tempo groove around 100-120 BPM, featuri
 > ...
-> （完整全文见 [archive/2026-12-23.md](archive/2026-12-23.md)）
+> （完整全文见 [archive/2026-12-24.md](archive/2026-12-24.md)）
 
-### Suno 5 人日系女子唱跳组合《Neo Dream Vibes!》完整歌曲制作与分部歌词提示词（128 BPM, F# Major）
+### Suno 暗黑原声民谣（72 BPM）极简卧室录音、黑胶底噪与脆弱女高音风格提示词
 
 - **模型 tags：** `suno`
-- **来源：** [https://x.com/Rubbers_record/status/2135253494420619670](https://x.com/Rubbers_record/status/2135253494420619670)
-- **作者：** [@Rubbers_record](https://x.com/Rubbers_record)
-- **热度：** 3 likes · 0 reposts · 0 bookmarks
-- **发布时间：** 2026-12-22 13:57 CST (UTC+8)
-- **收集时间：** 2026-12-23 09:26 CST (UTC+8)
+- **来源：** [https://x.com/SinfullyCynical/status/2135785178345705543](https://x.com/SinfullyCynical/status/2135785178345705543)
+- **作者：** [@SinfullyCynical](https://x.com/SinfullyCynical)
+- **热度：** 3 likes · 0 reposts · 1 bookmarks
+- **发布时间：** 2026-12-24 01:10 CST (UTC+8)
+- **收集时间：** 2026-12-24 09:30 CST (UTC+8)
 
 **提示词正文：**
 
-> ■ Musical Direction Key：F♯ Major Tempo：128 BPM（設定案） Time Signature：4/4 Genre：Japanese Dance Pop / Idol Pop Vocal：5人組女性ボーカルユニット（設定案） Theme：Dreams, Friendship, Passion, Future 
->
-> ■ Styles
-> Japanese female dance and vocal group,
-> Contemporary J-Pop, energetic idol pop,
-> upbeat dance pop, hip-hop influences,
-> 128 BPM, F# major, 4/4 time signature,
-> five distinct female vocalists,
-> alternating solo vocals, powerful unison,
-> three-part vocal harmonies, female rap,
-> call and response, energetic group chants,
-> bright synthesizer leads, rhythmic synth brass,
-> funky clean electric guitar, octave bass,
-> punchy elect
+> Dark Acoustic Ballad; High-Pitched Fragile Youthful Soprano, Innocent And Intimate, With Crooning Legato Phrasing And Layered Octave Doubles Tucked Beneath The Choruses; Immediate Singing, Breathy Pre-Chorus And A Rhythmic English Rap-Sung Bridge With Heavy Rhyme; Slow 72 Bpm; Minimalist Raw Bedroom Recording, Close-Mic Bone-Dry Vocal, Vinyl Crackle, Subtle Wow And Flutter, Warm Rolled-Off Highs; Solo Fingerpicked Nylon-String Guitar Plays Sparse Notes Before A Four-Bar Interlude, Then Returns For The Trembling Fin
 > ...
-> （完整全文见 [archive/2026-12-23.md](archive/2026-12-23.md)）
+> （完整全文见 [archive/2026-12-24.md](archive/2026-12-24.md)）
 
-### Suno V6.1《Twilight Winter Lullaby》圣诞治愈纯音乐（毡音钢琴、弦乐、钢片琴、竖琴）提示词
+### Suno V6.1 日系超级欧陆舞曲 × 8bit/16bit 复古 JRPG 芯片音乐（200 BPM）双风格提示词与编曲歌词
 
 - **模型 tags：** `suno`
-- **来源：** [https://x.com/DavidLi36143625/status/2135272134784192787](https://x.com/DavidLi36143625/status/2135272134784192787)
-- **作者：** [@DavidLi36143625](https://x.com/DavidLi36143625)
-- **热度：** 1 likes · 0 reposts · 1 bookmarks
-- **发布时间：** 2026-12-22 15:12 CST (UTC+8)
-- **收集时间：** 2026-12-23 09:26 CST (UTC+8)
+- **来源：** [https://x.com/rorotanp/status/2135701005358780847](https://x.com/rorotanp/status/2135701005358780847)
+- **作者：** [@rorotanp](https://x.com/rorotanp)
+- **热度：** 0 likes · 0 reposts · 0 bookmarks
+- **发布时间：** 2026-12-23 19:36 CST (UTC+8)
+- **收集时间：** 2026-12-24 09:30 CST (UTC+8)
 
 **提示词正文：**
 
-> ## MUSIC PROMPT (Suno V6.1)
-> Title: Twilight Winter Lullaby
-> Style: Relaxing instrumental Christmas ambient music, calm and dreamy, soft felt piano, warm sustained strings, delicate celesta sparkles, gentle harp arpeggios, slow peaceful tempo, no lyrics, no vocals
-> Duration: 150s
+> style
+> 1
+> Techno Japan, euro-dance, 8bit, strong chorus, game music song, retro game music, famicom tone set, bpm200, All melody included: Turning a violin into a recorder, instrumental, No song, No singing, no shouting, Chiptune: Square Wave, Pseudo Triangle Wave, drum is Noise, No human voices allowed
+>
+> 2
+> Japanese super euro-dance, uplifting retro JRPG chiptune song, 200 BPM, 8bit, 16bit, YM2151 FM brass relentless repeated staccato riffs, rapid SSG arpeggios, expressive PSG square-wave melody with subtle LFO vibrat
+> ...
+> （完整全文见 [archive/2026-12-24.md](archive/2026-12-24.md)）
 
 ## 收录标准 / Criteria
 
