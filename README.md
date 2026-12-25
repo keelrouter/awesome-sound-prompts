@@ -8,16 +8,22 @@ A daily collection of trending sound / music prompts gathered from public posts 
 
 ## 今日热门模型 / Today's trending models
 
-统计仅来自 2026-12-24 实际收录条目中的模型标签（同一条目提及多个模型会分别计数），不虚构数字。
+统计仅来自 2026-12-25 实际收录条目中的模型标签（同一条目提及多个模型会分别计数），不虚构数字。
 
 | 模型 tag | 出现次数 |
 | --- | ---: |
-| [`suno`](#tag-suno) | 7 |
+| [`suno`](#tag-suno) | 3 |
+| [`chatgpt`](#tag-chatgpt) | 2 |
+| [`elevenlabs`](#tag-elevenlabs) | 2 |
+| [`claude`](#tag-claude) | 1 |
 
 ## 按模型浏览 / Browse by tag
 
 ### <a id="tag-suno"></a>`suno`
 
+- [Suno 圣诞原创歌曲《Pinch》完整带结构标签歌词提示词](https://x.com/jordandchesney/status/2136203566763458805) — @jordandchesney · 26 likes · 1 reposts · 1 bookmarks
+- [Suno 不抢口播人声的纪录片极简氛围纯音乐背景提示词](https://x.com/Whiteseotool/status/2136151368347898208) — @Whiteseotool · 3 likes · 0 reposts · 0 bookmarks
+- [Suno V6.1 1990 年代日本 PC-98（YM2608 FM 合成）循环芯片音乐 Remix 风格提示词](https://x.com/rorotanp/status/2136049468567158869) — @rorotanp · 0 likes · 0 reposts · 0 bookmarks
 - [Suno 6.0 巴赫康塔塔 BWV 78 改编婚礼福音女声二重唱风格提示词](https://x.com/A5Nptpm3oOGvnw1/status/2135596473584906294) — @A5Nptpm3oOGvnw1 · 4 likes · 2 reposts · 0 bookmarks
 - [Suno 6.0 1965 披头士迷幻巴洛克流行 × 尺八/古筝/三味线京都祇园舞妓风提示词（108–114 BPM）](https://x.com/A5Nptpm3oOGvnw1/status/2135630071348277319) — @A5Nptpm3oOGvnw1 · 4 likes · 1 reposts · 1 bookmarks
 - [Suno 6.0 1970 年代 ABBA 迪斯科流行 × 巴赫圣诞清唱剧交响风圣诞情歌提示词](https://x.com/A5Nptpm3oOGvnw1/status/2135584268651008051) — @A5Nptpm3oOGvnw1 · 2 likes · 2 reposts · 0 bookmarks
@@ -143,6 +149,8 @@ A daily collection of trending sound / music prompts gathered from public posts 
 
 ### <a id="tag-elevenlabs"></a>`elevenlabs`
 
+- [深海 900 米紧急低语配音情绪对比测试提示词（OpenAI Sound vs ElevenLabs）](https://x.com/shinedotrocks/status/2135911153457086969) — @shinedotrocks · 26 likes · 3 reposts · 20 bookmarks
+- [ElevenLabs 配音后用 Claude + FFmpeg 自动切除超 0.25 秒静音并输出逐句时间戳提示词](https://x.com/ultimatelord99/status/2136003629131694339) — @ultimatelord99 · 0 likes · 0 reposts · 0 bookmarks
 - [ElevenLabs：慢速美式另类摇滚 × 流行摇滚双男声 25 秒歌曲音乐提示词与歌词（作者自回）](https://x.com/_YasirNFT/status/2134297267058221499) — @_YasirNFT · 16 likes · 2 reposts · 1 bookmarks
 - [ElevenLabs SFX v3：按事件顺序编排的游戏多段联动音效提示词写法与示例](https://x.com/kanishk04094/status/2133908890576113850) — @kanishk04094 · 1 likes · 0 reposts · 1 bookmarks
 - [Eleven Music 2.5 四十五秒古装喜剧配乐：按时间轴编排的音乐提示词](https://x.com/buraktuyan/status/2131856950388298087) — @buraktuyan · 0 likes · 0 reposts · 0 bookmarks
@@ -152,6 +160,7 @@ A daily collection of trending sound / music prompts gathered from public posts 
 
 ### <a id="tag-claude"></a>`claude`
 
+- [ElevenLabs 配音后用 Claude + FFmpeg 自动切除超 0.25 秒静音并输出逐句时间戳提示词](https://x.com/ultimatelord99/status/2136003629131694339) — @ultimatelord99 · 0 likes · 0 reposts · 0 bookmarks
 - [Suno：用和弦进行标签控制编曲](https://x.com/jasondainter/status/2126228588940726608) — @jasondainter · 52 likes · 5 reposts · 65 bookmarks
 
 ### <a id="tag-gemini"></a>`gemini`
@@ -169,6 +178,8 @@ A daily collection of trending sound / music prompts gathered from public posts 
 
 ### <a id="tag-chatgpt"></a>`chatgpt`
 
+- [ChatGPT 82 BPM 小调管弦乐电影配乐（圆号动机与低音铜管渐强）提示词](https://x.com/NEXUS_TO_NOVA/status/2136124402865455501) — @NEXUS_TO_NOVA · 47 likes · 3 reposts · 48 bookmarks
+- [深海 900 米紧急低语配音情绪对比测试提示词（OpenAI Sound vs ElevenLabs）](https://x.com/shinedotrocks/status/2135911153457086969) — @shinedotrocks · 26 likes · 3 reposts · 20 bookmarks
 - [ChatGPT + Suno：基于结构图生成的完整分段歌词提示词](https://x.com/MsSevier_/status/2133717644553355307) — @MsSevier_ · 3 likes · 0 reposts · 0 bookmarks
 
 ### <a id="tag-seedance"></a>`seedance`
@@ -187,6 +198,7 @@ A daily collection of trending sound / music prompts gathered from public posts 
 
 ## 最新收集 / Latest collection
 
+- **[2026-12-25](archive/2026-12-25.md)** — 6 条
 - **[2026-12-24](archive/2026-12-24.md)** — 7 条
 - **[2026-12-23](archive/2026-12-23.md)** — 7 条
 - **[2026-12-22](archive/2026-12-22.md)** — 9 条
@@ -216,109 +228,129 @@ A daily collection of trending sound / music prompts gathered from public posts 
 - **[2026-11-28](archive/2026-11-28.md)** — 2 条
 - **[2026-11-27](archive/2026-11-27.md)** — 3 条
 
-### Suno 6.0 巴赫康塔塔 BWV 78 改编婚礼福音女声二重唱风格提示词
+### ChatGPT 82 BPM 小调管弦乐电影配乐（圆号动机与低音铜管渐强）提示词
 
-- **模型 tags：** `suno`
-- **来源：** [https://x.com/A5Nptpm3oOGvnw1/status/2135596473584906294](https://x.com/A5Nptpm3oOGvnw1/status/2135596473584906294)
-- **作者：** [@A5Nptpm3oOGvnw1](https://x.com/A5Nptpm3oOGvnw1)
-- **热度：** 4 likes · 2 reposts · 0 bookmarks
-- **发布时间：** 2026-12-23 12:40 CST (UTC+8)
-- **收集时间：** 2026-12-24 09:30 CST (UTC+8)
-
-**提示词正文：**
-
-> Create a gospel cover of a Baroque duet inspired by J.S. Bach’s Cantata BWV 78, Movement 2 ("Wir eilen mit schwachen, doch emsigen Schritten"). The song should feature two female vocalists (soprano and alto) singing in a soulful, uplifting gospel style, celebrating a wedding with themes of love, joy, and blessing.
-
-### Suno 6.0 1965 披头士迷幻巴洛克流行 × 尺八/古筝/三味线京都祇园舞妓风提示词（108–114 BPM）
-
-- **模型 tags：** `suno`
-- **来源：** [https://x.com/A5Nptpm3oOGvnw1/status/2135630071348277319](https://x.com/A5Nptpm3oOGvnw1/status/2135630071348277319)
-- **作者：** [@A5Nptpm3oOGvnw1](https://x.com/A5Nptpm3oOGvnw1)
-- **热度：** 4 likes · 1 reposts · 1 bookmarks
-- **发布时间：** 2026-12-23 14:54 CST (UTC+8)
-- **收集时间：** 2026-12-24 09:30 CST (UTC+8)
+- **模型 tags：** `chatgpt`
+- **来源：** [https://x.com/NEXUS_TO_NOVA/status/2136124402865455501](https://x.com/NEXUS_TO_NOVA/status/2136124402865455501)
+- **作者：** [@NEXUS_TO_NOVA](https://x.com/NEXUS_TO_NOVA)
+- **热度：** 47 likes · 3 reposts · 48 bookmarks
+- **发布时间：** 2026-12-24 23:38 CST (UTC+8)
+- **收集时间：** 2026-12-25 09:24 CST (UTC+8)
 
 **提示词正文：**
 
-> 1965 Beatles Michelle style psychedelic baroque pop ballad, soft fingerstyle acoustic guitar, tender piano, warm bass, delicate string quartet, fused deeply with traditional Japanese instruments: expressive shakuhachi as main melodic instrument, intricate koto and 13-string koto arpeggios, lyrical shamisen phrases, soft tsuzumi hand drum, subtle taiko, biwa dramatic plucks, Japanese pentatonic scales blended with Western harmony, authentic maiko geisha song atmosphere, elegant Gion night teahouse ambience, female J
+> Andante minor-key cinematic theme, 82 BPM, built around a memorable French horn motif repeated with slight variation. The horn enters alone after a sparse low-brass and contrabass intro, then expands into layered brass harmony with trombones and horns in octaves. Legato phrasing, strong downbeat emphasis, slow chord progression, pedal point in the bass, restrained dissonance, and a gradual crescendo into a dense, dark climax. Heavy reverb, low strings, sub-bass pressure, and minimal percussion. The melody should fe
 > ...
-> （完整全文见 [archive/2026-12-24.md](archive/2026-12-24.md)）
+> （完整全文见 [archive/2026-12-25.md](archive/2026-12-25.md)）
 
-### Suno 6.0 1970 年代 ABBA 迪斯科流行 × 巴赫圣诞清唱剧交响风圣诞情歌提示词
+---
 
-- **模型 tags：** `suno`
-- **来源：** [https://x.com/A5Nptpm3oOGvnw1/status/2135584268651008051](https://x.com/A5Nptpm3oOGvnw1/status/2135584268651008051)
-- **作者：** [@A5Nptpm3oOGvnw1](https://x.com/A5Nptpm3oOGvnw1)
-- **热度：** 2 likes · 2 reposts · 0 bookmarks
-- **发布时间：** 2026-12-23 11:52 CST (UTC+8)
-- **收集时间：** 2026-12-24 09:30 CST (UTC+8)
+### 深海 900 米紧急低语配音情绪对比测试提示词（OpenAI Sound vs ElevenLabs）
 
-**提示词正文：**
-
-> Upbeat 1970s ABBA-inspired disco pop Christmas love song, bright Mama Mia energy, joyful and celebratory, passionate female lead vocals with rich layered harmonies, festive Baroque orchestra inspired by Bach Christmas Oratorio, bright trumpets and timpani, sparkling sleigh bells, danceable 4/4 groove, major key, high energy, warm and romantic.
-
-### Suno 6.0 巴赫康塔塔 BWV 140 重金属摇滚改编风格提示词
-
-- **模型 tags：** `suno`
-- **来源：** [https://x.com/A5Nptpm3oOGvnw1/status/2135751919943700751](https://x.com/A5Nptpm3oOGvnw1/status/2135751919943700751)
-- **作者：** [@A5Nptpm3oOGvnw1](https://x.com/A5Nptpm3oOGvnw1)
-- **热度：** 3 likes · 1 reposts · 0 bookmarks
-- **发布时间：** 2026-12-23 22:58 CST (UTC+8)
-- **收集时间：** 2026-12-24 09:30 CST (UTC+8)
+- **模型 tags：** `elevenlabs` · `chatgpt`
+- **来源：** [https://x.com/shinedotrocks/status/2135911153457086969](https://x.com/shinedotrocks/status/2135911153457086969)
+- **作者：** [@shinedotrocks](https://x.com/shinedotrocks)
+- **热度：** 26 likes · 3 reposts · 20 bookmarks
+- **发布时间：** 2026-12-24 09:31 CST (UTC+8)
+- **收集时间：** 2026-12-25 09:24 CST (UTC+8)
 
 **提示词正文：**
 
-> Remix of Bach's Cantata BWV140 fourth movement Coral, in the style of Heavy Metal.
+> Prompt: “Kill the lights. That tapping's coming from outside. We're nine hundred metres down.” A pilot quietly giving an urgent order, followed by a tense, disbelieving realisation, almost whispering on the last sentence.
 
-### Suno 6.0 迷幻灵魂乐 × 霍尔斯特《木星》宇宙欢腾感与巴赫赋格改编提示词（100–120 BPM）
+---
+
+### Suno 圣诞原创歌曲《Pinch》完整带结构标签歌词提示词
 
 - **模型 tags：** `suno`
-- **来源：** [https://x.com/A5Nptpm3oOGvnw1/status/2135707520413085904](https://x.com/A5Nptpm3oOGvnw1/status/2135707520413085904)
-- **作者：** [@A5Nptpm3oOGvnw1](https://x.com/A5Nptpm3oOGvnw1)
-- **热度：** 2 likes · 1 reposts · 0 bookmarks
-- **发布时间：** 2026-12-23 20:02 CST (UTC+8)
-- **收集时间：** 2026-12-24 09:30 CST (UTC+8)
+- **来源：** [https://x.com/jordandchesney/status/2136203566763458805](https://x.com/jordandchesney/status/2136203566763458805)
+- **作者：** [@jordandchesney](https://x.com/jordandchesney)
+- **热度：** 26 likes · 1 reposts · 1 bookmarks
+- **发布时间：** 2026-12-25 04:53 CST (UTC+8)
+- **收集时间：** 2026-12-25 09:24 CST (UTC+8)
 
 **提示词正文：**
 
-> Psychedelic soul in the style of The 5th Dimension's Aquarius/Let the Sunshine In, with uplifting harmonious group vocals, brass horns, swirling strings, wind instruments, and groovy R&B rhythms. Astrological theme inspired by Holst's Jupiter: Bringer of Jollity, evoking cosmic joy, expansion, optimism, and the dawning of a new era. Transform scat-covered Bach organ fugue into a celebratory cover with layered harmonies, light psychedelia, and a sense of boundless wonder, mid-tempo groove around 100-120 BPM, featuri
+> Lyrics:
+> [Verse 1]
+> Well, Christmas is a-comin',
+> Yes, it's creepin' up again
+> Every year I'm thinnin' up on top
+> But I'm feelin' like I'm ten
+>
+> I got pumpkin in my java
+> And whiskey in my cheer
+> And I'll kick and scream all day and night
+> Till Christmas day is here
+>
+> [Verse 2]
+> Oh yes, Christmas is a comin',
+> And I want it more and more
+> Man, my jingle bells are ringin'
+> And I'm shakin' to the core
+>
+> I'm twitchin' and I'm squirmin'
+> Oh, the day, is drawin' near
+> I'll be up all night, no sleapin' in
+> Cause Christmas day is here
+>
+> [Pr
 > ...
-> （完整全文见 [archive/2026-12-24.md](archive/2026-12-24.md)）
+> （完整全文见 [archive/2026-12-25.md](archive/2026-12-25.md)）
 
-### Suno 暗黑原声民谣（72 BPM）极简卧室录音、黑胶底噪与脆弱女高音风格提示词
+---
+
+### Suno 不抢口播人声的纪录片极简氛围纯音乐背景提示词
 
 - **模型 tags：** `suno`
-- **来源：** [https://x.com/SinfullyCynical/status/2135785178345705543](https://x.com/SinfullyCynical/status/2135785178345705543)
-- **作者：** [@SinfullyCynical](https://x.com/SinfullyCynical)
-- **热度：** 3 likes · 0 reposts · 1 bookmarks
-- **发布时间：** 2026-12-24 01:10 CST (UTC+8)
-- **收集时间：** 2026-12-24 09:30 CST (UTC+8)
+- **来源：** [https://x.com/Whiteseotool/status/2136151368347898208](https://x.com/Whiteseotool/status/2136151368347898208)
+- **作者：** [@Whiteseotool](https://x.com/Whiteseotool)
+- **热度：** 3 likes · 0 reposts · 0 bookmarks
+- **发布时间：** 2026-12-25 01:25 CST (UTC+8)
+- **收集时间：** 2026-12-25 09:24 CST (UTC+8)
 
 **提示词正文：**
 
-> Dark Acoustic Ballad; High-Pitched Fragile Youthful Soprano, Innocent And Intimate, With Crooning Legato Phrasing And Layered Octave Doubles Tucked Beneath The Choruses; Immediate Singing, Breathy Pre-Chorus And A Rhythmic English Rap-Sung Bridge With Heavy Rhyme; Slow 72 Bpm; Minimalist Raw Bedroom Recording, Close-Mic Bone-Dry Vocal, Vinyl Crackle, Subtle Wow And Flutter, Warm Rolled-Off Highs; Solo Fingerpicked Nylon-String Guitar Plays Sparse Notes Before A Four-Bar Interlude, Then Returns For The Trembling Fin
-> ...
-> （完整全文见 [archive/2026-12-24.md](archive/2026-12-24.md)）
+> minimal ambient instrumental, warm soft synth pads, gentle pulse, no vocals, no heavy drums, calm documentary mood.
 
-### Suno V6.1 日系超级欧陆舞曲 × 8bit/16bit 复古 JRPG 芯片音乐（200 BPM）双风格提示词与编曲歌词
+---
+
+### Suno V6.1 1990 年代日本 PC-98（YM2608 FM 合成）循环芯片音乐 Remix 风格提示词
 
 - **模型 tags：** `suno`
-- **来源：** [https://x.com/rorotanp/status/2135701005358780847](https://x.com/rorotanp/status/2135701005358780847)
+- **来源：** [https://x.com/rorotanp/status/2136049468567158869](https://x.com/rorotanp/status/2136049468567158869)
 - **作者：** [@rorotanp](https://x.com/rorotanp)
 - **热度：** 0 likes · 0 reposts · 0 bookmarks
-- **发布时间：** 2026-12-23 19:36 CST (UTC+8)
-- **收集时间：** 2026-12-24 09:30 CST (UTC+8)
+- **发布时间：** 2026-12-24 18:40 CST (UTC+8)
+- **收集时间：** 2026-12-25 09:24 CST (UTC+8)
 
 **提示词正文：**
 
 > style
-> 1
-> Techno Japan, euro-dance, 8bit, strong chorus, game music song, retro game music, famicom tone set, bpm200, All melody included: Turning a violin into a recorder, instrumental, No song, No singing, no shouting, Chiptune: Square Wave, Pseudo Triangle Wave, drum is Noise, No human voices allowed
->
-> 2
-> Japanese super euro-dance, uplifting retro JRPG chiptune song, 200 BPM, 8bit, 16bit, YM2151 FM brass relentless repeated staccato riffs, rapid SSG arpeggios, expressive PSG square-wave melody with subtle LFO vibrat
+> "Loopable instrumental chiptune inspired by 1990s Japanese PC-98 games, using YM2608 (OPNA) soundchip: rich and layered 6-channel FM synthesis for melody, harmony, and bass; 3-channel SSG for fast arpeggios and supporting riffs; internal ADPCM and rhythm samples for drums, Wide stereo mix, expressive vibrato, detuned FM pairs for chorus effect, sustained synth pads and shimmering bells, seamless looping, nostalgic yet high-fidelity retro game soundtrack", epic climax, Interlude: SSG sound wave, KONAMI VRC6 ch
 > ...
-> （完整全文见 [archive/2026-12-24.md](archive/2026-12-24.md)）
+> （完整全文见 [archive/2026-12-25.md](archive/2026-12-25.md)）
+
+---
+
+### ElevenLabs 配音后用 Claude + FFmpeg 自动切除超 0.25 秒静音并输出逐句时间戳提示词
+
+- **模型 tags：** `elevenlabs` · `claude`
+- **来源：** [https://x.com/ultimatelord99/status/2136003629131694339](https://x.com/ultimatelord99/status/2136003629131694339)
+- **作者：** [@ultimatelord99](https://x.com/ultimatelord99)
+- **热度：** 0 likes · 0 reposts · 0 bookmarks
+- **发布时间：** 2026-12-24 15:38 CST (UTC+8)
+- **收集时间：** 2026-12-25 09:24 CST (UTC+8)
+
+**提示词正文：**
+
+> Here is my voice-over audio file. Use your coding tools and FFmpeg to remove every silent gap longer than 0.25 seconds so that the narration flows at a faster pace.
+>
+> Maintain the original audio quality.
+>
+> After editing, provide the exact start and end timestamps of every script line in the new audio file in a table.
+>
+> I will use these timestamps to synchronise the scenes and captions with the voice-over.
 
 ## 收录标准 / Criteria
 
