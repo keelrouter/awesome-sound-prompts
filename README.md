@@ -8,19 +8,23 @@ A daily collection of trending sound / music prompts gathered from public posts 
 
 ## 今日热门模型 / Today's trending models
 
-统计仅来自 2026-12-25 实际收录条目中的模型标签（同一条目提及多个模型会分别计数），不虚构数字。
+统计仅来自 2026-12-26 实际收录条目中的模型标签（同一条目提及多个模型会分别计数），不虚构数字。
 
 | 模型 tag | 出现次数 |
 | --- | ---: |
-| [`suno`](#tag-suno) | 3 |
-| [`chatgpt`](#tag-chatgpt) | 2 |
-| [`elevenlabs`](#tag-elevenlabs) | 2 |
-| [`claude`](#tag-claude) | 1 |
+| [`suno`](#tag-suno) | 7 |
 
 ## 按模型浏览 / Browse by tag
 
 ### <a id="tag-suno"></a>`suno`
 
+- [Suno 可直接复制粘贴的歌曲结构与歌唱表现 Metatags 速查集](https://x.com/poke_naopi/status/2136425449521582406) — @poke_naopi · 2 likes · 1 reposts · 2 bookmarks
+- [Suno v6.0「糺の森 (TADASU NO MORI)」60 年代迷幻民谣摇滚融合和乐器风格提示词](https://x.com/A5Nptpm3oOGvnw1/status/2136465978993393864) — @A5Nptpm3oOGvnw1 · 3 likes · 2 reposts · 0 bookmarks
+- [Suno v6.0「四条烏丸上ル (Shijo Karasuma Agaru)」1967 迷幻巴洛克流行融合和风风格提示词](https://x.com/A5Nptpm3oOGvnw1/status/2136367919529685327) — @A5Nptpm3oOGvnw1 · 3 likes · 2 reposts · 0 bookmarks
+- [Suno v6.0「KANSU ON THE KIYOMIZU STAGE」巴赫 BWV 208 融合 60 年代民谣摇滚抒情曲风格提示词](https://x.com/A5Nptpm3oOGvnw1/status/2136471522038694075) — @A5Nptpm3oOGvnw1 · 3 likes · 1 reposts · 1 bookmarks
+- [Suno v6.0「Waiting for True Spring」英式民谣摇滚融合巴赫羽管键琴风格提示词](https://x.com/A5Nptpm3oOGvnw1/status/2136300651558867330) — @A5Nptpm3oOGvnw1 · 3 likes · 1 reposts · 1 bookmarks
+- [Suno 45 秒圣诞动漫 OP 风格提示词（标签版 + 自然语言控时版）](https://x.com/nima2qisi2/status/2136443091896660264) — @nima2qisi2 · 0 likes · 1 reposts · 0 bookmarks
+- [Suno 日语歌词 [Verse] / [Chorus] 结构化提示词模板](https://x.com/kyooko888/status/2136299772550238321) — @kyooko888 · 1 likes · 0 reposts · 0 bookmarks
 - [Suno 圣诞原创歌曲《Pinch》完整带结构标签歌词提示词](https://x.com/jordandchesney/status/2136203566763458805) — @jordandchesney · 26 likes · 1 reposts · 1 bookmarks
 - [Suno 不抢口播人声的纪录片极简氛围纯音乐背景提示词](https://x.com/Whiteseotool/status/2136151368347898208) — @Whiteseotool · 3 likes · 0 reposts · 0 bookmarks
 - [Suno V6.1 1990 年代日本 PC-98（YM2608 FM 合成）循环芯片音乐 Remix 风格提示词](https://x.com/rorotanp/status/2136049468567158869) — @rorotanp · 0 likes · 0 reposts · 0 bookmarks
@@ -198,6 +202,7 @@ A daily collection of trending sound / music prompts gathered from public posts 
 
 ## 最新收集 / Latest collection
 
+- **[2026-12-26](archive/2026-12-26.md)** — 7 条
 - **[2026-12-25](archive/2026-12-25.md)** — 6 条
 - **[2026-12-24](archive/2026-12-24.md)** — 7 条
 - **[2026-12-23](archive/2026-12-23.md)** — 7 条
@@ -228,129 +233,200 @@ A daily collection of trending sound / music prompts gathered from public posts 
 - **[2026-11-28](archive/2026-11-28.md)** — 2 条
 - **[2026-11-27](archive/2026-11-27.md)** — 3 条
 
-### ChatGPT 82 BPM 小调管弦乐电影配乐（圆号动机与低音铜管渐强）提示词
-
-- **模型 tags：** `chatgpt`
-- **来源：** [https://x.com/NEXUS_TO_NOVA/status/2136124402865455501](https://x.com/NEXUS_TO_NOVA/status/2136124402865455501)
-- **作者：** [@NEXUS_TO_NOVA](https://x.com/NEXUS_TO_NOVA)
-- **热度：** 47 likes · 3 reposts · 48 bookmarks
-- **发布时间：** 2026-12-24 23:38 CST (UTC+8)
-- **收集时间：** 2026-12-25 09:24 CST (UTC+8)
-
-**提示词正文：**
-
-> Andante minor-key cinematic theme, 82 BPM, built around a memorable French horn motif repeated with slight variation. The horn enters alone after a sparse low-brass and contrabass intro, then expands into layered brass harmony with trombones and horns in octaves. Legato phrasing, strong downbeat emphasis, slow chord progression, pedal point in the bass, restrained dissonance, and a gradual crescendo into a dense, dark climax. Heavy reverb, low strings, sub-bass pressure, and minimal percussion. The melody should fe
-> ...
-> （完整全文见 [archive/2026-12-25.md](archive/2026-12-25.md)）
-
----
-
-### 深海 900 米紧急低语配音情绪对比测试提示词（OpenAI Sound vs ElevenLabs）
-
-- **模型 tags：** `elevenlabs` · `chatgpt`
-- **来源：** [https://x.com/shinedotrocks/status/2135911153457086969](https://x.com/shinedotrocks/status/2135911153457086969)
-- **作者：** [@shinedotrocks](https://x.com/shinedotrocks)
-- **热度：** 26 likes · 3 reposts · 20 bookmarks
-- **发布时间：** 2026-12-24 09:31 CST (UTC+8)
-- **收集时间：** 2026-12-25 09:24 CST (UTC+8)
-
-**提示词正文：**
-
-> Prompt: “Kill the lights. That tapping's coming from outside. We're nine hundred metres down.” A pilot quietly giving an urgent order, followed by a tense, disbelieving realisation, almost whispering on the last sentence.
-
----
-
-### Suno 圣诞原创歌曲《Pinch》完整带结构标签歌词提示词
+### Suno 可直接复制粘贴的歌曲结构与歌唱表现 Metatags 速查集
 
 - **模型 tags：** `suno`
-- **来源：** [https://x.com/jordandchesney/status/2136203566763458805](https://x.com/jordandchesney/status/2136203566763458805)
-- **作者：** [@jordandchesney](https://x.com/jordandchesney)
-- **热度：** 26 likes · 1 reposts · 1 bookmarks
-- **发布时间：** 2026-12-25 04:53 CST (UTC+8)
-- **收集时间：** 2026-12-25 09:24 CST (UTC+8)
+- **来源：** [https://x.com/poke_naopi/status/2136425449521582406](https://x.com/poke_naopi/status/2136425449521582406)
+- **作者：** [@poke_naopi](https://x.com/poke_naopi)
+- **热度：** 2 likes · 1 reposts · 2 bookmarks
+- **发布时间：** 2026-12-25 19:34 CST (UTC+8)
+- **收集时间：** 2026-12-26 09:32 CST (UTC+8)
 
 **提示词正文：**
 
-> Lyrics:
-> [Verse 1]
-> Well, Christmas is a-comin',
-> Yes, it's creepin' up again
-> Every year I'm thinnin' up on top
-> But I'm feelin' like I'm ten
+> 【NULL LAB 🕸️】
+> Suno｜使い方＆コピペ用メタタグ集
 >
-> I got pumpkin in my java
-> And whiskey in my cheer
-> And I'll kick and scream all day and night
-> Till Christmas day is here
+> ■ 使い方
+>
+> 歌詞入力欄で、歌詞の直前や演奏を入れたい位置に [ ] で囲んだ指示を記載します。
+>
+> 普段の歌詞に1つ追加するだけでもOKです！
+>
+> ━━━━━━━━━━━━━━
+> 🎼 STRUCTURE｜楽曲構成
+> ━━━━━━━━━━━━━━
+>
+> [Intro]
+> イントロ・前奏
+>
+> [Verse]
+> 主にAメロ・物語を進める部分
+>
+> [Pre-Chorus]
+> 主にBメロ・サビへつなぐ部分
+>
+> [Chorus]
+> サビ・曲の中心となる部分
+>
+> [Bridge]
+> Cメロなど・曲に変化を与える部分
+>
+> [Outro]
+> アウトロ・後奏
+>
+> ■ 追加で使える構成タグ
+>
+> [Verse 1]
+> 1番のAメロ
 >
 > [Verse 2]
-> Oh yes, Christmas is a comin',
-> And I want it more and more
-> Man, my jingle bells are ringin'
-> And I'm shakin' to the core
+> 2番のAメロ
 >
-> I'm twitchin' and I'm squirmin'
-> Oh, the day, is drawin' near
-> I'll be up all night, no sleapin' in
-> Cause Christmas day is here
+> [Final Chorus]
+> ラスサビ
 >
-> [Pr
+> [Interlude]
+> 間奏
+>
+> ※Aメロ・Bメロ・Cメロとの対応は、楽曲構成によって異なります。
+>
+> ━━━━━━━━━━━━━━
+> 🎙️ VOCAL｜歌唱表現
+> ━━━━━━━━━━━━━━
+>
+> [Whispered Vocals]
 > ...
-> （完整全文见 [archive/2026-12-25.md](archive/2026-12-25.md)）
+> （完整全文见 [archive/2026-12-26.md](archive/2026-12-26.md)）
 
 ---
 
-### Suno 不抢口播人声的纪录片极简氛围纯音乐背景提示词
+### Suno v6.0「糺の森 (TADASU NO MORI)」60 年代迷幻民谣摇滚融合和乐器风格提示词
 
 - **模型 tags：** `suno`
-- **来源：** [https://x.com/Whiteseotool/status/2136151368347898208](https://x.com/Whiteseotool/status/2136151368347898208)
-- **作者：** [@Whiteseotool](https://x.com/Whiteseotool)
-- **热度：** 3 likes · 0 reposts · 0 bookmarks
-- **发布时间：** 2026-12-25 01:25 CST (UTC+8)
-- **收集时间：** 2026-12-25 09:24 CST (UTC+8)
+- **来源：** [https://x.com/A5Nptpm3oOGvnw1/status/2136465978993393864](https://x.com/A5Nptpm3oOGvnw1/status/2136465978993393864)
+- **作者：** [@A5Nptpm3oOGvnw1](https://x.com/A5Nptpm3oOGvnw1)
+- **热度：** 3 likes · 2 reposts · 0 bookmarks
+- **发布时间：** 2026-12-25 22:15 CST (UTC+8)
+- **收集时间：** 2026-12-26 09:32 CST (UTC+8)
 
 **提示词正文：**
 
-> minimal ambient instrumental, warm soft synth pads, gentle pulse, no vocals, no heavy drums, calm documentary mood.
+> The music style prompt used when creating “糺の森(TADASU NO MORI)”with Suno ver. 6.0.“糺の森(TADASU NO MORI)” をSuno ver6.0で制作する際に使用した音楽スタイルプロンプト。
+> 1965-1966 Beatles Norwegian Wood style psychedelic folk rock, sitar as main lead instrument blended with traditional Japanese instruments (koto, shakuhachi, subtle shamisen), intimate and mystical atmosphere, warm male vocal with gentle harmonies, ancient sacred forest feeling like Tadasu no Mori in Kyoto, emotional and spiritual, delicat
+> ...
+> （完整全文见 [archive/2026-12-26.md](archive/2026-12-26.md)）
 
 ---
 
-### Suno V6.1 1990 年代日本 PC-98（YM2608 FM 合成）循环芯片音乐 Remix 风格提示词
+### Suno v6.0「四条烏丸上ル (Shijo Karasuma Agaru)」1967 迷幻巴洛克流行融合和风风格提示词
 
 - **模型 tags：** `suno`
-- **来源：** [https://x.com/rorotanp/status/2136049468567158869](https://x.com/rorotanp/status/2136049468567158869)
-- **作者：** [@rorotanp](https://x.com/rorotanp)
-- **热度：** 0 likes · 0 reposts · 0 bookmarks
-- **发布时间：** 2026-12-24 18:40 CST (UTC+8)
-- **收集时间：** 2026-12-25 09:24 CST (UTC+8)
+- **来源：** [https://x.com/A5Nptpm3oOGvnw1/status/2136367919529685327](https://x.com/A5Nptpm3oOGvnw1/status/2136367919529685327)
+- **作者：** [@A5Nptpm3oOGvnw1](https://x.com/A5Nptpm3oOGvnw1)
+- **热度：** 3 likes · 2 reposts · 0 bookmarks
+- **发布时间：** 2026-12-25 15:46 CST (UTC+8)
+- **收集时间：** 2026-12-26 09:32 CST (UTC+8)
 
 **提示词正文：**
 
-> style
-> "Loopable instrumental chiptune inspired by 1990s Japanese PC-98 games, using YM2608 (OPNA) soundchip: rich and layered 6-channel FM synthesis for melody, harmony, and bass; 3-channel SSG for fast arpeggios and supporting riffs; internal ADPCM and rhythm samples for drums, Wide stereo mix, expressive vibrato, detuned FM pairs for chorus effect, sustained synth pads and shimmering bells, seamless looping, nostalgic yet high-fidelity retro game soundtrack", epic climax, Interlude: SSG sound wave, KONAMI VRC6 ch
+> The music style prompt used when creating "四条烏丸上ル(Shijo Karasuma Agaru)" with Suno ver. 6.0."四条烏丸上ル(Shijo Karasuma Agaru)" をSuno ver6.0で制作する際に使用した音楽スタイルプロンプト。
+> 1967 Beatles psychedelic baroque pop from the Magical Mystery Tour era, exact spirit of Penny Lane and Strawberry Fields Forever, jaunty upbeat piano-driven melody with bright trumpet and French horn fanfares, bouncy bass and inventive drum fills, lush multi-layered vocal harmonies, bold studio experimentation, seamless
 > ...
-> （完整全文见 [archive/2026-12-25.md](archive/2026-12-25.md)）
+> （完整全文见 [archive/2026-12-26.md](archive/2026-12-26.md)）
 
 ---
 
-### ElevenLabs 配音后用 Claude + FFmpeg 自动切除超 0.25 秒静音并输出逐句时间戳提示词
+### Suno v6.0「KANSU ON THE KIYOMIZU STAGE」巴赫 BWV 208 融合 60 年代民谣摇滚抒情曲风格提示词
 
-- **模型 tags：** `elevenlabs` · `claude`
-- **来源：** [https://x.com/ultimatelord99/status/2136003629131694339](https://x.com/ultimatelord99/status/2136003629131694339)
-- **作者：** [@ultimatelord99](https://x.com/ultimatelord99)
-- **热度：** 0 likes · 0 reposts · 0 bookmarks
-- **发布时间：** 2026-12-24 15:38 CST (UTC+8)
-- **收集时间：** 2026-12-25 09:24 CST (UTC+8)
+- **模型 tags：** `suno`
+- **来源：** [https://x.com/A5Nptpm3oOGvnw1/status/2136471522038694075](https://x.com/A5Nptpm3oOGvnw1/status/2136471522038694075)
+- **作者：** [@A5Nptpm3oOGvnw1](https://x.com/A5Nptpm3oOGvnw1)
+- **热度：** 3 likes · 1 reposts · 1 bookmarks
+- **发布时间：** 2026-12-25 22:37 CST (UTC+8)
+- **收集时间：** 2026-12-26 09:32 CST (UTC+8)
 
 **提示词正文：**
 
-> Here is my voice-over audio file. Use your coding tools and FFmpeg to remove every silent gap longer than 0.25 seconds so that the narration flows at a faster pace.
+> The music style prompt used when creating “KANSU ON THE KIYOMIZU STAGE”with Suno ver. 6.0.“KANSU ON THE KIYOMIZU STAGE” をSuno ver6.0で制作する際に使用した音楽スタイルプロンプト。
+> Gentle baroque-pop ballad, peaceful fusion of Bach’s Sheep May Safely Graze (BWV 208) melody with dreamy 1960s folk-rock atmosphere. Soft warm male vocal, recorder and flute carrying the main motif, acoustic guitar, light harpsichord, subtle cello, distant temple bell. Slow tempo, major key, serene and meditative, slight J
+> ...
+> （完整全文见 [archive/2026-12-26.md](archive/2026-12-26.md)）
+
+---
+
+### Suno v6.0「Waiting for True Spring」英式民谣摇滚融合巴赫羽管键琴风格提示词
+
+- **模型 tags：** `suno`
+- **来源：** [https://x.com/A5Nptpm3oOGvnw1/status/2136300651558867330](https://x.com/A5Nptpm3oOGvnw1/status/2136300651558867330)
+- **作者：** [@A5Nptpm3oOGvnw1](https://x.com/A5Nptpm3oOGvnw1)
+- **热度：** 3 likes · 1 reposts · 1 bookmarks
+- **发布时间：** 2026-12-25 11:19 CST (UTC+8)
+- **收集时间：** 2026-12-26 09:32 CST (UTC+8)
+
+**提示词正文：**
+
+> The music style prompt used when creating Waiting for True Spring with Suno ver.6.0.Waiting for True SpringをSuno ver6.0で制作する際に使用した音楽スタイルプロンプト。
+> 1960s British folk rock in the style of The Beatles "Here Comes the Sun", tender melancholic yet hopeful acoustic guitar driven, warm gentle vocal harmonies with emotional depth, soft yearning male or intimate group vocals, 1969 Abbey Road warm vintage production, seamlessly blending Ralph Kirkpatrick's lively harpsichord performance o
+> ...
+> （完整全文见 [archive/2026-12-26.md](archive/2026-12-26.md)）
+
+---
+
+### Suno 45 秒圣诞动漫 OP 风格提示词（标签版 + 自然语言控时版）
+
+- **模型 tags：** `suno`
+- **来源：** [https://x.com/nima2qisi2/status/2136443091896660264](https://x.com/nima2qisi2/status/2136443091896660264)
+- **作者：** [@nima2qisi2](https://x.com/nima2qisi2)
+- **热度：** 0 likes · 1 reposts · 0 bookmarks
+- **发布时间：** 2026-12-25 20:45 CST (UTC+8)
+- **收集时间：** 2026-12-26 09:32 CST (UTC+8)
+
+**提示词正文：**
+
+> Suno提示词
 >
-> Maintain the original audio quality.
+> ### 1. 风格提示词（Style of Music）
 >
-> After editing, provide the exact start and end timestamps of every script line in the new audio file in a table.
+> **标签版（通用稳定）：**
 >
-> I will use these timestamps to synchronise the scenes and captions with the voice-over.
+> ```text
+> Short 45-second song, TV-size jingle, single chorus, J-Pop, Christmas Anime OP, Kawaii Future Pop, 127 BPM, festive, upbeat, cheerful, sleigh bells, sparkling glockenspiel, bouncy four-on-the-floor beat, crisp handclaps, bright brass hits, playful pizzicato strings, cute energetic Japanese female vocals, abrupt clean ending
+>
+> ```
+>
+> **自然语言版（Suno v4.5 / v5 控时更准）：**
+>
+> ```text
+> A tight 45-second Japanese Christmas Anime O
+> ...
+> （完整全文见 [archive/2026-12-26.md](archive/2026-12-26.md)）
+
+---
+
+### Suno 日语歌词 [Verse] / [Chorus] 结构化提示词模板
+
+- **模型 tags：** `suno`
+- **来源：** [https://x.com/kyooko888/status/2136299772550238321](https://x.com/kyooko888/status/2136299772550238321)
+- **作者：** [@kyooko888](https://x.com/kyooko888)
+- **热度：** 1 likes · 0 reposts · 0 bookmarks
+- **发布时间：** 2026-12-25 11:15 CST (UTC+8)
+- **收集时间：** 2026-12-26 09:32 CST (UTC+8)
+
+**提示词正文：**
+
+> [Verse]
+> 白い髪が　夜にほどける
+> 青い瞳に　星がひとつ
+> 襟元の石　冷たい光
+> 指先に浮く　淡い紋様
+>
+> [Chorus]
+> 見つめるだけで　時が止まる
+> 白い静けさ　胸を満たす
+> 言葉はなくても　この眼差し
+> 夜の奥まで　青く燃える
+> 𝑺𝑼𝑵𝑶に絵を入れるだけで作ってくれた歌の歌詞です💕 https://t.co/xPbS1Txdim
 
 ## 收录标准 / Criteria
 
